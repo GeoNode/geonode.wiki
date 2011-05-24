@@ -1,0 +1,58 @@
+Roadmap Process
+---------------
+How to build roadmap together?
+How can we best collaborate on features of common interest?
+
+Process for adding things to roadmap:
+
+#. wiki roadmap proposal
+    - similar to `GeoServer Improvement Process <http://docs.geoserver.org/2.1.0/developer/policies/gsip.html>`_
+#. talk about it on the email list 
+#. gauge interest, determine who is committed to make it happen
+#. feature specs
+#. technical specs
+#. bug tracker
+
+What does the community want to know?
+
+* description of item
+    -  basic abstract
+    - use cases
+    - complete technical spec. 
+    - broken down into a certain level of specificity
+* discoverability of other people's interest
+    - other partners?
+    - at multiple levels
+* need to know technical dependencies
+    - this needs to get done before next
+* estimating/spec 
+    - technical risk, ballpark estimate, 
+
+Stages for feature proposal:
+1. Descriptive Stage (under discussion/"Active")
+2. Technical Stage
+3. Under development
+4. Released
+
+Wikipage:
+Descriptive Stage Required:
+Description
+User stories
+Interested Parties
+Feedback/Discussion
+
+Descriptive Stage Optional:
+Difficulty
+Goals
+Wireframes
+Technical Diagrams
+Prior Art
+
+Technical Stage Required
+Assumptions
+Requirements/Prerequisites
+Suggested Implementation
+
+Roadmap Items
+-------------
+`GeoNode Roamapping Summit, May 2011 <https://spreadsheets.google.com/a/opengeo.org/spreadsheet/ccc?key=0AklXlBUnMqOrdDNackdvX3ZRS0Fha0xCeGhjSjZ1dEE>`_
