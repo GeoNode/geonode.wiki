@@ -6,7 +6,7 @@ GeoNode Patch Review Process
 This document outlines the code review process for GeoNode code.
 Each commit proposed for inclusion in GeoNode should be reviewed by at least one developer other than the author.
 For pragmatic reasons, some developers, referred to in this document as *core committers*, may commit directly to the GeoNode repository without waiting for review.
-Such changes are still subject to review and may be reverted if the change introduces problems outlined in [[Quality Guidelines]].
+Such changes are still subject to review, and may be reverted if they fail any of the [[Review Criteria]].
 
 A related process is [[Improvement Proposals]].
 While patch review protects code quality in the GeoNode project at a small granularity, the Improvement Proposal process is intended to promote coordinated design and feedback for larger modifications such as new features or architectural changes.
