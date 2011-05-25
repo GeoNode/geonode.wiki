@@ -33,7 +33,7 @@ For contributors who do not have commit access to the GeoNode repository, the re
    If problems are found, then he should list them clearly in order to allow the original author to update the submission (at which point we return to point 2 in this process.)
    In the case of a feature idea which is simply not suitable for inclusion as core GeoNode functionality, the patch may be rejected outright.
 
-### INSERT WORKFLOW DIAGRAM HERE
+![Code Review Flow](http://geonode.org/wp-content/uploads/2011/05/code-review-flow.png)
 
    The general workflow for code patches coming into GeoNode.
 
