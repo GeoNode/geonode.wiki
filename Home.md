@@ -1,1 +1,3 @@
-Welcome to the geonode wiki!
+Welcome to the GeoNode Wiki.
+
+Proposal: [[GeoNode Process]]
