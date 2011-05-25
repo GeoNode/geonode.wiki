@@ -26,18 +26,18 @@ How a GNIP works
 
 The typical life cycle of a GNIP is as follows:
 
-#. Developer has an intent to perform a major change
+1. Developer has an intent to perform a major change
 
-#. Developer communicates with the community about the change
+2. Developer communicates with the community about the change
 
-#. Developer goes off and implements the change
+3. Developer goes off and implements the change
 
-#. Developer writes a GNIP and presents it to the community for feedback
+4. Developer writes a GNIP and presents it to the community for feedback
 
-#. The PSC votes on the GNIP.
+5. The PSC votes on the GNIP.
    If the GNIP author is also a member of the PSC, he should still vote.
 
-#. Developer commits changes upon receiving a positive vote
+6. Developer commits changes upon receiving a positive vote
 
 Voting on a GNIP
 ----------------
@@ -66,18 +66,18 @@ Implementing a GNIP
 In order to maintain records of design discussions, proposals must be submitted as pages on the GeoNode wiki.
 To make a proposal:
 
-#. Navigate to the `proposals under discussion page <http://dev.geonode.org/trac/wiki/Proposals+Under+Discussion>`_
+1. Navigate to the `proposals under discussion page <http://dev.geonode.org/trac/wiki/Proposals+Under+Discussion>`_
 
-#. Log in to the wiki and create a new page.
+2. Log in to the wiki and create a new page.
    In Trac, this is done by editing the "proposals under discussion" page and creating a link to the new page.
    After saving the page with the link, you can follow the link to find a form for creating the page.
 
-#. The "proposals under discussion" page also contains a link to a template which you can copy into the new wiki page.
+3. The "proposals under discussion" page also contains a link to a template which you can copy into the new wiki page.
 
-#. Name the new page "GSIP ## - <TITLE>" where:
+4. Name the new page "GSIP ## - <TITLE>" where:
  
    * ## is the number of the GSIP, determined simply by adding 1 to the highest-numbered existing proposal.
 
    * <TITLE> is the title of the GSIP
 
-#. Fill in the information in the page template, and click ``Save`` when complete.
+5. Fill in the information in the page template, and click ``Save`` when complete.
