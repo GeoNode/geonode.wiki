@@ -16,9 +16,7 @@ If there is ever a question as to whether a proposal should be written, please a
 Unlike the patch review process, the Improvement Proposal process has no special treatment for committers or even for Project Steering Committee members.
 The reason for this is that improvement proposal review serves another purpose besides ensuring changes made are acceptable to the community: it also gives GeoNode stakeholders time to consider and plan for large changes before they happen.
 
-.. seealso::
-
-    A related process is :doc:`/review`.
+The [[Patch Review Process]] is related.
     While the Improvement Proposal process is intended to promote coordinated design and feedback for far-reaching modification such as core architectural changes, the code review process protects code quality in the GeoNode project at a fine granularity.
 
 
