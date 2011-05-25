@@ -1,9 +1,0 @@
-Welcome to geonode process documentation!
-=========================================
-
-.. toctree::
-   :maxdepth: 1
-
-   contributing
-   review
-   improvement-proposals
