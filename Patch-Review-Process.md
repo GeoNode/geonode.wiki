@@ -16,7 +16,12 @@ Goals
 
 By requiring a review of code coming into GeoNode, we aim to maintain code quality within the GeoNode project while still allowing contributions from the GeoNode community.
 
-The specific qualities we aim to preserve are described in [[Quality Guidelines]].
+
+Review Criteria
+---------------
+
+Patch reviews should adhere to the standards set in the Review Criteria, a [[Project Steering Committee]] approved set of criteria for the inclusion of new code.
+
 
 Process
 -------
