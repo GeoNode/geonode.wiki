@@ -1,5 +1,4 @@
-GeoNode Improvement Proposals
-=============================
+# GeoNode Improvement Proposals
 
 ## THIS IS A DRAFT PROPOSAL.  IT HAS NOT YET BEEN VOTED INTO EFFECT BY THE PSC.
 
