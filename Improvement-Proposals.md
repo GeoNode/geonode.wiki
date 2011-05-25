@@ -1,6 +1,8 @@
 GeoNode Improvement Proposals
 =============================
 
+## THIS IS A DRAFT PROPOSAL.  IT HAS NOT YET BEEN VOTED INTO EFFECT BY THE PSC.
+
 GeoNode Improvement Proposals (GNIP) are the formal mechanism used to manage any sort of major change to GeoNode.
 While the definition of "major" is subject to interpretation, examples of changes which are managed by the GNIP process include:
 
