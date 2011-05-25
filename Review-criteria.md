@@ -1,3 +1,5 @@
+## THIS IS A DRAFT PROPOSAL.  IT HAS NOT YET BEEN VOTED INTO EFFECT BY THE PSC.
+
 When a patch is rejected in the [[Patch Review Process]], it should be given a valid review.
 
 This review should point out issues with the patch where it fails to meet one or more of the following criteria.
