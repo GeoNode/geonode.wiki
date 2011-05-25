@@ -27,7 +27,7 @@ For contributors who do not have commit access to the GeoNode repository, the re
 1. Create changes to GeoNode code addressing the ticket.
 2. Publish those changes and request a review from the GeoNode committers.
    The recommended format is a GitHub [pull request](http://help.github.com/pull-requests/).
-   If you are unable or unwilling to provide a change as a branch on GitHub, some other options are listed in :doc:`/git-in-geonode`.
+   If you are unable or unwilling to provide a change as a branch on GitHub, please consult the developer's list for advice.
 3. At least one GeoNode committer should review the submitted changes.
    If he finds the patch acceptable, the changes will be pulled into GeoNode.
    If problems are found, then he should list them clearly in order to allow the original author to update the submission (at which point we return to point 2 in this process.)
