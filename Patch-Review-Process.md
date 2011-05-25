@@ -20,7 +20,7 @@ By requiring a review of code coming into GeoNode, we aim to maintain code quali
 Review Criteria
 ---------------
 
-Patch reviews should adhere to the standards set in the Review Criteria, a [[Project Steering Committee]] approved set of criteria for the inclusion of new code.
+Patch reviews should adhere to the standards set in the [[Review Criteria]], a [[Project Steering Committee]] approved set of criteria for the inclusion of new code.
 
 
 Process
