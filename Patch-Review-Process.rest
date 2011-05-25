@@ -1,6 +1,8 @@
 GeoNode Patch Review Process
 ============================
 
+## THIS IS A DRAFT PROPOSAL.  IT HAS NOT YET BEEN VOTED INTO EFFECT BY THE PSC.
+
 This document outlines the code review process for GeoNode code.
 Each commit proposed for inclusion in GeoNode should be reviewed by at least one developer other than the author.
 For pragmatic reasons, some developers, referred to in this document as *core committers*, may commit directly to the GeoNode repository without waiting for review.
