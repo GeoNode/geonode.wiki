@@ -42,6 +42,8 @@ For contributors who do not have commit access to the GeoNode repository, the re
 
    The general workflow for code patches coming into GeoNode.
 
+_Note: If after a few days your patch has not been reviewed by any GeoNode committer, please feel free to bring it up either in the mailing list or the IRC channel. The GeoNode community (and it's committers) try to respond quickly and give adequate feedback to maintain the interest of new potential members. However, sometimes other responsibilities prevent us from responding quickly._
+
 Core Committers
 ---------------
 
