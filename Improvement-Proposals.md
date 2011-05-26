@@ -48,7 +48,7 @@ The voting process works as follows:
 * The voting system used is the Apache consensus system.
   Each PSC member gets a single vote, which can be one of +1, -1, 0.
 
-* Any PSC member that votes negatively against a proposal must provide a reasonable explanation as to why.  In general, reasonable negative votes should be based on criteria listed in :doc:`/quality-guidelines`.
+* Any PSC member that votes negatively against a proposal must provide a reasonable explanation as to why.  In general, reasonable negative votes should be based on criteria listed in [[Review Criteria]].
 
 * Any PSC member that votes negatively against a proposal has a limited time to provide constructive feedback as to how the vote can be turned
 
@@ -66,13 +66,7 @@ Implementing a GNIP
 In order to maintain records of design discussions, proposals must be submitted as pages on the GeoNode wiki.
 To make a proposal:
 
-1. Navigate to the `proposals under discussion page <http://dev.geonode.org/trac/wiki/Proposals+Under+Discussion>`_
-
 2. Log in to the wiki and create a new page.
-   In Trac, this is done by editing the "proposals under discussion" page and creating a link to the new page.
-   After saving the page with the link, you can follow the link to find a form for creating the page.
-
-3. The "proposals under discussion" page also contains a link to a template which you can copy into the new wiki page.
 
 4. Name the new page "GSIP ## - <TITLE>" where:
  
@@ -81,3 +75,5 @@ To make a proposal:
    * <TITLE> is the title of the GSIP
 
 5. Fill in the information in the page template, and click ``Save`` when complete.
+
+3. Link to the new page from the [[Proposals Under Discussion]] page.
