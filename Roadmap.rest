@@ -1,4 +1,5 @@
-**THIS IS A DRAFT PROPOSAL. IT HAS NOT YET BEEN VOTED INTO EFFECT BY THE PSC.**
+Roadmap Process
+---------------
 
 The GeoNode Roadmap Process is designed to complement the more technical GeoNode [[Improvement Proposals]] and strives to make it easier for the various organizations invested in GeoNode to collaborate on features of common interest.
 
@@ -11,7 +12,7 @@ Overall, the process for adding items to the collective roadmap is as follows:
 #. Organizational partner creates a feature specification on the wiki to further flesh out the idea
 #. Organizational partner finds a committer on the `developer list <https://groups.google.com/a/opengeo.org/group/geonode-dev/>`_ to shepherd the roadmap item through the GeoNode [[Improvements Process | Improvement Proposals]]
 
-Each roadmap item will likely go through four stages:
+Each roadmap item will go through four stages:
 
 #. Descriptive Stage (under discussion/"Active")
 #. Technical Stage
@@ -23,3 +24,9 @@ After communicating on the `organizational partners list <https://groups.google.
 A roadmap item enters the *Technical Stage* once a committer has been found to shepherd the roadmap item through the [[GNIP | Improvement Proposals]] process, then the wiki page must contain a clear sense of the technical assumptions, requirements or dependencies, and suggested implementation.
 
 Once it passes through the [[GNIP | Improvement Proposals]] process, a roadmap item enters the *Development Stage* on its way to *Release*.
+
+Roadmap Items
+-------------
+
+Example (Under discussion)
+Example (Active)
