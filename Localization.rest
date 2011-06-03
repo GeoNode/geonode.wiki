@@ -6,9 +6,11 @@ To enable a new language in GeoNode you have to do the following:
 
 #. Create a directory named locale in the root of your project
 
-#. In the root of your project, run python manage.py makemessages -l fr
+#. In the root of your project, run::
 
-#. Navigate to the GeoNode dir and do:
+    python manage.py makemessages -l fr
+
+#. Navigate to the GeoNode dir and do::
 
    cd src/GeoNodePy/geonode/maps; django-admin.py makemessages -l fr
    cd src/GeoNodePy/geonode; django-admin.py makemessages -l fr
