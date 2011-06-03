@@ -5,6 +5,7 @@ To enable a new language in GeoNode you have to do the following:
     sudo apt-get install gettext
 
 #. Create a directory named locale in the root of your project::
+
     mkdir locale
 
 #. In the root of your project, run::
