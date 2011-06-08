@@ -6,11 +6,9 @@ This roadmap item is to improve, polish, and document API's for features around 
 
 ## Interested
 
-AIFDR, GEM, SOPAC, OpenGeo SERVIR
+AIFDR, GEM, SOPAC, OpenGeo, SERVIR
 
 ## Discussion
 
-These API's should be REST interfaces or, when appropriate, adherent to an open standard.
-
-For example, OAuth and OpenID are possible standards to use for the security API.
+These API's should be REST interfaces or, when appropriate, adherent to an open standard. For example, OAuth and OpenID are possible standards to use for the security API.
 
