@@ -36,4 +36,6 @@ Example (Under discussion)
 
 [[Public API's and Interfaces]]
 
+[[Add Remote WMS Service to Search]]
+
 Example (Active)
