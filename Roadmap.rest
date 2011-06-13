@@ -25,17 +25,13 @@ Each roadmap item will go through four stages:
 
 After communicating on the `organizational partners list <https://groups.google.com/a/opengeo.org/group/geonode-org/>`_ the roadmap items enters the *Descriptive Stage* and must have a wiki page that lays out the description, user stories, and other interested parties. Optionally, the roadmap item will also include an idea of the difficulty and goals as well as any wireframes, technical diagrams, or prior art.
 
-A roadmap item enters the *Technical Stage* once a committer has been found to shepherd the roadmap item through the [[GNIP | Improvement Proposals]] process, then the wiki page must contain a clear sense of the technical assumptions, requirements or dependencies, and suggested implementation.
+A roadmap item enters the *Technical Stage* once a committer has been found to shepherd the roadmap item through the [[GNIP | Improvement Proposals]] process, then the wiki page must contain a clear sense of the technical assumptions, requirements or dependencies, and suggested implementation. Some roadmap items may need to be divided into multiple independent GNIP proposals.
 
 Once it passes through the [[GNIP | Improvement Proposals]] process, a roadmap item enters the *Development Stage* on its way to *Release*.
 
 Roadmap Items
 -------------
 
-Example (Under discussion)
+[[Public API's and Interfaces]] (Under discussion)
 
-[[Public API's and Interfaces]]
-
-[[Add Remote WMS Service to Search]]
-
-Example (Active)
+[[Add Remote WMS Service to Search]] (Under discussion)
