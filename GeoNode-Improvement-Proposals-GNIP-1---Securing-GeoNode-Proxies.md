@@ -1,3 +1,5 @@
+# **GNIP 1 - Securing GeoNode Proxies**
+
 # Overview
 Rather than simply proxying the REST API in Django, we should provide a smarter service which is able to enforce the restrictions implied by the layer permissions in GeoNode.
 
