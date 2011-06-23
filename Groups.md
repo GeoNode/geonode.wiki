@@ -8,4 +8,4 @@ GFDRR, GEM
 
 This roadmap item is currently undespecified.
 
-Interested parties should review [[http://dev.geonode.org/trac/wiki/Groups]] for groups and provide feedback on whether it addresses their needs.
+Interested parties should review [this design document](http://dev.geonode.org/trac/wiki/Groups) for groups and provide feedback on whether it addresses their needs.
