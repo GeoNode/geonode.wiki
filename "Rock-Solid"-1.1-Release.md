@@ -8,6 +8,6 @@ See [this announcement](https://groups.google.com/a/opengeo.org/group/geonode-de
 
 ## Commitments
 
-GFDRR: 115 hours
-GEM: 75 hours
-AIFDR: 50 hours
+* GFDRR: 115 hours
+* GEM: 75 hours
+* AIFDR: 50 hours
