@@ -32,7 +32,7 @@ Once it passes through the [[GNIP | Improvement Proposals]] process, a roadmap i
 Roadmap Items
 -------------
 
-[["Rock Solid" 1.1 Release]]
+[["Rock Solid" 1.1 Release]] (Development Stage)
 
 [[Public API's and Interfaces]] (Under discussion)
 
