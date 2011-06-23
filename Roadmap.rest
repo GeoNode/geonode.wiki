@@ -32,9 +32,15 @@ Once it passes through the [[GNIP | Improvement Proposals]] process, a roadmap i
 Roadmap Items
 -------------
 
+[["Rock Solid" 1.1 Release]]
+
 [[Public API's and Interfaces]] (Under discussion)
 
 [[Add Remote WMS Service to Search]] (Under discussion)
+
+[[Time Controls on Map]]
+
+[[Improved Layer Search]]
 
 [[LDAP Authentication]] (Under discussion)
 
