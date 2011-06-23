@@ -10,3 +10,5 @@ If you are interested in contributing to GeoNode and don't know where to start, 
 
 [[Improvement Proposals]]
 
+[[Roadmap]]
+
