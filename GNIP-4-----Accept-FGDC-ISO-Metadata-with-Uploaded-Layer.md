@@ -1,4 +1,4 @@
-# **GNIP 1 - Securing GeoNode Proxies**
+# **GNIP 4 - Accept FGDC/ISO Metadata with Uploaded Layer**
 
 # Overview
 
