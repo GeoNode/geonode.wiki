@@ -1,5 +1,5 @@
 ===========================================
-GNIP X - CSW Metadata Format Transformation
+GNIP 6 - CSW Metadata Format Transformation
 ===========================================
  
 ********
