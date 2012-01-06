@@ -40,7 +40,7 @@ The typical life cycle of a GNIP is as follows:
 Voting on a GNIP
 ----------------
 
-One of the duties of the Geonode Project Steering Committee is to vote on GSIPs.
+One of the duties of the Geonode Project Steering Committee is to vote on GNIPs.
 The voting process works as follows:
 
 * The voting system used is the Apache consensus system.
@@ -66,11 +66,11 @@ To make a proposal:
 
 2. Log in to the wiki and create a new page.
 
-4. Name the new page "GSIP ## - <TITLE>" where:
+4. Name the new page "GNIP ## - <TITLE>" where:
  
-   * ## is the number of the GSIP, determined simply by adding 1 to the highest-numbered existing proposal.
+   * ## is the number of the GNIP, determined simply by adding 1 to the highest-numbered existing proposal.
 
-   * <TITLE> is the title of the GSIP
+   * <TITLE> is the title of the GNIP
 
 5. Fill in the information in the page template, and click ``Save`` when complete.
 
