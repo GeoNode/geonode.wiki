@@ -1,4 +1,4 @@
-# **GNIP 4 - Accept FGDC/ISO Metadata with Uploaded Layer**
+# **GNIP 4 - Accept XML Metadata with Uploaded Layer Data**
 
 # Overview
 
