@@ -11,6 +11,7 @@ GeoNode currently implements django-profiles to handle user profiles. The geonod
 Eldarion has done the initial work on this feature.
 
 https://github.com/eldarion/geonode/tree/add-idios
+
 https://github.com/eldarion/geonode/tree/profile-migration
  
 Proposed By
