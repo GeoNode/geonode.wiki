@@ -6,6 +6,6 @@ GFDRR, GEM
 
 ## Discussion
 
-This roadmap item is currently undespecified.
+See [[GNIP-8---Groups-and-Group-Permissions]]
 
 Interested parties should review [this design document](http://dev.geonode.org/trac/wiki/Groups) for groups and provide feedback on whether it addresses their needs.
