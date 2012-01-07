@@ -4,4 +4,4 @@ Welcome to the GeoNode Wiki.
 
 [[GeoNode Improvement Proposals - Under Discussion|Proposals-under-discussion]]
 
-[[Roadmap]]
+[[Roadmap Items]]
