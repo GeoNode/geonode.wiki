@@ -15,6 +15,8 @@
 
 Full List here https://github.com/GeoNode/geonode/network/members
 
+_Hint: Look at the branches in these Forks_
+
 * https://github.com/opengeo/geonode
 * https://github.com/gfdrr/geonode
 * https://github.com/dwinslow/geonode
