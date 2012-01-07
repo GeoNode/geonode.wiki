@@ -1,6 +1,8 @@
-## Home Page
+## Home Pages
 
-http://geonode.org/
+* http://geonode.org/
+* http://dev.geonode.org/trac/
+* https://github.com/GeoNode/geonode/wiki
 
 ## Source Code
 
