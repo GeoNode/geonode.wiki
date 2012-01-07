@@ -4,10 +4,6 @@
 * http://dev.geonode.org/trac/ - Trac System for GeoNode
 * https://github.com/GeoNode/geonode/wiki - GeoNode GitHub Wiki
 
-## Other Important
-
-* http://geonode-testing.dev.opengeo.org:8080/ - Continuous Integration Server
-
 ## Source Code
 
 * https://github.com/geonode/geonode - Main Fork master and synth branches
@@ -15,7 +11,11 @@
 * https://github.com/GeoNode/geonode-integration - Integration Test Suite
 * https://github.com/GeoNode/geonode/pulls - Open Pull Requests
 
-### Important Forks
+## Other Important
+
+* http://geonode-testing.dev.opengeo.org:8080/ - Continuous Integration Server
+
+## Important Forks
 
 Full List here https://github.com/GeoNode/geonode/network/members
 
@@ -34,7 +34,7 @@ _Hint: Look at the branches in these Forks_
 * https://github.com/dialog-it/geonode
 * https://github.com/eldarion/geonode
 
-### Downstream Projects
+## Downstream Projects
 
 * https://github.com/aifdr/tsudat2
 * https://github.com/aifdr/riab
@@ -43,7 +43,7 @@ _Hint: Look at the branches in these Forks_
 * https://github.com/dialog-it/anzsm
 * Many More ...
 
-### Packaging
+## Packaging
 
 * https://github.com/GeoNode/geonode-deb
 * https://github.com/GeoNode/geonode-rpm
