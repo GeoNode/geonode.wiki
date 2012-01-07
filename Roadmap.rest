@@ -29,19 +29,4 @@ A roadmap item enters the *Technical Stage* once a committer has been found to s
 
 Once it passes through the [[GNIP | Improvement Proposals]] process, a roadmap item enters the *Development Stage* on its way to *Release*.
 
-Roadmap Items
--------------
-
-[["Rock Solid" 1.1 Release]] (Development Stage)
-
-[[Public API's and Interfaces]] (Under discussion)
-
-[[Add Remote WMS Service to Search]] (Development Stage)
-
-[[Time Controls on Map]] (Development Stage)
-
-[[Improved Layer Search]] (Development Stage)
-
-[[LDAP Authentication]] (Under discussion)
-
-[[Groups]] (Development Stage)
+[[RoadMap-Items]]
