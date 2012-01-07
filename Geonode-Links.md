@@ -1,14 +1,14 @@
 ## Home Pages
 
-* http://geonode.org/
-* http://dev.geonode.org/trac/
-* https://github.com/GeoNode/geonode/wiki
+* http://geonode.org/ - Main HomePage and Blog
+* http://dev.geonode.org/trac/ - Trac System for GeoNode
+* https://github.com/GeoNode/geonode/wiki - GeoNode GitHub Wiki
 
 ## Source Code
 
-* https://github.com/geonode/geonode
-* https://github.com/GeoNode/geonode-client
-* https://github.com/GeoNode/geonode-integration 
+* https://github.com/geonode/geonode - Main Fork master and synth branches
+* https://github.com/GeoNode/geonode-client - Main Fork of Client
+* https://github.com/GeoNode/geonode-integration - Integration Test Suite
 
 ### Important Forks
 
@@ -27,12 +27,6 @@ Full List here https://github.com/GeoNode/geonode/network/members
 * https://github.com/dialog-it/geonode
 * https://github.com/eldarion/geonode
 
-## Packaging
-
-* https://github.com/GeoNode/geonode-deb
-* https://github.com/GeoNode/geonode-rpm
-* https://github.com/GeoNode/chef-geonode
-
 ### Downstream Projects
 
 * https://github.com/aifdr/tsudat2
@@ -41,6 +35,13 @@ Full List here https://github.com/GeoNode/geonode/network/members
 * https://github.com/opengeo/mapstory
 * https://github.com/dialog-it/anzsm
 * Many More ...
+
+### Packaging
+
+* https://github.com/GeoNode/geonode-deb
+* https://github.com/GeoNode/geonode-rpm
+* https://github.com/GeoNode/chef-geonode
+
 
 ## Documentation
 
