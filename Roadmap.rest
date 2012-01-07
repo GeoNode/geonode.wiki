@@ -36,12 +36,12 @@ Roadmap Items
 
 [[Public API's and Interfaces]] (Under discussion)
 
-[[Add Remote WMS Service to Search]] (Under discussion)
+[[Add Remote WMS Service to Search]] (Development Stage)
 
-[[Time Controls on Map]]
+[[Time Controls on Map]] (Development Stage)
 
-[[Improved Layer Search]]
+[[Improved Layer Search]] (Development Stage)
 
 [[LDAP Authentication]] (Under discussion)
 
-[[Groups]] (Under discussion)
+[[Groups]] (Development Stage)
