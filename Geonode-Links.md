@@ -1,3 +1,7 @@
+## Home Page
+
+http://geonode.org/
+
 ## Source Code
 
 * https://github.com/geonode/geonode
@@ -49,3 +53,4 @@ Full List here https://github.com/GeoNode/geonode/network/members
 
 ## Social Media
 
+* http://twitter.com/geonode
