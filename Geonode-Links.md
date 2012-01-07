@@ -38,9 +38,8 @@ Full List here https://github.com/GeoNode/geonode/network/members
 
 ## Documentation
 
-http://docs.geonode.org/
-
-https://github.com/GeoNode/geonode/tree/master/docs
+* http://docs.geonode.org/
+* https://github.com/GeoNode/geonode/tree/master/docs
 
 ## Additional Modules
 
