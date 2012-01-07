@@ -9,6 +9,7 @@
 * https://github.com/geonode/geonode - Main Fork master and synth branches
 * https://github.com/GeoNode/geonode-client - Main Fork of Client
 * https://github.com/GeoNode/geonode-integration - Integration Test Suite
+* https://github.com/GeoNode/geonode/pulls - Open Pull Requests
 
 ### Important Forks
 
