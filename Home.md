@@ -1,6 +1,6 @@
 # Welcome to the GeoNode Wiki.
 
-[[GeoNode Process]] (Proposal in Process)
+[[GeoNode Development Process|GeoNode Process]]
 
 [[GeoNode Improvement Proposals|Proposals-under-discussion]]
 
