@@ -4,6 +4,10 @@
 * http://dev.geonode.org/trac/ - Trac System for GeoNode
 * https://github.com/GeoNode/geonode/wiki - GeoNode GitHub Wiki
 
+## Other Important
+
+* http://geonode-testing.dev.opengeo.org:8080/ - Continuous Integration Server
+
 ## Source Code
 
 * https://github.com/geonode/geonode - Main Fork master and synth branches
@@ -44,7 +48,6 @@ _Hint: Look at the branches in these Forks_
 * https://github.com/GeoNode/geonode-deb
 * https://github.com/GeoNode/geonode-rpm
 * https://github.com/GeoNode/chef-geonode
-
 
 ## Documentation
 
