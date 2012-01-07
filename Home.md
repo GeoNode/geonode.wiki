@@ -1,4 +1,4 @@
-Welcome to the GeoNode Wiki.
+# Welcome to the GeoNode Wiki.
 
 [[GeoNode Process]] (Proposal in Process)
 
