@@ -10,9 +10,9 @@ It is proposed to add functionality to provide announcements, notifications and 
 
 Initial work has been done on these features by Eldarion.
  
-https://github.com/eldarion/geonode/tree/add-announcements
-https://github.com/eldarion/geonode/tree/add-user-messages
-https://github.com/eldarion/geonode/tree/social-notifications
+* https://github.com/eldarion/geonode/tree/add-announcements
+* https://github.com/eldarion/geonode/tree/add-user-messages
+* https://github.com/eldarion/geonode/tree/social-notifications
 
 
 Proposed By
