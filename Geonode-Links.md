@@ -43,6 +43,7 @@ _Hint: Look at the branches in these Forks_
 * https://github.com/gem/
 * https://github.com/opengeo/mapstory
 * https://github.com/dialog-it/anzsm
+* https://github.com/CIGNo-project/CIGNo
 * Many More ...
 
 ## Packaging
@@ -61,6 +62,11 @@ _Hint: Look at the branches in these Forks_
 * https://github.com/simod/geonode-documents
 * https://github.com/GFDRR/geonode-registry
 * https://github.com/eldarion/geonode/branches
+
+## Public Sites
+* http://demo.geonode.org/ - GeoNode Demo Site
+* http://demo.riskinabox.org/ - Risiko (Risk in a Box) demo site
+* http://cigno.ve.ismar.cnr.it/ - CIGNo network: CNR - ISMAR Node
 
 ## Social Media
 
