@@ -14,6 +14,8 @@
 ## Other Important
 
 * http://geonode-testing.dev.opengeo.org:8080/ - Continuous Integration Server
+* https://github.com/GeoNode/geonode/wiki/Roadmap-Items - GeoNode RoadMap Items
+* https://github.com/GeoNode/geonode/wiki/Proposals-under-discussion - GeoNode Improvement Proposals
 
 ## Important Forks
 
