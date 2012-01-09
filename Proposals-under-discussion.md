@@ -13,5 +13,5 @@
 * [[GNIP-11---Feedback-and-Social-SharingFeatures]]
 * [[GNIP-12---Tagging-(with-Migration)]]
 * [[GNIP-13---Collections]]
-* [[GNIP-14---New-Search-Backend-%5Bto-use-django-haystack%5D]]
+* [[GNIP-14---New-Search-Backend-(to-use-django-haystack)]]
 * [[GNIP-15----New-Search-Frontend-Page-+-Map-Composer]]
