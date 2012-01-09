@@ -18,3 +18,5 @@
 * [[GNIP-16---Remote-Services]]
 * [[GNIP-17----Data-Conversion-on-Upload-Import]]
 * [[GNIP-18---GeoNode-API]]
+* [[GNIP-19---GeoNode-Migrations]]
+* [[GNIP 20 - Rename geonode.core to geonode.security and migrate unrelated tests|Gnip-20]]
