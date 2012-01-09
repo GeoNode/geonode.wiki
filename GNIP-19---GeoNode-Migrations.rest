@@ -8,7 +8,7 @@ Overview
 
 It is proposed to add django-south http://south.aeracode.org/ as a hard dependency in GeoNode to assist with database schema migrations.
 
-Some initial work h
+Some initial work has been done by Eldarion on adding south and adding migrations for apps they are developing.
 
 https://github.com/eldarion/geonode/commit/6cb07de4ecbad7be3ae4fefbbfdafb1e3ef1ec5d
 https://github.com/eldarion/geonode/commit/4f571c77b40751253344df3f24eec7d6467abd1f
