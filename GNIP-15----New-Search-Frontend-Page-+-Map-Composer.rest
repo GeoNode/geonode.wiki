@@ -1,5 +1,5 @@
 =====================================================
-GNIP 15 - New Search Frontend [Page + Map Composer]
+GNIP 15 - New Search Frontend in Page + Map Composer
 =====================================================
  
 **********
