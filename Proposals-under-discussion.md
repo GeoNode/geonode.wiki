@@ -10,3 +10,4 @@
 * [[GNIP-8---Groups-and-Group-Permissions]]
 * [[GNIP-9---Profile-Migration-to-idios]]
 * [[GNIP-10---Notifications-Messages-and-Announcements]]
+* [[GNIP-11---Feedback-and-Social-SharingFeatures]]
