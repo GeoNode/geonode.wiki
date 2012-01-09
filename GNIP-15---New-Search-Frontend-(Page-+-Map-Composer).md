@@ -18,14 +18,17 @@ http://mapstory.dev.opengeo.org/maps/newsearch
  
 Proposed By
 ===========
+
 Jeffrey Johnson
  
 Assigned to Release
 ===================
+
 TBD
  
 State
 =====
+
 For Review and Comment
  
 ************
@@ -52,6 +55,7 @@ UI tests required to test this functionality should be developed. Its not clear 
  
 Alternatives
 ============
+
 Do nothing. GeoNodes current search 'works', but has severe limitations.
  
 ********
