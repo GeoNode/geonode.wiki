@@ -15,3 +15,6 @@
 * [[GNIP-13---Collections]]
 * [[GNIP-14---New-Search-Backend-(to-use-django-haystack)]]
 * [[GNIP-15---New-Search-Frontend-(Page-+-Map-Composer)]]
+* [[GNIP-16---Remote-Services]]
+* [[GNIP-17----Data-Conversion-on-Upload-Import]]
+* [[GNIP-18---GeoNode-API]]
