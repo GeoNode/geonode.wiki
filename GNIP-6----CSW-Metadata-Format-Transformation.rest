@@ -52,6 +52,10 @@ Do nothing
 ********
 Feedback
 ********
+
+See discussion on the geonode-dev list here 
+
+https://groups.google.com/a/opengeo.org/group/geonode-dev/browse_thread/thread/05744c64fea323c8#
  
 ******
 Voting
