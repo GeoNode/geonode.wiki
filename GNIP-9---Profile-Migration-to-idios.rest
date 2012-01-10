@@ -56,6 +56,10 @@ Do nothing. The current implementation works without issue.
 ********
 Feedback
 ********
+
+See discussion on the geonode-dev list here.
+
+https://groups.google.com/a/opengeo.org/group/geonode-dev/browse_thread/thread/68700bd5074dd323
  
 ******
 Voting
