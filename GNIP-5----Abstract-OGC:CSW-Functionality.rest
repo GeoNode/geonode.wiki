@@ -38,6 +38,7 @@ Abstracting GeoNode's catalogue and metadata functionality to be OGC:CSW agnosti
 ********
 Proposal
 ********
+
 owslib
 ======
 Use `owslib <http://owslib.sourceforge.net/>`_ exclusively as the OGC:CSW client library.  Enhance and fix owslib as required.
@@ -64,6 +65,7 @@ Feedback
 See discussion on the geonode-dev list here. 
 
 https://groups.google.com/a/opengeo.org/group/geonode-dev/browse_thread/thread/abd61ced1b7dbc44
+
 ******
 Voting
 ******
