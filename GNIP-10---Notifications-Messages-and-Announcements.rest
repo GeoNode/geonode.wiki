@@ -58,6 +58,10 @@ Do nothing. GeoNode does not currently provide this functionality.
 ********
 Feedback
 ********
+
+See the discussion on the geonode-dev list here.
+
+https://groups.google.com/a/opengeo.org/group/geonode-dev/browse_thread/thread/5931fa67bb55beff
  
 ******
 Voting
