@@ -57,6 +57,10 @@ Do nothing. GeoNode does not currently provide these features.
 ********
 Feedback
 ********
+
+See discussion on the geonode-dev list here.
+
+https://groups.google.com/a/opengeo.org/group/geonode-dev/browse_thread/thread/15e4e640852ec898
  
 ******
 Voting
