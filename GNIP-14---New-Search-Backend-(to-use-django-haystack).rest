@@ -59,6 +59,10 @@ Do nothing. GeoNode's current search functionality works as is, but has severe l
 ********
 Feedback
 ********
+
+See discussion on the geonode-dev list here.
+
+https://groups.google.com/a/opengeo.org/group/geonode-dev/browse_thread/thread/a3c2a00f4ccfbd6a
  
 ******
 Voting
