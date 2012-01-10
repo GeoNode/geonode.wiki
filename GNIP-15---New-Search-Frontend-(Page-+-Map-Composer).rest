@@ -61,7 +61,11 @@ Do nothing. GeoNodes current search 'works', but has severe limitations.
 ********
 Feedback
 ********
- 
+
+Discussion of this proposal on geonode-dev is here.
+
+https://groups.google.com/a/opengeo.org/group/geonode-dev/browse_thread/thread/07a68ea617d78320
+
 ******
 Voting
 ******
