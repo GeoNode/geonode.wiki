@@ -59,6 +59,10 @@ Do nothing. GeoNode currently supports the most common types of GeoSpatial data 
 ********
 Feedback
 ********
+
+Discussion of this proposal on geonode-dev is here.
+
+https://groups.google.com/a/opengeo.org/group/geonode-dev/browse_thread/thread/9ce0b26b0f9d1dcc
  
 ******
 Voting
