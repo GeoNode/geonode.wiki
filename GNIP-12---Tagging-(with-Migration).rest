@@ -57,6 +57,10 @@ Do nothing. GeoNodes current keyword implementation works as is.
 ********
 Feedback
 ********
+
+See discussion on the geonode-dev list here.
+
+https://groups.google.com/a/opengeo.org/group/geonode-dev/browse_thread/thread/682c77437f996e0a
  
 ******
 Voting
