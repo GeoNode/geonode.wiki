@@ -10,10 +10,10 @@ It is proposed to add functionality to GeoNode that allows users to rate and com
 
 Initial work on this done by Eldarion. Additional work has been done by Luca Casagrande but its not clear where that resides.
 
-https://github.com/eldarion/geonode/tree/add-ratings-clean
-https://github.com/eldarion/geonode/tree/add-comments-clean
-https://github.com/eldarion/geonode/tree/social-features
-https://github.com/eldarion/geonode/tree/plusone-like
+* https://github.com/eldarion/geonode/tree/add-ratings-clean
+* https://github.com/eldarion/geonode/tree/add-comments-clean
+* https://github.com/eldarion/geonode/tree/social-features
+* https://github.com/eldarion/geonode/tree/plusone-like
 
 Proposed By
 ===========
