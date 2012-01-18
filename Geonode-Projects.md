@@ -1,4 +1,6 @@
-# UCDavis ICE
+# GeoNode Projects
+
+## UCDavis ICE
 
 http://maps.ice.ucdavis.edu
 
@@ -20,7 +22,7 @@ The only customization we've done so far is to change the upload to only
 be allowed from selected members of our site. Also of note several of
 our layers are fed from postgis outside of the geonode setup.
 
-# Harvard WorldMap
+## Harvard WorldMap
 
 WorldMap is a GeoNode project being developed by the Center for Geographic Analysis (CGA) at Harvard University to lower barriers for those who wish to explore, visualize, edit, collaborate with, and publish geographically referenced information.  WorldMap currently allows users to:
 Create and edit point, line or polygon layers online and link map features to multimedia content
