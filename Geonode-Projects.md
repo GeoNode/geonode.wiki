@@ -27,12 +27,13 @@ our layers are fed from postgis outside of the geonode setup.
 ## Harvard WorldMap
 
 WorldMap is a GeoNode project being developed by the Center for Geographic Analysis (CGA) at Harvard University to lower barriers for those who wish to explore, visualize, edit, collaborate with, and publish geographically referenced information.  WorldMap currently allows users to:
-Create and edit point, line or polygon layers online and link map features to multimedia content
-Search and display GeoRSS feeds from the Harvard Geospatial Library, YouTube, and Picasa.
-Display layers from ArcGIS REST services.
-View a list of saved edits made to a map and revert to previously saved versions of the map.
-Search for layers by keywords and geographic extent directly from a map page.
-Create custom URL's for maps.
+
+* Create and edit point, line or polygon layers online and link map features to multimedia content
+* Search and display GeoRSS feeds from the Harvard Geospatial Library, YouTube, and Picasa.
+* Display layers from ArcGIS REST services.
+* View a list of saved edits made to a map and revert to previously saved versions of the map.
+* Search for layers by keywords and geographic extent directly from a map page.
+* Create custom URL's for maps
  
 * WorldMap: http://worldmap.harvard.edu
 * Github code: https://github.com/cga-harvard/cga-worldmap
