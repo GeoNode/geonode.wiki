@@ -37,3 +37,13 @@ WorldMap is a GeoNode project being developed by the Center for Geographic Analy
  
 * WorldMap: http://worldmap.harvard.edu
 * Github code: https://github.com/cga-harvard/cga-worldmap
+
+## Montagne Aperte2
+
+Montagne Aperte2 is Luca Cassagrande's GeoNode application. Once it is done, It will be used by engineers to publish services, data and maps. Some minor changes from the default version:
+
+* Graphic
+* GPX format for download (Required for hikers)
+* Ushahidi integration (not yet defined)
+
+http://www.montagneaperte.it
