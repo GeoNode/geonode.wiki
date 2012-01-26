@@ -22,6 +22,7 @@ Some WorldMap users were frequently making changes to their maps that they later
 ## Proposal
 
 A new MapSnapshot object is created every time a user saves a map.  The object records the map's viewer JSON, date created, and id of the user who saved.  The map composer toolbar displays a 'Map Revision History' tool for users who have edit permissions.  The tool opens a popup window containing a grid showing the revision date and user of every snapshot, sorted by descending date.  The date is a link to a URL that displays the map with that snapshot's viewer JSON.  Currently the tool loads all snapshots into a grid at once, which can take awhile to load for maps with many saves.  Ideally this grid should be paged.
+
 [[http://i.imgur.com/E02hJ.png]]
 
 
