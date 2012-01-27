@@ -85,4 +85,4 @@ Currently, GeoNode uses GeoExt’s WMSGetCapabilitiesStore, which requires a Get
  
 Some slight modifications are necessary to the interface to add selected layers to the map without reloading the page.  A new function in GeoExplorer.js is used to add passed layers to the map via an ajax call to return all the required parameters from Layer.layer_config():
 
-[[https://github.com/cga-harvard/geonode-client/blob/develop/app/static/script/app/GeoExplorer.js#L1530]]
+[[https://github.com/cga-harvard/geonode-client/blob/develop/app/static/script/app/GeoExplorer.js#L1584]]
