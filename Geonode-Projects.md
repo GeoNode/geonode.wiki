@@ -47,3 +47,12 @@ Montagne Aperte2 is Luca Cassagrande's GeoNode application. Once it is done, It 
 * Ushahidi integration (not yet defined)
 
 http://www.montagneaperte.it
+
+## Metro Boston Data Common
+
+Metro Boston Data Common is basically a GeoNode instance,
+although you wouldn't recognize it yet, since the core GeoNode
+features aren't migrated to the custom templates yet. We're working on
+it and will have it done by end of March.
+
+http://metrobostondatacommon.org/
