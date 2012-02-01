@@ -61,7 +61,7 @@ In addition to GeoNode's core features,
 On the roadmap:
 
 * Comments and ratings - enable data and visualization conversations;
-* Data Stories - easy to use data walk-throughs to educate users how to read, interprete and work with data and indicators;
+* Data Stories - easy to use data walk-throughs to educate users how to read and work with data and indicators;
 * User groups - for organizations or topic related;
 * Social media integration - allow users to share their visualizations, data and maps on Facebook and Twitter.
 
