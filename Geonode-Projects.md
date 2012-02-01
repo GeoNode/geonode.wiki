@@ -48,11 +48,22 @@ Montagne Aperte2 is Luca Cassagrande's GeoNode application. Once it is done, It 
 
 http://www.montagneaperte.it
 
-## Metro Boston Data Common
+## MetroBoston DataCommon
 
-Metro Boston Data Common is basically a GeoNode instance,
-although you wouldn't recognize it yet, since the core GeoNode
-features aren't migrated to the custom templates yet. We're working on
-it and will have it done by end of March.
+MetroBoston DataCommon is a customized GeoNode instance and serves as the main data dissemination platform for the Metropolitan Area Planning Council in the Metro Boston region. 
 
-http://metrobostondatacommon.org/
+In addition to GeoNode's core features, 
+
+* it integrates an open source Flash-based data visualization software (Weave), similar to GeoNode's map composer, with GeoNode's permission architecture;
+* it adds a reporting application, called "Community Snapshots", to render pre-defined visual reports for a given set of regional units.
+* it includes CMS-like functionality for content-editors to create static pages on the plattform;
+
+On the roadmap:
+
+* Comments and ratings - enable data and visualization conversations;
+* Data Stories - easy to use data walk-throughs to educate users how to read, interprete and work with data and indicators;
+* User groups - for organizations or topic related;
+* Social media integration - allow users to share their visualizations, data and maps on Facebook and Twitter.
+
+http://metrobostondatacommon.org/  
+Github: https://github.com/mapc/mbdc
