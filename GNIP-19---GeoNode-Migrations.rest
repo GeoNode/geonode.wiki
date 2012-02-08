@@ -22,12 +22,12 @@ Jeffrey Johnson
 Assigned to Release
 ===================
 
-TBD
+1.2
  
 State
 =====
 
-For Review and Comment
+Implemented
  
 **********
 Motivation
