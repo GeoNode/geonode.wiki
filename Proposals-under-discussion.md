@@ -18,7 +18,6 @@
 * [[GNIP-16---Remote-Services]]
 * [[GNIP-17----Data-Conversion-on-Upload-Import]]
 * [[GNIP-18---GeoNode-API]]
-* [[GNIP-19---GeoNode-Migrations]]
 * [[GNIP 20 - Rename geonode.core to geonode.security and migrate unrelated tests|Gnip-20]]
 * [[GNIP-21-–-Create-New-Vector-Layers-and-Add-Edit-Delete-Layer-Features]]
 * [[GNIP-22---Display-Layers-from-Remote-ArcGIS-REST-servers]]
@@ -26,3 +25,7 @@
 * [[GNIP-24---Map-Revision-History]]
 * [[GNIP-25---LayerAttribute-Model-for-Customizing-Feature-Info-Results]]
 * [[GNIP-26---Load-Layers-to-a-Map-without-GetCapabilities-Requests]]
+
+# GeoNode Improvement Proposals scheduled for release
+
+* [[GNIP-19---GeoNode-Migrations]]
