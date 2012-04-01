@@ -25,6 +25,7 @@
 * [[GNIP-24---Map-Revision-History]]
 * [[GNIP-25---LayerAttribute-Model-for-Customizing-Feature-Info-Results]]
 * [[GNIP-26---Load-Layers-to-a-Map-without-GetCapabilities-Requests]]
+* [[GNIP-27--CSW-Django-Backend-Support]]
 
 # GeoNode Improvement Proposals scheduled for release
 
