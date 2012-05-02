@@ -26,6 +26,7 @@
 * [[GNIP-25---LayerAttribute-Model-for-Customizing-Feature-Info-Results]]
 * [[GNIP-26---Load-Layers-to-a-Map-without-GetCapabilities-Requests]]
 * [[GNIP-27--CSW-Django-Backend-Support]]
+* [[GNIP-28---Adoption-of-Twitter-Bootstrap-CSS-Framework]]
 
 # GeoNode Improvement Proposals scheduled for release
 
