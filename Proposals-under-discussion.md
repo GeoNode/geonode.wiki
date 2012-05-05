@@ -10,7 +10,6 @@
 * [[GNIP-8---Groups-and-Group-Permissions]]
 * [[GNIP-9---Profile-Migration-to-idios]]
 * [[GNIP-10---Notifications-Messages-and-Announcements]]
-* [[GNIP-11---Feedback-and-Social-SharingFeatures]]
 * [[GNIP-12---Tagging-(with-Migration)]]
 * [[GNIP-13---Collections]]
 * [[GNIP-14---New-Search-Backend-(to-use-django-haystack)]]
@@ -30,4 +29,5 @@
 
 # GeoNode Improvement Proposals scheduled for release
 
+* [[GNIP-11---Feedback-and-Social-SharingFeatures]]
 * [[GNIP-19---GeoNode-Migrations]]
