@@ -18,11 +18,11 @@ Jeffrey Johnson
  
 Assigned to Release
 ===================
-TBD
+1.2
  
 State
 =====
-For Review and Comment
+Accepted and merged.
  
 **********
 Motivation
@@ -65,3 +65,5 @@ https://groups.google.com/a/opengeo.org/group/geonode-dev/browse_thread/thread/6
 ******
 Voting
 ******
+
+Ariel +1 - (This is a post-facto +1 the branch in question was already pulled into master last week)
