@@ -69,3 +69,5 @@ https://groups.google.com/a/opengeo.org/group/geonode-dev/browse_thread/thread/a
 ******
 Voting
 ******
+
++1 - I would like to take care of the review and merging of this work.
