@@ -62,6 +62,12 @@ Do nothing.
 Feedback
 ********
 
+Discussion of this GNIP has taken place in the following threads.
+
+https://groups.google.com/a/opengeo.org/group/geonode-dev/browse_thread/thread/7dea6cead4d06d9a/8b791aacc9360a1d?lnk=gst&q=GNIP+28#8b791aacc9360a1d
+
+https://groups.google.com/a/opengeo.org/group/geonode-dev/browse_thread/thread/84a581742145380f/55b78262f819957e?lnk=gst&q=bootstrap#55b78262f819957e
+
 TODO
  
 ******
