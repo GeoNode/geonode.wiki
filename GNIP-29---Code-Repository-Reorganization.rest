@@ -6,7 +6,7 @@ GNIP 29 - Code Repository Reorganization
 Overview
 ********
 
-It is proposed to re-organize the GeoNode core repository to make it more similar to a standard django project layout and make it more friendly to template projects as introduced in Django 1.4
+It is proposed to re-organize the GeoNode core repository to make it more similar to the most commonly used django project layout and make it more friendly to template projects as introduced in Django 1.4
  
 Proposed By
 ===========
