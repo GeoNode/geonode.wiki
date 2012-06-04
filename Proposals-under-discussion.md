@@ -29,10 +29,10 @@
 # GeoNode Improvement Proposals scheduled for release
 
 * [[GNIP-8---Groups-and-Group-Permissions]]
-* [[GNIP-11---Feedback-and-Social-SharingFeatures]]
 * [[GNIP-19---GeoNode-Migrations]]
 * [[GNIP-28---Adoption-of-Twitter-Bootstrap-CSS-Framework]]
 
 # GeoNode Improvements Completed
 
+* [[GNIP-11---Feedback-and-Social-SharingFeatures]]
 * [[GNIP-12---Tagging-(with-Migration)]]
