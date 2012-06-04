@@ -26,6 +26,7 @@
 * [[GNIP-26---Load-Layers-to-a-Map-without-GetCapabilities-Requests]]
 * [[GNIP-27--CSW-Django-Backend-Support]]
 * [[GNIP-28---Adoption-of-Twitter-Bootstrap-CSS-Framework]]
+* [[GNIP-29---Code-Repository-Reorganization]]
 
 # GeoNode Improvement Proposals scheduled for release
 
