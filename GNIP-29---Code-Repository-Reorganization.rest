@@ -49,16 +49,16 @@ Re-organize the code repository as follows.
 |----- templates/
 |--- maps/
 |----- templates/
-|-- people/
+|--- people/
 |----- templates/
-|-- search/
+|--- search/
 |----- templates/
-|-- security/
-|-- tests.py (generic or top-level tests)
-|-- setup.py
-|-- setup.cfg
-|-- projects/ (sample projects to use via the startproject management comment in Django 1.4)
-|----- zero/ (data, security and api)
+|--- security/
+|--- tests.py (generic or top-level tests)
+|--- setup.py
+|--- setup.cfg
+|--- projects/ (sample projects to use via the startproject management comment in Django 1.4)
+|------ zero/ (data, security and api)
 |-------- __init__.py
 |-------- manage.py
 |-------- settings.py
@@ -73,9 +73,6 @@ Re-organize the code repository as follows.
 |- geonode-client/
 |--- app/
 |--- externals/
-|----- buildkit/
-|----- ringo/
-|----- stick/
 |--- src/
 |--- README.md
 |--- build.xml
