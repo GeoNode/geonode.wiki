@@ -42,6 +42,9 @@ Re-organize the code repository as follows.
 |--- intro/
 |--- users/
 |- geonode/
+|--- setup.py
+|--- setup.cfg
+|--- tests.py (generic or top-level tests, sometimes called 'burn-in')
 |--- api/
 |--- catalog/
 |--- templates/
@@ -54,11 +57,8 @@ Re-organize the code repository as follows.
 |--- search/
 |----- templates/
 |--- security/
-|--- tests.py (generic or top-level tests)
-|--- setup.py
-|--- setup.cfg
 |--- projects/ (sample projects to use via the startproject management comment in Django 1.4)
-|------ zero/ (data, security and api)
+|------ minimal/ (data, security and api)
 |-------- __init__.py
 |-------- manage.py
 |-------- settings.py
