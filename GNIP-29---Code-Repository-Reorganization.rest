@@ -65,8 +65,8 @@ Re-organize the code repository as follows.
 |-------- urls.py
 |-------- local_settings.sample
 |-------- requirements.txt
-|---- basic/ (minimal + maps, catalog, search, people)
-|---- social/ (basic + social stuff)
+|------ sdi/ (minimal + maps, catalog, search, people)
+|------ social/ (sdi + social stuff)
 |---- shared/
 |------ package/
 |--------- support/
