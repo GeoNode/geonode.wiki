@@ -2,6 +2,8 @@
 GNIP 5 - Abstract OGC:CSW Functionality
 =======================================
 
+ticketed: https://github.com/GeoNode/geonode/pull/248
+
 ********
 Overview
 ********
