@@ -27,6 +27,7 @@
 * [[GNIP-27--CSW-Django-Backend-Support]]
 * [[GNIP-28---Adoption-of-Twitter-Bootstrap-CSS-Framework]]
 * [[GNIP-29---Code-Repository-Reorganization]]
+* [[GNIP-30----Split-out-geonode.maps-into-2-modules]]
 
 # GeoNode Improvement Proposals scheduled for release
 
