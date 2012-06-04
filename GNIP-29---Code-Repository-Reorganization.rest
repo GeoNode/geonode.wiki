@@ -42,9 +42,6 @@ Re-organize the code repository as follows.
 |--- intro/
 |--- users/
 |- geonode/
-|--- setup.py
-|--- setup.cfg
-|--- tests.py (generic or top-level tests, sometimes called 'burn-in')
 |--- api/
 |--- catalog/
 |--- templates/
@@ -70,6 +67,9 @@ Re-organize the code repository as follows.
 |---- shared/
 |------ package/
 |--------- support/
+|--- setup.cfg
+|--- setup.py
+|--- tests.py (generic or top-level tests, sometimes called 'burn-in')
 |- geonode-client/
 |--- app/
 |--- externals/
