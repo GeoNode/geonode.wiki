@@ -7,7 +7,6 @@
 * [[GNIP-5----Abstract-OGC:CSW-Functionality]]
 * [[GNIP-6----CSW-Metadata-Format-Transformation]]
 * [[GNIP-7---GeoNode-+-Pinax-compatibility]]
-* [[GNIP-8---Groups-and-Group-Permissions]]
 * [[GNIP-9---Profile-Migration-to-idios]]
 * [[GNIP-10---Notifications-Messages-and-Announcements]]
 * [[GNIP-12---Tagging-(with-Migration)]]
@@ -31,5 +30,6 @@
 
 # GeoNode Improvement Proposals scheduled for release
 
+* [[GNIP-8---Groups-and-Group-Permissions]]
 * [[GNIP-11---Feedback-and-Social-SharingFeatures]]
 * [[GNIP-19---GeoNode-Migrations]]
