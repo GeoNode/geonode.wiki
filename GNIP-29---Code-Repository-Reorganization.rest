@@ -71,22 +71,25 @@ Re-organize the code repository as follows.
 |------ package/
 |--------- support/
 |- geonode-client/
-|-- app
-|-- externals
-|-- src
-|-- README.md
-|-- build.xml
-|-- buildjs.cfg
-|-- license.txt
-|-- pom.xml
+|--- app/
+|--- externals/
+|----- buildkit/
+|----- ringo/
+|----- stick/
+|--- src/
+|--- README.md
+|--- build.xml
+|--- buildjs.cfg
+|--- license.txt
+|--- pom.xml
 |- geonode-geoserver-ext/ (may no longer be required once new security subsystem is implemented)
-|-- jcs_caching/
-|-- src/
-|-- jetty.xml
-|-- pom.xml
-|-- startup.sh
+|--- jcs_caching/
+|--- src/
+|--- jetty.xml
+|--- pom.xml
+|--- startup.sh
 |- geonode-integration/
-|-- tests
+|--- tests/
 
 Issues
 ======
