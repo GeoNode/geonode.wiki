@@ -34,34 +34,63 @@ Re-organize the code repository as follows.
 
 
 * LICENSE (licensing/copyright info for any components stored in the repo)
+
 * README.rst
+
 * docs/ (may be better under geonode)
+
   * deploy/
+
   * developers/
+
   * intro/
+
   * users/
+
 * geonode/
+
   * api/
+
   * catalog/
+
     * templates/
+
   * data/
+
     * templates/
+
   * maps/
+
     * templates/
+
   * people/
+
     * templates/
+
   * search/
+
     * templates/
+
   * security/
+
   * tests.py (generic or top-level tests)
+
   * setup.py
+
   * setup.cfg
+
   * projects/ (sample projects to use via the startproject management comment in Django 1.4)
+
     * minimal/ (data, security and api)
+
       * __init__.py
+
       * manage.py
+
       * settings.py
+
       * urls.py
+
       * local_settings.sample
       * requirements.txt
     * basic/ (minimal + maps, catalog, search, people)
