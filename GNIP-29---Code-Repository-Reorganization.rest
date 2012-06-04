@@ -85,7 +85,7 @@ Re-organize the code repository as follows.
 |--- jetty.xml
 |--- pom.xml
 |--- startup.sh
-|- geonode-integration/
+|- integration-tests/
 |--- tests/
 
 Issues
