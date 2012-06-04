@@ -18,11 +18,11 @@ Jeffrey Johnson
  
 Assigned to Release
 ===================
-TBD
+1.x
  
 State
 =====
-For Review and Comment
+Approved!
  
 **********
 Motivation
@@ -75,3 +75,4 @@ Voting
 ******
 
 +1 Ariel.
++1 Seb
