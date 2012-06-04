@@ -23,7 +23,6 @@
 * [[GNIP-25---LayerAttribute-Model-for-Customizing-Feature-Info-Results]]
 * [[GNIP-26---Load-Layers-to-a-Map-without-GetCapabilities-Requests]]
 * [[GNIP-27--CSW-Django-Backend-Support]]
-* [[GNIP-28---Adoption-of-Twitter-Bootstrap-CSS-Framework]]
 * [[GNIP-29---Code-Repository-Reorganization]]
 * [[GNIP-30----Split-out-geonode.maps-into-2-modules]]
 
@@ -32,6 +31,7 @@
 * [[GNIP-8---Groups-and-Group-Permissions]]
 * [[GNIP-11---Feedback-and-Social-SharingFeatures]]
 * [[GNIP-19---GeoNode-Migrations]]
+* [[GNIP-28---Adoption-of-Twitter-Bootstrap-CSS-Framework]]
 
 # GeoNode Improvements Completed
 
