@@ -19,11 +19,6 @@ It will also let us monitor more easily our policy of adding tests with commits 
 
 # Proposal
 
-## Place the integration tests in src/GeoNodePy/geonode/tests
-By putting the tests there it means that they would only run when people did:
-
- ./manage.py test geonode.tests
-
 ## Only run the integration tests if GeoServer is online and contains no layers.
 This check would be done at the start of the integration tests to ensure it does not hijack an existing GeoServer installation.
 
