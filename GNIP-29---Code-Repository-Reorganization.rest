@@ -1,6 +1,6 @@
-=====================================================
-GNIP 28 - Adoption of Twitter Bootstrap CSS Framework
-=====================================================
+========================================
+GNIP 29 - Code Repository Reorganization
+========================================
  
 ********
 Overview
@@ -40,17 +40,13 @@ Re-organize the code repository as follows.
 * docs/ (may be better under geonode)
 
   * deploy/
-
   * developers/
-
   * intro/
-
   * users/
 
 * geonode/
 
   * api/
-
   * catalog/
 
     * templates/
@@ -84,15 +80,10 @@ Re-organize the code repository as follows.
     * minimal/ (data, security and api)
 
       * __init__.py
-
       * manage.py
-
       * settings.py
-
       * urls.py
-
       * local_settings.sample
-
       * requirements.txt
 
     * basic/ (minimal + maps, catalog, search, people)
@@ -104,27 +95,18 @@ Re-organize the code repository as follows.
     * shared/
 
       * package/
-
       * support/
 
     * submodules/
 
       * geonode-client/
-
       * geonode-geoserver-ext/ (may no longer be required once new security subsystem is implemented)
-
       * geonode-integration/
-
       * geonode-registry/
-
       * geonode-monitor/
-
       * geonode-cloud/
-
       * geonode-deb/
-
       * geonode-rpm/
-
       * etc …
 
 Issues
