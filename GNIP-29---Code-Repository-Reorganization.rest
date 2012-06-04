@@ -79,14 +79,16 @@ Re-organize the code repository as follows.
 |--- buildjs.cfg
 |--- license.txt
 |--- pom.xml
-|- geonode-geoserver-ext/ (may no longer be required once new security subsystem is implemented)
+|- geonode-geoserver-ext/
 |--- jcs_caching/
 |--- src/
 |--- jetty.xml
 |--- pom.xml
 |--- startup.sh
-|- integration-tests/
-|--- tests/
+|- tests/
+|--- integration/
+|--- client/ (selenium or other)
+
 
 Issues
 ======
