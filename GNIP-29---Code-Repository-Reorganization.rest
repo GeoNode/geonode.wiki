@@ -67,13 +67,26 @@ Re-organize the code repository as follows.
 |-------- requirements.txt
 |------ sdi/ (minimal + maps, catalog, search, people)
 |------ social/ (sdi + social stuff)
-|---- geonode-client/
-|---- geonode-geoserver-ext/ (may no longer be required once new security subsystem is implemented)
-|---- geonode-integration/
 |---- shared/
 |------ package/
 |--------- support/
-
+|- geonode-client/
+|-- app
+|-- externals
+|-- src
+|-- README.md
+|-- build.xml
+|-- buildjs.cfg
+|-- license.txt
+|-- pom.xml
+|- geonode-geoserver-ext/ (may no longer be required once new security subsystem is implemented)
+|-- jcs_caching/
+|-- src/
+|-- jetty.xml
+|-- pom.xml
+|-- startup.sh
+|- geonode-integration/
+|-- tests
 
 Issues
 ======
