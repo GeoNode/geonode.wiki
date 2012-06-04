@@ -43,18 +43,18 @@ Re-organize the code repository as follows.
 |--- users/
 |- geonode/
 |--- api/
-|--- catalog/
+|--- catalog/ (added in GNIP 5)
 |--- templates/
-|--- data/
+|--- data/ (proposed to be refactored in GNIP 30)
 |----- templates/
 |--- maps/
 |----- templates/
-|--- people/
+|--- people/ (proposed to be added in GNIP 9)
 |----- templates/
-|--- search/
+|--- search/ (proposed to be added in GNIP 14)
 |----- templates/
-|--- security/
-|--- projects/ (sample projects to use via the startproject management comment in Django 1.4)
+|--- security/ (proposed to be added in GNIP 20)
+|--- projects/ (sample projects to use via the startproject management comment in Django 1.4, See GNIP 7)
 |------ minimal/ (data, security and api)
 |-------- __init__.py
 |-------- manage.py
