@@ -58,11 +58,12 @@ Re-organize the code repository as follows.
 |--- security/ (proposed to be added in GNIP 20)
 |--- projects/ (sample projects to use via the startproject management comment in Django 1.4, See GNIP 7)
 |------ minimal/ (data, security and api)
-|-------- __init__.py
+|----------- project_name/
+|---------------- __init__.py
+|--------------- settings.py
+|--------------- urls.py
+|--------------- local_settings.sample
 |-------- manage.py
-|-------- settings.py
-|-------- urls.py
-|-------- local_settings.sample
 |-------- requirements.txt
 |------ sdi/ (minimal + maps, catalog, search, people)
 |------ social/ (sdi + social stuff)
