@@ -32,7 +32,7 @@ Proposal
 
 Re-organize the code repository as follows.
 
-..code:
+..code::
 
 |- LICENSE (licensing/copyright info for any components stored in the repo)
 |- README.rst
