@@ -24,6 +24,8 @@ For Review and Comment
 Motivation
 **********
 
+All installable Django projects put the setup.py file at the top level. Most put a folder with the python code at the top level too and some others do put it under 'src' directories, it is ultimately a matter of choice.
+
 
 
 ********
