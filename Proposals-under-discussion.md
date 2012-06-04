@@ -9,7 +9,6 @@
 * [[GNIP-7---GeoNode-+-Pinax-compatibility]]
 * [[GNIP-9---Profile-Migration-to-idios]]
 * [[GNIP-10---Notifications-Messages-and-Announcements]]
-* [[GNIP-12---Tagging-(with-Migration)]]
 * [[GNIP-13---Collections]]
 * [[GNIP-14---New-Search-Backend-(to-use-django-haystack)]]
 * [[GNIP-15---New-Search-Frontend-(Page-+-Map-Composer)]]
@@ -33,3 +32,7 @@
 * [[GNIP-8---Groups-and-Group-Permissions]]
 * [[GNIP-11---Feedback-and-Social-SharingFeatures]]
 * [[GNIP-19---GeoNode-Migrations]]
+
+# GeoNode Improvements Completed
+
+* [[GNIP-12---Tagging-(with-Migration)]]
