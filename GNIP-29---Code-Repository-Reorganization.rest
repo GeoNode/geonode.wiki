@@ -26,8 +26,6 @@ Motivation
 
 All installable Django projects put the setup.py file at the top level. Most put a folder with the python code at the top level too and some others do put it under 'src' directories, it is ultimately a matter of choice.
 
-
-
 ********
 Proposal
 ********
@@ -72,7 +70,7 @@ Re-organize the code repository as follows.
 |--------- support/
 |--- setup.cfg
 |--- setup.py
-|--- tests.py (generic or top-level tests, sometimes called 'burn-in')
+|--- tests.py (generic or top-level tests, sometimes called smoke tests)
 |- geonode-client/
 |--- app/
 |--- externals/
