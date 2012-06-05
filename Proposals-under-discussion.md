@@ -7,6 +7,7 @@
 * [[GNIP-5----Abstract-OGC:CSW-Functionality]]
 * [[GNIP-6----CSW-Metadata-Format-Transformation]]
 * [[GNIP-7---Django-projects-compatibility]]
+* [[GNIP-8---Groups-and-Group-Permissions]]
 * [[GNIP-9---Profile-Migration-to-idios]]
 * [[GNIP-10---Notifications-Messages-and-Announcements]]
 * [[GNIP-13---Collections]]
@@ -28,7 +29,6 @@
 
 # GeoNode Improvement Proposals scheduled for release
 
-* [[GNIP-8---Groups-and-Group-Permissions]]
 * [[GNIP-28---Adoption-of-Twitter-Bootstrap-CSS-Framework]]
 
 # GeoNode Improvements Completed
