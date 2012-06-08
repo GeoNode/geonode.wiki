@@ -31,7 +31,7 @@
 * GNIP 33 - viewer_json refactor
 * GNIP 34 - ExtJS->Jquery migration for non-spatial widgets
 * GNIP 35 - Black Box Integration Tests
-
+* GNIP 36 - Use Virtual Services to limit GetCapabilities size
 
 # GeoNode Improvement Proposals scheduled for release
 
