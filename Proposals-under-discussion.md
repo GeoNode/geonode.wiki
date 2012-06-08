@@ -29,6 +29,7 @@
 * GNIP 31 - Build System Refactor
 * GNIP 32 - Upgrade to GeoServer 2.2
 * GNIP 33 - viewer_json refactor
+* GNIP 34 - Black Box Integration Tests
 
 
 # GeoNode Improvement Proposals scheduled for release
