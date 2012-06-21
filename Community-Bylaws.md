@@ -20,10 +20,18 @@ Committers must:
 
 ## GeonNode Improvement Proposals (GNIPS)
 
-Committers must provide GeoNode Improvement Proposals for particularly destabilizing or far-reaching changes to the software.  A GeoNode Improvement Proposal is an opportunity for committers and users alike to provide feedback about the utility and quality of design of a proposed feature or architectural change.  It should be iteratively edited in response to community feedback.  After drafting a proposal, a committer should request review and feedback on the developers mailing list.  Other committers should review and provide feedback, also on the mailing list.  Feedback should take the form of:
+If a committer thinks a proposed change to the software is particularly destabilizing or far-reaching, that committer can upgrade the ticket for that change to a GeoNode Improvement Proposal (GNIP).  GNIP tickets are an opportunity for committers and users alike to provide feedback about the design of a proposed feature or architectural change.  The proposal should be iteratively edited in response to community feedback.
+
+To upgrade an issue to a GNIP, an active committer should give the ticket the 'GNIP' label in the issue tracker, and announce the issue on the developer mailing list.
+
+If a ticket has a GNIP label, its patch can't be committed unless it also has the 'Approved' label.  To be approved, it must pass community vote (see below).
+
+When the GNIP is announced, other committers should review and provide feedback in the issue comments.  Feedback should take the form of:
   * +1 (with optional comment)
   * -1, with mandatory rationale and suggestion for a better approach.  The suggestion may be omitted if the objection doesn't have a straightforward solution - we don't want to withhold feedback just because problems with a proposal are hard to solve.
 
-After receiving feedback, the proposal's author should discuss the feedback on the list if necessary and adjust the proposal in response.  A proposal is accepted when there are 3 +1 responses (including the author's implicit approval) and no -1 responses from committers; and no feedback is offered in 3 days.  If a proposal fails to receive multiple +1 responses within 5 days of the request for feedback it is rejected (but the author is free to draft similar proposals in the future.)  Any committer may reverse or withdraw votes on a proposal until the proposal is closed.
+After receiving feedback, the proposal's author should discuss the feedback on the list if necessary and adjust the proposal in response.
 
-If a user would like to submit a GNIP, they are welcome to draft one but should find an active committer willing to sponsor it through the process.
+A proposal can be Approved when there are 3 +1 responses (including the author's implicit approval) and no -1 responses from committers; and no feedback is offered in 3 days.  If a proposal fails to receive multiple +1 responses within 5 days of the request for feedback it is rejected and the issue should be **closed** (but the author is free to draft similar proposals in the future.)  Any committer may reverse or withdraw votes on a proposal until the proposal is closed.
+
+If a user would like to submit a GNIP, they are welcome to write it as a ticket but should find an active committer willing to promote it to GNIP status.
