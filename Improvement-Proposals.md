@@ -1,3 +1,5 @@
+## This document is deprecated.  For the current GeoNode process, please see [[Community Bylaws]]
+
 # GeoNode Improvement Proposals
 
 GeoNode Improvement Proposals (GNIP) are the formal mechanism used to manage any sort of major change to GeoNode.
