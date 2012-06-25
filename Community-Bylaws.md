@@ -16,7 +16,7 @@ Committers must:
   * review code contributions, which may come from other committers or from users.  Users must submit code externally to the main GeoNode repository (ie as a patch or a github pull request); committers can do this as well if they see review as particularly important (for example, a patch might affect a particularly crucial component of GeoNode, or a committer might be working in a part of the code that he is relatively unfamiliar with.)   A review should result in either (a) instructions on how to bring the code to a more acceptable condition or (b) merging the changes in and notifying the submitter that this has been done.
   * Committers also have the option to "self-review" and commit changes directly.  It is at the discretion of individual committers when this is appropriate, but it should be rare - we encourage committers to only use this option when they deem a change extremely safe.
 
-## GeonNode Improvement Proposals (GNIPS)
+## GeoNode Improvement Proposals (GNIPS)
 
 If a committer thinks a proposed change to the software is particularly destabilizing or far-reaching, that committer can upgrade the ticket for that change to a GeoNode Improvement Proposal (GNIP).  GNIP tickets are an opportunity for committers and users alike to provide feedback about the design of a proposed feature or architectural change.  The proposal should be iteratively edited in response to community feedback.
 
