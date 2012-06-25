@@ -1,3 +1,5 @@
+## This document is deprecated.  For the current GeoNode process, please see [[Community Bylaws]]
+
 # GeoNode Process
 
 These pages contain advice, guidelines, and policies for participating in the GeoNode community.
