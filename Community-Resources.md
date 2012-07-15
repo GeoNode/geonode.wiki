@@ -1,6 +1,6 @@
 * Repository
-  * master
-  * dev
+    * master
+    * dev
 * Issue Tracker
 * Pull Requests
 * GNIPs
@@ -12,8 +12,8 @@
 * Blog
 * Twitter
 * Lists
-  * User
-  * Developers
+    * User
+    * Developers
 * IRC
 * Releases
 * Packages
