@@ -1,15 +1,6 @@
 ## Committers
-The GeoNode community is divided into two groups - users and committers.  There are no requirements or responsibilities to be a GeoNode user.  To be a committer, you must be voted in by the existing committers (2 +1's and no -1's; a committer must initiate the vote.)  Non-committers are encouraged to engage in discussions on the mailing lists, code review, and issue reports to qualify them to be voted in as committers.  Committers include:
-  * Andreas Hocevar
-  * Bart van den Eijnden
-  * David Winslow
-  * Gabriel Roldan
-  * Ariel Nunez
-  * Ivan Willig
-  * Jeff Johnson
-  * Seb Benthall, _emeritus_
-  * Luke Tucker, _emeritus_
-  * Rolando Peńate, _emeritus_
+The GeoNode community is divided into two groups - users and committers.  There are no requirements or responsibilities to be a GeoNode user.  To be a committer, you must be voted in by the existing committers (2 +1's and no -1's; a committer must initiate the vote.)  Non-committers are encouraged to engage in discussions on the mailing lists, code review, and issue reports to qualify them to be voted in as committers.  Committers (or PRIMARY AUTHORS) can be found in the [AUTHORS file](https://github.com/GeoNode/geonode/blob/dev/AUTHORS)
+ 
   
 Committers must:
   * make useful contributions to the project in the form of commits at least once in a 6-month period, else they fall back to "committer emeritus" status.  A committer emeritus has no special involvement in the project, but may request committer privileges from the current body of committers.
