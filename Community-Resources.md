@@ -5,7 +5,7 @@
 * Pull Requests https://github.com/GeoNode/geonode/pulls
 * GNIPs https://github.com/GeoNode/geonode/wiki/Proposals-under-discussion
 * Wiki https://github.com/GeoNode/geonode/wiki
-* Pages
+* Pages http://github.com/geonode/geonode.github.com (published to http://geonode.github.com)
 * Docs http://docs.geonode.org/en/latest/index.html
 * Testing Server http://geonode-testing.dev.opengeo.org:8080
 * Demo Server http://demo.geonode.org/
