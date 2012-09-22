@@ -2,7 +2,7 @@
 
 [[Community Bylaws]]
 
-Deprecated Process documents:
+[[Community Resources]]
 
 [[GeoNode Development Process|GeoNode Process]]
 
@@ -11,3 +11,7 @@ Deprecated Process documents:
 [[Roadmap Items]]
 
 [[GeoNode Links]]
+
+[[GeoNode Projects]]
+
+[[Localization]]
