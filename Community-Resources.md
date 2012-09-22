@@ -9,11 +9,14 @@
 * Docs http://docs.geonode.org/en/latest/index.html
 * Testing Server http://geonode-testing.dev.opengeo.org:8090
 * Demo Server http://demo.geonode.org/
+* UI Dev site http://ui.dev.geonode.org/
+* UI/UX Development Site https://sites.google.com/a/opengeo.org/geonode-ui/
 * Blog http://geonode.org/
 * Twitter https://twitter.com/geonode
 * Lists
     * User https://groups.google.com/forum/#!forum/geonode-users
     * Developers https://groups.google.com/a/opengeo.org/group/geonode-dev/topics
+    * Regional (Latin America, Caribbean, Indonesia etc)
 * IRC irc://irc.freenode.net/geonode (logs?)
 * Releases http://dev.geonode.org/release/
 * Packages https://launchpad.net/~geonode
