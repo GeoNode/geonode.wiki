@@ -1,3 +1,4 @@
+* GitHub Organization http://github.com/GeoNode
 * Repository https://github.com/GeoNode/geonode
     * master https://github.com/GeoNode/geonode/tree/master
     * dev https://github.com/GeoNode/geonode/tree/dev
