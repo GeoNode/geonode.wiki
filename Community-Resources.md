@@ -21,7 +21,8 @@
     * Regional (Latin America, Caribbean, Indonesia etc)
 * IRC irc://irc.freenode.net/geonode (logs?)
 * Releases http://dev.geonode.org/release/
-* Packages https://launchpad.net/~geonode
+* Packages
+    * https://launchpad.net/~geonode
     * https://launchpad.net/~geonode/+archive/release
     * https://launchpad.net/~geonode/+archive/testing
     * https://launchpad.net/~geonode/+archive/snapshots
