@@ -9,8 +9,8 @@ Roadmap Items
 
 [[ROADMAP - Time Controls on Map]] (Development Stage)
 
-[[ROADMAP Improved Layer Search]] (Development Stage)
+[[ROADMAP - Improved Layer Search]] (Development Stage)
 
-[[ROADMAP LDAP Authentication]] (Under discussion)
+[[ROADMAP - LDAP Authentication]] (Under discussion)
 
 [[ROADMAP - Groups]] (Development Stage)
