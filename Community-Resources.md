@@ -7,7 +7,7 @@
 * Wiki https://github.com/GeoNode/geonode/wiki
 * Pages http://github.com/geonode/geonode.github.com (published to http://geonode.github.com)
 * Docs http://docs.geonode.org/en/latest/index.html
-* Testing Server http://geonode-testing.dev.opengeo.org:8080
+* Testing Server http://geonode-testing.dev.opengeo.org:8090
 * Demo Server http://demo.geonode.org/
 * Blog http://geonode.org/
 * Twitter https://twitter.com/geonode
