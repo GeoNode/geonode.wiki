@@ -1,9 +1,9 @@
 Roadmap Items
 -------------
 
-[[ROADMAP "Rock Solid" 1.1 Release]] (Development Stage)
+[[ROADMAP - "Rock Solid" 1.1 Release]] (Development Stage)
 
-[[ROADMAP Public API's and Interfaces]] (Under discussion)
+[[ROADMAP - Public API's and Interfaces]] (Under discussion)
 
 [[ROADMAP Add Remote WMS Service to Search]] (Development Stage)
 
@@ -13,4 +13,4 @@ Roadmap Items
 
 [[ROADMAP LDAP Authentication]] (Under discussion)
 
-[[ROADMAP Groups]] (Development Stage)
+[[ROADMAP - Groups]] (Development Stage)
