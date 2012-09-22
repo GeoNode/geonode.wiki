@@ -1,16 +1,6 @@
 # Welcome to the GeoNode Wiki.
 
-[[Community Bylaws]]
-
 [[Community Resources]]
-
-[[GeoNode Development Process|GeoNode Process]]
-
-[[GeoNode Improvement Proposals|Proposals-under-discussion]]
-
-[[Roadmap]]
-
-[[Roadmap Items]]
 
 [[GeoNode Links]]
 
@@ -18,8 +8,18 @@
 
 [[Localization]]
 
+[[GeoNode Development Process|GeoNode Process]]
+
 [[Contributing to GeoNode]]
 
 [[Patch-Review-Process]]
 
 [[Review-criteria]]
+
+[[Roadmap]]
+
+[[Roadmap Items]]
+
+[[GeoNode Improvement Proposals|Proposals-under-discussion]]
+
+[[Community Bylaws]]
