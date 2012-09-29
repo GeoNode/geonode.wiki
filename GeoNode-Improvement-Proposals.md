@@ -26,7 +26,7 @@
 * GNIP 38 - JavaScript Requirements Handling refactor
 * GNIP 39 - Javascript Testing Framework Implementation
 
-## GeoNode Improvements Completed & Scheduled for Release
+## Completed &/or Scheduled for Release
 
 * [[GNIP-2---Template-refactor:-Conventions-and-extensions]]
 * [[GNIP-3---Merge-geonode-integration-and-geonode]]
