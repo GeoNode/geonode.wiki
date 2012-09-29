@@ -45,3 +45,5 @@
 * GNIP 31 - Build System Refactor
 * GNIP 32 - Upgrade to GeoServer 2.2
 * GNIP 33 - viewer_json refactor
+
+## Released
