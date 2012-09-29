@@ -7,9 +7,9 @@
 * [[GNIP-23---Add-GeoRSS-Layers-such-as-Picasa-and-Youtube-Feeds]]
 * [[GNIP-24---Map-Revision-History]]
 * [[GNIP-26---Load-Layers-to-a-Map-without-GetCapabilities-Requests]]
-* GNIP 35 - Black Box Integration Tests
-* GNIP 36 - Use Virtual Services to limit GetCapabilities size
-* GNIP 37 - HTTP Client code refactor
+* [[GNIP 35 - Black Box Integration Tests]]
+* [[GNIP 36 - Use Virtual Services to limit GetCapabilities size]]
+* [[GNIP 37 - HTTP Client code refactor]]
 
 ## Active
 
@@ -22,9 +22,9 @@
 * [[GNIP-15---New-Search-Frontend-(Page-+-Map-Composer)]]
 * [[GNIP-16---Remote-Services]]
 * [[GNIP-17----Data-Conversion-on-Upload-Import]]
-* GNIP 34 - ExtJS->Jquery migration for non-spatial widgets
-* GNIP 38 - JavaScript Requirements Handling refactor
-* GNIP 39 - Javascript Testing Framework Implementation
+* [[GNIP 34 - ExtJS->Jquery migration for non-spatial widgets]]
+* [[GNIP 38 - JavaScript Requirements Handling refactor]]
+* [[GNIP 39 - Javascript Testing Framework Implementation]]
 
 ## Completed and/or Scheduled for Release
 
@@ -42,8 +42,8 @@
 * [[GNIP-28---Adoption-of-Twitter-Bootstrap-CSS-Framework]]
 * [[GNIP-29---Code-Repository-Reorganization]]
 * [[GNIP-30----Split-out-geonode.maps-into-2-modules]]
-* GNIP 31 - Build System Refactor
-* GNIP 32 - Upgrade to GeoServer 2.2
-* GNIP 33 - viewer_json refactor
+* [[GNIP 31 - Build System Refactor]]
+* [[GNIP 32 - Upgrade to GeoServer 2.2]]
+* [[GNIP 33 - viewer_json refactor]]
 
 ## Released
