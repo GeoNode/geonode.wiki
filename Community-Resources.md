@@ -5,7 +5,7 @@
     * dev https://github.com/GeoNode/geonode/tree/dev
     * Issue Tracker https://github.com/GeoNode/geonode/issues
     * Pull Requests https://github.com/GeoNode/geonode/pulls
-    * GNIPs https://github.com/GeoNode/geonode/wiki/Proposals-under-discussion
+    * GNIPs https://github.com/GeoNode/geonode/wiki/GeoNode-Improvement-Proposals
     * Wiki https://github.com/GeoNode/geonode/wiki
 * Pages http://github.com/geonode/geonode.github.com (published to http://geonode.github.com)
 * Docs http://docs.geonode.org/en/latest/index.html
