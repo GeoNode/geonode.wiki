@@ -20,6 +20,6 @@
 
 [[Roadmap Items]]
 
-[[GeoNode Improvement Proposals|Proposals-under-discussion]]
+[[GeoNode Improvement Proposals]]
 
 [[Community Bylaws]]
