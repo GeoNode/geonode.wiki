@@ -1,11 +1,19 @@
 # GeoNode Improvement Proposals under discussion
 
 * [[GNIP-1----Securing-GeoNode-Proxies]]
-* [[GNIP-2---Template-refactor:-Conventions-and-extensions]]
-* [[GNIP-3---Merge-geonode-integration-and-geonode]]
-* [[GNIP-4-----Accept-XML-Metadata-with-Uploaded-Layer-Data]]
-* [[GNIP-5----Abstract-OGC:CSW-Functionality]]
-* [[GNIP-6----CSW-Metadata-Format-Transformation]]
+* [[GNIP-16---Remote-Services]]
+* [[GNIP-18---GeoNode-API]]
+* [[GNIP-21-–-Create-New-Vector-Layers-and-Add-Edit-Delete-Layer-Features]]
+* [[GNIP-22---Display-Layers-from-Remote-ArcGIS-REST-servers]]
+* [[GNIP-23---Add-GeoRSS-Layers-such-as-Picasa-and-Youtube-Feeds]]
+* [[GNIP-24---Map-Revision-History]]
+* [[GNIP-26---Load-Layers-to-a-Map-without-GetCapabilities-Requests]]
+* GNIP 35 - Black Box Integration Tests
+* GNIP 36 - Use Virtual Services to limit GetCapabilities size
+* GNIP 37 - HTTP Client code refactor
+
+# Active Proposals
+
 * [[GNIP-7---Django-projects-compatibility]]
 * [[GNIP-8---Groups-and-Group-Permissions]]
 * [[GNIP-9---Profile-Migration-to-idios]]
@@ -13,33 +21,25 @@
 * [[GNIP-13---Collections]]
 * [[GNIP-14---New-Search-Backend-(to-use-django-haystack)]]
 * [[GNIP-15---New-Search-Frontend-(Page-+-Map-Composer)]]
-* [[GNIP-16---Remote-Services]]
 * [[GNIP-17----Data-Conversion-on-Upload-Import]]
-* [[GNIP-18---GeoNode-API]]
+* GNIP 34 - ExtJS->Jquery migration for non-spatial widgets
+
+# GeoNode Improvements Completed & Scheduled for Release
+
+* [[GNIP-2---Template-refactor:-Conventions-and-extensions]]
+* [[GNIP-3---Merge-geonode-integration-and-geonode]]
+* [[GNIP-4-----Accept-XML-Metadata-with-Uploaded-Layer-Data]]
+* [[GNIP-5----Abstract-OGC:CSW-Functionality]]
+* [[GNIP-6----CSW-Metadata-Format-Transformation]]
+* [[GNIP-11---Feedback-and-Social-SharingFeatures]]
+* [[GNIP-12---Tagging-(with-Migration)]]
+* [[GNIP-19---GeoNode-Migrations]]
 * [[GNIP 20 - Rename geonode.core to geonode.security and migrate unrelated tests|Gnip-20]]
-* [[GNIP-21-–-Create-New-Vector-Layers-and-Add-Edit-Delete-Layer-Features]]
-* [[GNIP-22---Display-Layers-from-Remote-ArcGIS-REST-servers]]
-* [[GNIP-23---Add-GeoRSS-Layers-such-as-Picasa-and-Youtube-Feeds]]
-* [[GNIP-24---Map-Revision-History]]
 * [[GNIP-25---LayerAttribute-Model-for-Customizing-Feature-Info-Results]]
-* [[GNIP-26---Load-Layers-to-a-Map-without-GetCapabilities-Requests]]
 * [[GNIP-27--CSW-Django-Backend-Support]]
+* [[GNIP-28---Adoption-of-Twitter-Bootstrap-CSS-Framework]]
 * [[GNIP-29---Code-Repository-Reorganization]]
 * [[GNIP-30----Split-out-geonode.maps-into-2-modules]]
 * GNIP 31 - Build System Refactor
 * GNIP 32 - Upgrade to GeoServer 2.2
 * GNIP 33 - viewer_json refactor
-* GNIP 34 - ExtJS->Jquery migration for non-spatial widgets
-* GNIP 35 - Black Box Integration Tests
-* GNIP 36 - Use Virtual Services to limit GetCapabilities size
-* GNIP 37 - HTTP Client code refactor
-
-# GeoNode Improvement Proposals scheduled for release
-
-* [[GNIP-28---Adoption-of-Twitter-Bootstrap-CSS-Framework]]
-
-# GeoNode Improvements Completed
-
-* [[GNIP-11---Feedback-and-Social-SharingFeatures]]
-* [[GNIP-12---Tagging-(with-Migration)]]
-* [[GNIP-19---GeoNode-Migrations]]
