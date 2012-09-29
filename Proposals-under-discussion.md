@@ -1,7 +1,6 @@
 # GeoNode Improvement Proposals under discussion
 
 * [[GNIP-1----Securing-GeoNode-Proxies]]
-* [[GNIP-16---Remote-Services]]
 * [[GNIP-18---GeoNode-API]]
 * [[GNIP-21-–-Create-New-Vector-Layers-and-Add-Edit-Delete-Layer-Features]]
 * [[GNIP-22---Display-Layers-from-Remote-ArcGIS-REST-servers]]
@@ -21,8 +20,11 @@
 * [[GNIP-13---Collections]]
 * [[GNIP-14---New-Search-Backend-(to-use-django-haystack)]]
 * [[GNIP-15---New-Search-Frontend-(Page-+-Map-Composer)]]
+* [[GNIP-16---Remote-Services]]
 * [[GNIP-17----Data-Conversion-on-Upload-Import]]
 * GNIP 34 - ExtJS->Jquery migration for non-spatial widgets
+* GNIP 38 - JavaScript Requirements Handling refactor
+* GNIP 39 - Javascript Testing Framework Implementation
 
 # GeoNode Improvements Completed & Scheduled for Release
 
