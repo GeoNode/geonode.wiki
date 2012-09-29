@@ -79,6 +79,8 @@ See discussion on the geonode-dev list here
 
 https://groups.google.com/a/opengeo.org/group/geonode-dev/browse_thread/thread/0ba863b9a26286fc
  
+Initial implementation in https://github.com/GeoNode/geonode/pull/394
+
 ******
 Voting
 ******
