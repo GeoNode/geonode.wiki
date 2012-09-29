@@ -1,4 +1,4 @@
-## GeoNode Improvement Proposals under discussion
+## Under discussion
 
 * [[GNIP-1----Securing-GeoNode-Proxies]]
 * [[GNIP-18---GeoNode-API]]
