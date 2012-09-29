@@ -1,0 +1,1 @@
+# Gnip 32 upgrade to geoserver 2.2
