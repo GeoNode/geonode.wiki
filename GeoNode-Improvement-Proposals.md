@@ -1,4 +1,4 @@
-# GeoNode Improvement Proposals under discussion
+## GeoNode Improvement Proposals under discussion
 
 * [[GNIP-1----Securing-GeoNode-Proxies]]
 * [[GNIP-18---GeoNode-API]]
@@ -11,7 +11,7 @@
 * GNIP 36 - Use Virtual Services to limit GetCapabilities size
 * GNIP 37 - HTTP Client code refactor
 
-# Active Proposals
+## Active Proposals
 
 * [[GNIP-7---Django-projects-compatibility]]
 * [[GNIP-8---Groups-and-Group-Permissions]]
@@ -26,7 +26,7 @@
 * GNIP 38 - JavaScript Requirements Handling refactor
 * GNIP 39 - Javascript Testing Framework Implementation
 
-# GeoNode Improvements Completed & Scheduled for Release
+## GeoNode Improvements Completed & Scheduled for Release
 
 * [[GNIP-2---Template-refactor:-Conventions-and-extensions]]
 * [[GNIP-3---Merge-geonode-integration-and-geonode]]
