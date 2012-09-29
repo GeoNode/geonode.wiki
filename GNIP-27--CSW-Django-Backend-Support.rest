@@ -55,6 +55,8 @@ Do nothing
 Feedback
 ********
 
+Implemented as part of https://github.com/GeoNode/geonode/pull/387
+
 ******
 Voting
 ******
