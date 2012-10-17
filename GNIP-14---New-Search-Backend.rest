@@ -88,7 +88,9 @@ Some original discussion is found on the geonode-dev list here.
 
 https://groups.google.com/a/opengeo.org/group/geonode-dev/browse_thread/thread/a3c2a00f4ccfbd6a
 
-Need to start a new thread for this work.
+New thread for this here:
+
+https://groups.google.com/a/opengeo.org/d/topic/geonode-dev/QhoqJ0j09zA/discussion
  
 ******
 Voting
