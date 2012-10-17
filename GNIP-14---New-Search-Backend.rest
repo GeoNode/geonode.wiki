@@ -24,6 +24,8 @@ State
 =====
 For Review and Comment
 
+Pull Request Submitted: https://github.com/GeoNode/geonode/pull/425
+
 Specifics
 .........
 
@@ -72,6 +74,11 @@ Additional work could be done to ensure that the current results returned are wh
 Alternatives
 ============
 Do nothing. GeoNode's current search functionality works as is, but has severe limitations.
+
+Follow Up
+=========
+
+Remove the old search implementations from `geonode/maps/views.py` and `geonode/layers/views.py`.
  
 ********
 Feedback
