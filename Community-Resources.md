@@ -9,10 +9,12 @@
     * Wiki https://github.com/GeoNode/geonode/wiki
 * Pages http://github.com/geonode/geonode.github.com (published to http://geonode.github.com)
 * Docs http://docs.geonode.org/en/latest/index.html
-* Testing Server http://geonode-testing.dev.opengeo.org:8090
+* Testing Infrastructure
+    * Jenkins http://geonode-testing.dev.opengeo.org:8090
+    * Travis-CI https://travis-ci.org/#!/GeoNode/geonode
 * Demo Server http://demo.geonode.org/
 * UI Dev site http://ui.dev.geonode.org/
-* UI/UX Development Site https://sites.google.com/a/opengeo.org/geonode-ui/
+* UI/UX Review Site https://sites.google.com/a/opengeo.org/geonode-ui/
 * Blog http://geonode.org/
 * Twitter https://twitter.com/geonode
 * Lists
@@ -26,6 +28,6 @@
     * https://launchpad.net/~geonode/+archive/release
     * https://launchpad.net/~geonode/+archive/testing
     * https://launchpad.net/~geonode/+archive/snapshots
-* Bylaws https://github.com/GeoNode/geonode/wiki/Community-Bylaws
+* Community Bylaws https://github.com/GeoNode/geonode/wiki/Community-Bylaws
 * Roadmap https://github.com/GeoNode/geonode/wiki/Roadmap-Items
 * Links https://github.com/GeoNode/geonode/wiki/Geonode-Links
