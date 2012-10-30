@@ -2,7 +2,6 @@
 
 * [[GNIP-1----Securing-GeoNode-Proxies]]
 * [[GNIP-18---GeoNode-API]]
-* [[GNIP-21-–-Create-New-Vector-Layers-and-Add-Edit-Delete-Layer-Features]]
 * [[GNIP-22---Display-Layers-from-Remote-ArcGIS-REST-servers]]
 * [[GNIP-23---Add-GeoRSS-Layers-such-as-Picasa-and-Youtube-Feeds]]
 * [[GNIP-24---Map-Revision-History]]
@@ -37,6 +36,7 @@
 * [[GNIP-14---New-Search-Backend]]
 * [[GNIP-19---GeoNode-Migrations]]
 * [[GNIP 20 - Rename geonode.core to geonode.security and migrate unrelated tests|Gnip-20]]
+* [[GNIP-21-–-Create-New-Vector-Layers-and-Add-Edit-Delete-Layer-Features]]
 * [[GNIP-25---LayerAttribute-Model-for-Customizing-Feature-Info-Results]]
 * [[GNIP-27--CSW-Django-Backend-Support]]
 * [[GNIP-28---Adoption-of-Twitter-Bootstrap-CSS-Framework]]
