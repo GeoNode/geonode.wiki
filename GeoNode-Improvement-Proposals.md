@@ -14,8 +14,6 @@
 
 * [[GNIP-7---Django-projects-compatibility]]
 * [[GNIP-8---Groups-and-Group-Permissions]]
-* [[GNIP-9---Profile-Migration-to-idios]]
-* [[GNIP-10---Notifications-Messages-and-Announcements]]
 * [[GNIP-13---Collections]]
 * [[GNIP-15---New-Search-Frontend-(Page-+-Map-Composer)]]
 * [[GNIP-16---Remote-Services]]
@@ -31,6 +29,8 @@
 * [[GNIP-4-----Accept-XML-Metadata-with-Uploaded-Layer-Data]]
 * [[GNIP-5----Abstract-OGC:CSW-Functionality]]
 * [[GNIP-6----CSW-Metadata-Format-Transformation]]
+* [[GNIP-9---Profile-Migration-to-idios]]
+* [[GNIP-10---Notifications-Messages-and-Announcements]]
 * [[GNIP-11---Feedback-and-Social-SharingFeatures]]
 * [[GNIP-12---Tagging-(with-Migration)]]
 * [[GNIP-14---New-Search-Backend]]
