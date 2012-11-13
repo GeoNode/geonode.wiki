@@ -3,6 +3,9 @@
 ## Overview
 Add functionality to display GeoRSS feeds such as Picasa and Youtube as layers on a map.
 
+##Pull Requests
+https://github.com/opengeo/gxp/pull/161
+
 ## Proposed by
 Matt Bertrand
 
@@ -10,13 +13,13 @@ Matt Bertrand
 TBD.
 
 ## State
-Generic GeoRSS feed source: [FeedSource.js](https://github.com/cga-harvard/cga-worldmap/blob/master/src/geonode-client/app/static/script/app/GeoExplorer/FeedSource.js) - extends LayerSource
+Generic GeoRSS feed source: [FeedSource.js]https://github.com/cga-harvard/gxp/blob/devfeeds/src/script/plugins/FeedSource.js) - extends LayerSource
 
-Picasa: [PicasaFeedSource.js](https://github.com/cga-harvard/cga-worldmap/blob/master/src/geonode-client/app/static/script/app/GeoExplorer/PicasaFeedSource.js) - extends FeedSource, includes custom format.
+Picasa: [PicasaFeedSource.js](https://github.com/cga-harvard/gxp/blob/devfeeds/src/script/plugins/PicasaFeedSource.js) - extends FeedSource, includes custom format.
 
-Youtube: [YoutubeFeedSource.js](https://github.com/cga-harvard/cga-worldmap/blob/master/src/geonode-client/app/static/script/app/GeoExplorer/YouTubeFeedSource.js) - extends FeedSource, includes custom format.
+Youtube: [YoutubeFeedSource.js](https://github.com/cga-harvard/gxp/blob/devfeeds/src/script/plugins/YouTubeFeedSource.js) - extends FeedSource, includes custom format.
 
-[FeedSourceDialog](https://github.com/cga-harvard/cga-worldmap/blob/master/src/geonode-client/app/static/script/app/GeoExplorer/FeedSourceDialog.js) - UI for adding feeds, includes styling options. 
+[FeedSourceDialog](https://github.com/cga-harvard/gxp/blob/devfeeds/src/script/widgets/FeedSourceDialog.js) - UI for adding feeds, includes styling options. 
 
 ![GeoRSS Feed UI](http://i.imgur.com/zUI13.png)
 
