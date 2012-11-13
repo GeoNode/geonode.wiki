@@ -13,7 +13,7 @@ Matt Bertrand
 TBD.
 
 ## State
-Generic GeoRSS feed source: [FeedSource.js]https://github.com/cga-harvard/gxp/blob/devfeeds/src/script/plugins/FeedSource.js) - extends LayerSource
+Generic GeoRSS feed source: [FeedSource.js](https://github.com/cga-harvard/gxp/blob/devfeeds/src/script/plugins/FeedSource.js) - extends LayerSource
 
 Picasa: [PicasaFeedSource.js](https://github.com/cga-harvard/gxp/blob/devfeeds/src/script/plugins/PicasaFeedSource.js) - extends FeedSource, includes custom format.
 
