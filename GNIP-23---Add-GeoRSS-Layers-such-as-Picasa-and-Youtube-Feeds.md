@@ -21,7 +21,9 @@ Youtube: [YoutubeFeedSource.js](https://github.com/cga-harvard/gxp/blob/devfeeds
 
 [FeedSourceDialog](https://github.com/cga-harvard/gxp/blob/devfeeds/src/script/widgets/FeedSourceDialog.js) - UI for adding feeds, includes styling options. 
 
-![GeoRSS Feed UI](http://i.imgur.com/zUI13.png)
+![GeoRSS Feed UI](http://i.imgur.com/NwlMI.png)
+
+![GeoRSS Feed UI](http://i.imgur.com/5mpvb.png)
 
 ## Motivation
 This feature was present on the original version of AfricaMap and needed to be available in WorldMap.
