@@ -21,6 +21,7 @@
 * [[GNIP 34 - ExtJS->Jquery migration for non-spatial widgets]]
 * [[GNIP 38 - JavaScript Requirements Handling refactor]]
 * [[GNIP 39 - Javascript Testing Framework Implementation]]
+* [[GNIP-40---Use-Standard-GeoExplorer-(vs-custom-geonode-client)]]
 
 ## Completed and/or Scheduled for Release
 
