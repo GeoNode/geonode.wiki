@@ -23,6 +23,7 @@
 * [[GNIP 39 - Javascript Testing Framework Implementation]]
 * [[GNIP-40---Use-Standard-GeoExplorer-(vs-custom-geonode-client)]]
 * [[GNIP-41---Printing-System-Replacement]]
+* [[GNIP-42---GeoNode-Portals]]
 
 ## Completed and/or Scheduled for Release
 
