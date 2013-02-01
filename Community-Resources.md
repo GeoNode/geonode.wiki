@@ -8,6 +8,10 @@
     * GNIPs https://github.com/GeoNode/geonode/wiki/GeoNode-Improvement-Proposals
     * Wiki https://github.com/GeoNode/geonode/wiki
 * Pages http://github.com/geonode/geonode.github.com (published to http://geonode.github.com)
+* Workshops http://github.com/geonode/geonode-workshops published to:
+    * http://geonode.github.com/workshops/user/
+    * http://geonode.github.com/workshops/admin/
+    * http://geonode.github.com/workshops/devel/
 * Docs http://docs.geonode.org/en/latest/index.html
 * Testing Infrastructure
     * Jenkins http://geonode-testing.dev.opengeo.org:8090
