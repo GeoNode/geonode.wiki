@@ -17,6 +17,7 @@
     * Jenkins http://geonode-testing.dev.opengeo.org:8090
     * Travis-CI https://travis-ci.org/#!/GeoNode/geonode
 * Demo Server http://demo.geonode.org/
+* Latest Alpha http://alpha.dev.geonode.org/
 * UI Dev site http://ui.dev.geonode.org/
 * UI/UX Review Site https://sites.google.com/a/opengeo.org/geonode-ui/
 * Blog http://geonode.org/
