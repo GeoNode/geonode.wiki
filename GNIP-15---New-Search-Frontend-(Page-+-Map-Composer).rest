@@ -15,6 +15,8 @@ https://github.com/jj0hns0n/geonode/tree/new_search
 An example of it running is here
 
 http://mapstory.dev.opengeo.org/maps/newsearch
+
+This is now complete in master.
  
 Proposed By
 ===========
@@ -24,12 +26,12 @@ Jeffrey Johnson
 Assigned to Release
 ===================
 
-TBD
+2.0
  
 State
 =====
 
-For Review and Comment
+Completed (in Master ... thanks @simod)
  
 ***********
 Motivation
@@ -46,7 +48,7 @@ It is proposed to develop a new search front end page (html templates + css + js
 Issues
 ======
 
-TODO
+File in GitHub against master.
 
 Testing
 =======
@@ -69,3 +71,5 @@ https://groups.google.com/a/opengeo.org/group/geonode-dev/browse_thread/thread/0
 ******
 Voting
 ******
+
++1 Jeffrey Johnson
