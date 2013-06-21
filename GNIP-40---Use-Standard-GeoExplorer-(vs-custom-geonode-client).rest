@@ -17,7 +17,7 @@ Assigned to Release
  
 State
 =====
-For Review and Comment
+Complete in master. Thanks @bartvde for the integration work at the Utrecht Sprint and @ingenieroariel for the packaging of django-geoexplorer. @mweisman, looking forward to the next suite release.
  
 **********
 Motivation
@@ -46,6 +46,10 @@ Do nothing.
 Feedback
 ********
  
+Complete in Master. Tested on http://beta.dev.geonode.org/
+
 ******
 Voting
 ******
+
++1 Jeffrey Johnson
