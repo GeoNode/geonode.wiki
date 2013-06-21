@@ -13,18 +13,21 @@
     * http://geonode.github.com/workshops/admin/
     * http://geonode.github.com/workshops/devel/
 * Docs http://docs.geonode.org/en/latest/index.html
+* Read the Docs project https://readthedocs.org/projects/geonode/
 * Testing Infrastructure
     * Jenkins http://geonode-testing.dev.opengeo.org:8090
     * Travis-CI https://travis-ci.org/#!/GeoNode/geonode
+* Transifex project https://www.transifex.com/projects/p/geonode
+* Ohloh https://www.ohloh.net/p/geonode
 * Demo Server http://demo.geonode.org/
-* Latest Alpha http://alpha.dev.geonode.org/
-* UI Dev site http://ui.dev.geonode.org/
+* Latest Beta http://beta.dev.geonode.org/
 * UI/UX Review Site https://sites.google.com/a/opengeo.org/geonode-ui/
 * Blog http://geonode.org/
 * Twitter https://twitter.com/geonode
 * Lists
     * User https://groups.google.com/forum/#!forum/geonode-users
     * Developers https://groups.google.com/a/opengeo.org/group/geonode-dev/topics
+    * Announcements https://groups.google.com/a/opengeo.org/forum/#!forum/geonode-announcements
     * Regional (Latin America, Caribbean, Indonesia etc)
 * IRC irc://irc.freenode.net/geonode (logs?)
 * Releases http://dev.geonode.org/release/
