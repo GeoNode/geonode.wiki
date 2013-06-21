@@ -22,12 +22,12 @@ Jeffrey Johnson
 Assigned to Release
 ===================
 
-TBD
+2.0
  
 State
 =====
 
-For Review and Comment
+Complete in Master (using geoserver suite importer backend)
  
 **********
 Motivation
@@ -44,12 +44,14 @@ It is proposed to develop new functionality in GeoNode to do conversion of these
 Issues
 ======
 
-TODO: Many!!
+File against main Issue Tracker
 
 Testing
 =======
 
 This functionality will require *extensive* and *thorough* integration tests to verify that it works correctly and handles for errors or invalid data appropriately.
+
+Thanks to @ischneider for the tests here https://github.com/GeoNode/geonode/tree/master/geonode/upload/tests
  
 Alternatives
 ============
@@ -67,3 +69,5 @@ https://groups.google.com/a/opengeo.org/group/geonode-dev/browse_thread/thread/9
 ******
 Voting
 ******
+
++1 Jeffrey Johnson
