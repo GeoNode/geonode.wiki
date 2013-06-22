@@ -49,7 +49,8 @@
 * [[GNIP 38 - JavaScript Requirements Handling refactor]]
 * [[GNIP 39 - Javascript Testing Framework Implementation]]
 * [[GNIP-40---Use-Standard-GeoExplorer-(vs-custom-geonode-client)]]
-* [[GNIP 43 - Uploader Javascript Refactor]]
+* [[GNIP 44 - Uploader Javascript Refactor]]
+
 ## Released
 
 * 2.0b11
