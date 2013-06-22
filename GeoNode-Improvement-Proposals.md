@@ -6,7 +6,7 @@
 * [[GNIP 35 - Black Box Integration Tests]]
 * [[GNIP 36 - Use Virtual Services to limit GetCapabilities size]]
 * [[GNIP 37 - HTTP Client code refactor]]
-* [[GNIP 41 - Upgrade to GeoServer 2.3]]
+* [[GNIP 43 - Upgrade to GeoServer 2.3]]
 
 ## Active
 
@@ -49,7 +49,7 @@
 * [[GNIP 38 - JavaScript Requirements Handling refactor]]
 * [[GNIP 39 - Javascript Testing Framework Implementation]]
 * [[GNIP-40---Use-Standard-GeoExplorer-(vs-custom-geonode-client)]]
-
+* [[GNIP 43 - Uploader Javascript Refactor]]
 ## Released
 
 * 2.0b11
