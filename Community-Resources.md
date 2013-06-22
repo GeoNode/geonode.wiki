@@ -32,6 +32,7 @@
 * IRC irc://irc.freenode.net/geonode (logs?)
 * Releases http://dev.geonode.org/release/
 * Packages
+    * https://pypi.python.org/pypi/GeoNode
     * https://launchpad.net/~geonode
     * https://launchpad.net/~geonode/+archive/release
     * https://launchpad.net/~geonode/+archive/testing
