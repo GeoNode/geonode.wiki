@@ -13,6 +13,10 @@ Initial work under this proposal has been done by Jeffrey Johnson
 https://github.com/jj0hns0n/geonode/tree/remote_services
 
 https://github.com/jj0hns0n/geonode/tree/contrib-refactor/geonode/contrib/services
+
+Some notes on preliminary experimentation with this branch by Matt Bertrand here:
+
+https://docs.google.com/document/d/1hg2NMVC1uTnaOIehxcqW6_G71ISpKxiGfrUcgQZrzBU/edit?usp=sharing
  
 Proposed By
 ===========
