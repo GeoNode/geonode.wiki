@@ -11,6 +11,7 @@ It is proposed to add functionality to GeoNode that allows users to configure ex
 Initial work under this proposal has been done by Jeffrey Johnson
 
 https://github.com/jj0hns0n/geonode/tree/remote_services
+https://github.com/jj0hns0n/geonode/tree/contrib-refactor/geonode/contrib/services
  
 Proposed By
 ===========
