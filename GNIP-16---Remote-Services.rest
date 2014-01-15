@@ -44,8 +44,10 @@ It is proposed to add a new Service class to geonode.maps.models that will conta
 
 Issues
 ======
-
-TODO: MANY!
+* A lot of issues.
+* Requires modifications to the current Layer model (Foreign key to the Service model).
+* Typenames on the Layer object are unique, we need to ensure uniqueness for remote services.
+* Supported external service endpoints have very different structures.
 
 Testing
 =======
