@@ -49,7 +49,7 @@ Issues
 * A lot of issues.
 * Requires modifications to the current Layer model (Foreign key to the Service model).
 * Requires new Service model.
-* Requires new page for "Registering" Services".
+* Requires new page for "Registering" Services". Ideally, user should just enter a URL and app would somehow figure out what type of service it is.
 * Needs a "New Layer Page" (vs Upload Layer Page), 
 * Typenames on the Layer object are unique, we need to ensure uniqueness for remote services.
 * Supported external service endpoints have very different structures.
