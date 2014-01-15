@@ -1,10 +1,10 @@
-=================================================
+=========================
 GNIP 16 - Remote Services
-=================================================
+=========================
  
-***********
+********
 Overview
-***********
+********
 
 It is proposed to add functionality to GeoNode that allows users to configure external OGC services (WMS/WFS/WCS/CSW primarily) to be included in a GeoNode site. The various ways that an external service/layer could be configured has been discussed on the geonode list (see here https://groups.google.com/a/opengeo.org/group/geonode-dev/browse_thread/thread/7815b2b724ec4d94/cf33c41672230a36?lnk=gst&q=federation#cf33c41672230a36).
 
