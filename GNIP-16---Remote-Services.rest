@@ -63,7 +63,7 @@ Issues
         * Need to guess what kind of service type child services are, assume WMS?
 * Use separate models for service and supported service types? For example, Server 1 supports WMS & WFS, Server 2 supports WFS & WCS, Server 3 supports WMS & TMS, etc
 * Encoding - Is it important to know which encoding remote layers are in?  Let user choose during service registration?
-* Remote services need to be added to proxy whitelist.
+* Remote services need to be added to proxy whitelist?  Or can the proxy be avoided?
 
 Testing
 =======
