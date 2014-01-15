@@ -52,6 +52,22 @@ Issues
 * Requires new page for "Registering" Services"
 * Typenames on the Layer object are unique, we need to ensure uniqueness for remote services.
 * Supported external service endpoints have very different structures.
+* A lot of issues.
+* Requires modifications to the current Layer model (Foreign key to the Service model).
+* Requires new Service model.
+* Requires new page for "Registering" Services".
+* Needs a "New Layer Page" (vs Upload Layer Page), 
+* Typenames on the Layer object are unique, we need to ensure uniqueness for remote services.
+* Supported external service endpoints have very different structures.
+* Best way to handle URL’s for remote vs local - do it without if/else everywhere?
+* Lots of functionality assumes layers are local and respond to WMS/WFS requests.  Some remote services will not be WxS (ArcGIS Servers) , some may be WMS only.
+* layer attributes - uses WFS DescribeFeatureType to retrieve them
+* CSW services - can’t use geonetwork/csw URL for layers, need to use originating service URL.  Possible approach:
+* Add parent_service field to Service model (FK to same table)? 
+* CSW service could have multiple child services
+* Layers could be associated with child services and use their URL’s
+* Need to guess what kind of service type child services are, assume WMS?
+
 
 Testing
 =======
