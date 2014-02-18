@@ -17,4 +17,4 @@ appropriate working space:
 
 * Francesco Stompanato, WFP
 * Paolo Corti, WFP
-* Simone Dalmasso JRC
+* Simone Dalmasso, JRC
