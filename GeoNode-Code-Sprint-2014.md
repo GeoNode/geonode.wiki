@@ -1,5 +1,3 @@
-# GeoNode Code Sprint 2014
-
 ## Purpose
 
 Get together people involved with the GeoNode project (core developers, administrators, people willing to contribute with testing or writing documentation, etc...) for 3 days in **Rome, Italy**, **from March 31st to**
