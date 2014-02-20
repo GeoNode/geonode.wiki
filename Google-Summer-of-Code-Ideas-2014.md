@@ -25,3 +25,31 @@ Python, Django, PostgreSQL, GeoServer, OGC Services
 ### Mentors
 
 TBD
+
+## Abstract Map Framework UI
+
+Overview: provide the developer with an abstraction from the mapping interface in order to create more easily customized map viewer
+
+As per GNIP #?: https://github.com/GeoNode/geonode/issues/1331
+
+### Skills
+
+Python, Django, PostgreSQL, GeoServer, OGC Services, JavaScript (OpenLayers, Leaflet, D3, Angular...)
+
+### Mentors
+
+TBD
+
+## Replace custom auth module with OAuth
+
+Overview: configure GeoNode to use the oauth module available for GeoServer's Spring security model instead that the GeoNode custom module
+
+As per GNIP #?: https://github.com/GeoNode/geonode/issues/1329
+
+### Skills
+
+Python, Django, GeoServer
+
+### Mentors
+
+TBD
