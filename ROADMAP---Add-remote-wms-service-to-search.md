@@ -6,7 +6,7 @@ This would demonstrate GeoNode's potential for aggregating data from other sourc
 
 ## Interested
 
-AIFDR, GEM, GFDRR, Harvard CGA, MapStory, SERVIR
+AIFDR, GEM, GFDRR, Harvard CGA, MapStory, SERVIR, UNEP, IW:LEARN
 
 ## Phases
 
