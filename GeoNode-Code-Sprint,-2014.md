@@ -1,8 +1,12 @@
 ## Purpose
-Get together people involved with the GeoNode project (core developers, administrators, people willing to contribute with testing or writing documentation, etc...) for 3 days in Rome, Italy, from April 15th to 17th. The sprint code will be mainly [GeoNode latest GNIPs](https://docs.google.com/document/d/1tvYxHd5N9cil8HI1ub2T_qPThwXh25RSmfq1igxsKFE).
+
+Get together people involved with the GeoNode project (core developers, administrators, people willing to contribute with testing or writing documentation, etc...) for 3 days in Rome, Italy, from April 15th to 17th.
+The sprint code will be mainly [GeoNode latest GNIPs](https://docs.google.com/document/d/1tvYxHd5N9cil8HI1ub2T_qPThwXh25RSmfq1igxsKFE).
 
 ## Venue
-United Nations World Food Programme Headquaters Via C.G. Viola 68 Parco dei Medici 00148 - Rome - Italy
+
+United Nations World Food Programme Headquaters
+Via C.G. Viola 68 Parco dei Medici 00148 - Rome - Italy
 
 ## Participants
 Please, if you are considering to take part to the sprint, contact by email Francesco Stompanato (francesco.stompanato at wfp.org) or Paolo Corti (paolo.corti at wfp.org):
@@ -11,6 +15,6 @@ Francesco Stompanato, WFP
 Paolo Corti, WFP
 Simone Dalmasso, JRC
 Ariel Nunez, WFP
-(TBD) Simone Balbo, ITHACA
-(TBD) Paolo Pasquali, ITHACA
+Simone Balbo, ITHACA
+Paolo Pasquali, ITHACA
 Patrick Dufour (U.S. Department of State)
