@@ -14,10 +14,10 @@ Via C.G. Viola 68 Parco dei Medici 00148 - Rome - Italy
 
 Please, if you are considering to take part to the sprint, contact by email Francesco Stompanato (francesco.stompanato at wfp.org) or Paolo Corti (paolo.corti at wfp.org):
 
-Francesco Stompanato, WFP
-Paolo Corti, WFP
-Simone Dalmasso, JRC
-Ariel Nunez, WFP
-Simone Balbo, ITHACA
-Paolo Pasquali, ITHACA
-Patrick Dufour, U.S. Department of State
+* Francesco Stompanato, WFP
+* Paolo Corti, WFP
+* Simone Dalmasso, JRC
+* Ariel Nunez, WFP
+* Simone Balbo, ITHACA
+* Paolo Pasquali, ITHACA
+* Patrick Dufour, U.S. Department of State
