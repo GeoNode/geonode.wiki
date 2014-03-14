@@ -10,7 +10,7 @@ Python, Django, PostgreSQL
 
 ### Mentors
 
-To be defined
+Paolo Corti
 
 ## Remote Services
 
@@ -24,7 +24,7 @@ Python, Django, PostgreSQL, GeoServer, OGC Services
 
 ### Mentors
 
-To be defined
+Paolo Corti
 
 ## Abstract Map Framework UI
 
@@ -52,4 +52,4 @@ Python, Django, GeoServer
 
 ### Mentors
 
-To be defined
+Ariel Nunez
