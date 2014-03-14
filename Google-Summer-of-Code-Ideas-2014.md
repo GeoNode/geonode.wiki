@@ -10,7 +10,7 @@ Python, Django, PostgreSQL
 
 ### Mentors
 
-Paolo Corti
+Simone Dalmasso
 
 ## Remote Services
 
