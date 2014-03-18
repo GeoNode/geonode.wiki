@@ -1,6 +1,6 @@
 ## Purpose
 
-Get together people involved with the GeoNode project (core developers, administrators, people willing to contribute with testing or writing documentation, etc...) for 3 days in Rome, Italy, from April 15th to 17th.
+Get together people involved with the GeoNode project (core developers, administrators, people willing to contribute with testing or writing documentation, etc...) for 3 days in Rome, Italy, from April 14th to 17th.
 
 The code sprint will be mainly focused on the [GNIPS](https://docs.google.com/document/d/1tvYxHd5N9cil8HI1ub2T_qPThwXh25RSmfq1igxsKFE) produced during the last GeoNode roadmap summit in Washington.
 
