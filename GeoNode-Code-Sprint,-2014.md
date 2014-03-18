@@ -21,5 +21,5 @@ Please, if you are considering to take part to the sprint, contact by email Fran
 * Simone Balbo, ITHACA
 * Paolo Pasquali, ITHACA
 * Patrick Dufour, U.S. Department of State
-* Ben Wyss
-* Matteo Nastasi
+* Ben Wyss, GEM
+* Matteo Nastasi, GEM
