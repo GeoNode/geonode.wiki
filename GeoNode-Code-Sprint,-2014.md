@@ -23,3 +23,7 @@ Please, if you are considering to take part to the sprint, contact by email Fran
 * Patrick Dufour, U.S. Department of State
 * Ben Wyss, GEM
 * Matteo Nastasi, GEM
+
+Those people will attend the sprint remotely:
+
+* Vikas Mishra, Birla Institute of Technology and Science Pilani, K.K. Birla Goa Campus
