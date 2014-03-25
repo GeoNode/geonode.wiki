@@ -23,6 +23,7 @@ Please, if you are considering to take part to the sprint, contact by email Fran
 * Patrick Dufour, U.S. Department of State
 * Ben Wyss, GEM
 * Matteo Nastasi, GEM
+* Vivien Deparday, World Bank/GFDRR (TBD or remote)
 
 Those people will attend the sprint remotely:
 
