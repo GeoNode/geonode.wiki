@@ -7,7 +7,7 @@
 * [[GNIP 36 - Use Virtual Services to limit GetCapabilities size]]
 * [[GNIP 37 - HTTP Client code refactor]]
 * [[GNIP 43 - Upgrade to GeoServer 2.3]]
-* [[GNIP 45 INSPIRE extension]]
+* [[GNIP 45 - INSPIRE extension]]
 
 ## Active
 
