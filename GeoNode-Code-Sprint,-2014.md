@@ -24,6 +24,7 @@ Please, if you are considering to take part to the sprint, contact by email Fran
 * Ben Wyss, GEM
 * Matteo Nastasi, GEM
 * Vivien Deparday, World Bank/GFDRR (TBD or remote)
+* Mark Iliffe, World Bank
 * Derek Hohls, CSIR
 * Bolelang Sibolla, CSIR
 
