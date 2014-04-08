@@ -31,3 +31,4 @@ Please, if you are considering to take part to the sprint, contact by email Fran
 Those people will attend the sprint remotely:
 
 * Vikas Mishra, Birla Institute of Technology and Science Pilani, K.K. Birla Goa Campus
+* Tyler Garner, LMN Solutions
