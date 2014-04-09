@@ -27,6 +27,7 @@ Please, if you are considering to take part to the sprint, contact by email Fran
 * Mark Iliffe, World Bank
 * Derek Hohls, CSIR
 * Bolelang Sibolla, CSIR
+* Stefano Menegon
 
 Those people will attend the sprint remotely:
 
