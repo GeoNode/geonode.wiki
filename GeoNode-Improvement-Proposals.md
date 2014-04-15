@@ -53,6 +53,6 @@
 * [[GNIP 44 - Uploader Javascript Refactor]]
 
 ## Released
-
+ 
 * 2.0b11
 * RC1
