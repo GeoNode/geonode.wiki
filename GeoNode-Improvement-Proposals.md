@@ -9,6 +9,7 @@
 * [[GNIP 43 - Upgrade to GeoServer 2.3]]
 * [[GNIP 45 - INSPIRE extension]]
 * [[GNIP 46 - D3.js Visualisations]]
+
 ## Active
 
 * [[GNIP-8---Groups-and-Group-Permissions]]
