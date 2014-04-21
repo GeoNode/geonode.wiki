@@ -63,3 +63,5 @@ Feedback
 
 Voting
 ------
+
++1 from Derek & Bolelang (ICT4EO, CSIR)
