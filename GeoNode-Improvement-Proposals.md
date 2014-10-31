@@ -9,6 +9,7 @@
 * [[GNIP 43 - Upgrade to GeoServer 2.3]]
 * [[GNIP 45 - INSPIRE extension]]
 * [GNIP 46 - D3.js Visualisations](https://github.com/GeoNode/geonode/wiki/GNIP-46-D3.js-Visualisations)
+* [[GNIP-47--Predefined-Download-Service]]
 
 ## Active
 
