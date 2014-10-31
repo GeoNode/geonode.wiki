@@ -1,8 +1,8 @@
-# GNIP 47: Download Service
+# GNIP 47: Predefined Download Service
 
 ## Overview
 
-It is proposed to add a download service in GeoNode that will work independently from the actual download service that is based on the GeoServer WFS and WCS services.
+It is proposed to add a predefined download service in GeoNode that will work independently from the actual direct access download service that is based on the GeoServer WFS and WCS services.
 
 ### Proposed by
 
@@ -87,3 +87,7 @@ As of the time of creation:
 [#889](https://github.com/GeoNode/geonode/issues/889)
 
 [#1485](https://github.com/GeoNode/geonode/issues/1485)
+
+### Useful links
+
+http://www.slideshare.net/DebbieWilson2/implementing-inspire-download-services
