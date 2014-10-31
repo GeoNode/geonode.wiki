@@ -31,26 +31,26 @@ The download service should be a contrib Django application that will work on a 
 * formats
 * spatial reference
 
-### Schedule
+**Schedule**
 
 The layer's owner can define how often the layer download files must be generated, for example just once or every hour/day/week/whatever (the options could be grabbed from a model or from the django-celery IntervalSchedule table)
 
 default value: just once
 
-### Extent
+**Extent**
 
 The layer's owner can define the spatial extent of the layer download files to be generated. This could be the same extent of the layer or a part of it defined by an extent (xmin, ymin, xmax, ymax) inserted manually.
 It could even be possible to generate different layer's download files for different layer extents based on a layer's field. Or different layer's download files for different layer extents based on another layer's feature extents
 
 default value: one single download file with the whole layer's extent
 
-### Formats
+**Formats**
 
 The layer's owner can select the download formats to be generated for his layer from the lists DOWNLOAD_FORMATS_VECTOR and DOWNLOAD_FORMATS_RASTER
 
 default value: only zipped shapefile for vector data and geotiff for raster data are checked
 
-### Spatial Reference
+**Spatial Reference**
 
 The layer's owner can define that the download files will be generated using the 4326 spatial reference (used by GeoNode) and/or the original spatial reference and/or other spatial references selected from an EPSG srid list
     
@@ -67,6 +67,13 @@ The static file server (nginx, httpd, whatever) will be aware of the permission 
 
 ### Dependencies
 
+OS dependecies:
+
+* GDAL
+* a message broker such as RabbitMQ or similiar
+
+Python dependencies:
+
 * django-celery
 * GDAL
 * django-sendfile
@@ -75,8 +82,8 @@ The static file server (nginx, httpd, whatever) will be aware of the permission 
 
 As of the time of creation:
 
-`#171 <../issues/171>`_
+[#171](https://github.com/GeoNode/geonode/issues/171)
 
-`#889 <../issues/889>`_
+[#889](https://github.com/GeoNode/geonode/issues/889)
 
-`#1485 <../issues/1485>`_
+[#1485](https://github.com/GeoNode/geonode/issues/1485)
