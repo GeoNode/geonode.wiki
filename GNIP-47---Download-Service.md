@@ -20,8 +20,7 @@ Also, the actual implementation of WCS does not let to provide an effective data
 
 ### Possibly related GNIPs
 
-
-`[GNIP #45](GNIP-45---INSPIRE-extension) <https://github.com/GeoNode/geonode/wiki/GNIP-45---INSPIRE-extension>`_
+[GNIP #45](https://github.com/GeoNode/geonode/wiki/GNIP-45---INSPIRE-extension)
 
 ## Proposal
 
