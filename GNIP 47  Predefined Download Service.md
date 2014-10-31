@@ -91,3 +91,5 @@ As of the time of creation:
 ### Useful links
 
 http://www.slideshare.net/DebbieWilson2/implementing-inspire-download-services
+
+http://sweco-fme.com/fmesite/sites/default/files/presentations_2010/03_b_o_grotan_inspire_download_services.pdf
