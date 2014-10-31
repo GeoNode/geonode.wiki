@@ -91,5 +91,7 @@ Issues
 As of the time of creation:
 
 `#171 <../issues/171>`_
+
 `#889 <../issues/889>`_
+
 `#1485 <../issues/1485>`_
