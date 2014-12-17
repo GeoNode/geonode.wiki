@@ -45,7 +45,7 @@ Proposal
             #. for documents, link to resource
             #. resolve potential naming issues (invalid layer/attribute names, duplicate resource name, etc.)
 
-    #. queue for processing
+    #. queue for processing (celery being considered for implementation)
 
     #. provide means to 'automate' configuration steps (fire and forget) as per the current approach
     #. provide means to resume when failure occurs in (C)
