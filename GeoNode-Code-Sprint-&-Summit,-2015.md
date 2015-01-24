@@ -76,6 +76,38 @@ vagrant box add precise32 http://files.vagrantup.com/precise64.box
 vagrant box add trusty64 http://files.vagrantup.com/trusty64.box
 ```
 
+### Configure Workspace
+
+First, fork GeoNode into your personal GitHub account.  Then, clone a local copy into your workspace (~/workspaces/geonodecodesprint2015/).  Fork/clone other projects as needed.
+
+```
+cd ~/workspaces/geonodecodesprint2015/
+git clone https://github.com/[username]/geonode.git geonode.git
+#Clone other repos as needed into your workspace
+#git clone https://github.com/[username]/ckan.git ckan.git
+```
+### Configure Vagrant
+
+Create a vagrant folder and initialize for Ubuntu 14.04 LTS ("trusty64").
+
+```
+cd ~/vagrant/geonode/
+vagrant init trusty64
+```
+
+Edit the new Vagrantfile at `~/vagrant/geonode/Vagrantfile`.  First, forward ports 8000 and 8080 with the following:
+```
+config.vm.network :forwarded_port, guest: 8000, host: 8000
+config.vm.network :forwarded_port, guest: 8080, host: 8080
+```
+
+Then, share your local git repo of GeoNode into the virtual machine with:
+```
+config.vm.synced_folder "~/workspaces/geonodecodesprint2015/geonode.git", "/home/vagrant/geonode"
+```
+
+You can further customize the cpus and memory in the virtual machine as needed.  See https://docs.vagrantup.com/v2/virtualbox/configuration.html.
+
 ## Guest Setup
 
 We'll now setup the virtual machine ("guest") for GeoNode development.  You'll share your git repo from your host into your guest machine.
