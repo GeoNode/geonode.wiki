@@ -1,8 +1,11 @@
-[Agenda](#agenda) | [Attendance](#attendance) | [Development Environments](#development-environments)
+[Attend](#attend) | [Agenda](#agenda) | [Development Environments](#development-environments)
 
 # Overview
 
 The 2015 GeoNode Code Sprint / Summit will take place from February 2, 2015 to February 5 2015.  The event will take place concurrently in Venice, Italy, Washington, DC, and virtually.  General information can be found at http://geonode.org/code_sprint_2015.html.
+
+# Attendance
+If you'd like to attend, please add your name to the Google Doc at: https://docs.google.com/spreadsheets/d/1_xPMpyz7xo9ZsAxxsdfzppTLMLGzUR21gSjCIWZ__BI/edit#gid=0
 
 # Agenda
 
@@ -28,8 +31,7 @@ The agenda for Venice is at: https://docs.google.com/spreadsheets/d/1_xPMpyz7xo9
 ### DC Agenda
 The agenda for DC is at: https://docs.google.com/spreadsheets/d/1_8U4_PgQSuNPX6UDJ4SGzZYcEBeSyVlKDbNmEm8MXbk/edit#gid=0
 
-# Attendance
-If you'd like to attend, please add your name to the Google Doc at: https://docs.google.com/spreadsheets/d/1_xPMpyz7xo9ZsAxxsdfzppTLMLGzUR21gSjCIWZ__BI/edit#gid=0
+
 
 # Development Environments
 
