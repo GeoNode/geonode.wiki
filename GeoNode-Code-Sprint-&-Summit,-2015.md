@@ -1,4 +1,4 @@
-[Attend](#attend) | [Logistics](#logistics) | [Agenda](#agenda) | [Setup](#setup)
+[Attend](#attend) | [Logistics](#logistics) | [Agenda](#agenda) | [Setup](#setup) ([Host](#host-setup), [Guest](#guest-setup))
 
 # Overview
 
