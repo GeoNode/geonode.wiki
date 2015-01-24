@@ -4,8 +4,10 @@ The 2015 GeoNode Code Sprint / Summit will take place from February 2, 2015 to F
 
 # Agenda
 
-The first 3 days of the event will be a code sprint.
+The locations in Venice, Italy and Washington, DC will have different agenda.  We'll try to synchronize activities as well as possible with a standing Google Hangout and a 
+For both locations, the first 3 days of the event will be a code sprint.  The last day will be the summit.
 
+## General
 On February 2, we will mostly be sprinting for the next release of GeoNode (2.4).  We'd like to get a release candidate out for 2.4 on Wednesday.  This day will mostly be bug fixes (https://github.com/GeoNode/geonode/issues?q=is%3Aopen+milestone%3A2.4+label%3Abug), documentation (https://github.com/GeoNode/geonode/issues?q=is%3Aopen+milestone%3A2.4+label%3Adocumentation+), and other feature requests for the 2.4 release.  If you are new developer and would like to attend the code sprint in DC, we recommend you start attending on February 3.
 
 On February 3, 
@@ -17,8 +19,12 @@ February 5 will be the summit day and will mostly include discussion.  The GeoNo
 
 There is a Google calendar for synchronizing activities among the multiple locations.  It is accessible at.
 
+### Venice Agenda
+
 The agenda for Venice is at: https://docs.google.com/spreadsheets/d/1_xPMpyz7xo9ZsAxxsdfzppTLMLGzUR21gSjCIWZ__BI/edit#gid=1303154614
-The agenda for DC is at: TBD
+
+### DC Agenda
+The agenda for DC is at: https://docs.google.com/spreadsheets/d/1_8U4_PgQSuNPX6UDJ4SGzZYcEBeSyVlKDbNmEm8MXbk/edit#gid=0
 
 # Attendance
 If you'd like to attend, please add your name to the Google Doc at: https://docs.google.com/spreadsheets/d/1_xPMpyz7xo9ZsAxxsdfzppTLMLGzUR21gSjCIWZ__BI/edit#gid=0
@@ -56,4 +62,3 @@ Now that VirtualBox and Vagrant are installed, we need to add boxes to use.
 vagrant box add precise32 http://files.vagrantup.com/precise64.box
 vagrant box add trusty64 http://files.vagrantup.com/trusty64.box
 ```
-
