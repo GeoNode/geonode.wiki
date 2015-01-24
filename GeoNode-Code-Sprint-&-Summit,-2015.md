@@ -126,7 +126,7 @@ SSH into your virtual machine.
 cd ~/vagrant/geonode
 vagrant ssh
 ```
-Once inside the virtual machine, run the following commands to install the CyberGIS Scripts ().
+Once inside the virtual machine, run the following commands to install the CyberGIS Scripts (https://github.com/state-hiu/cybergis-scripts).
 
 ```
 apt-get update
