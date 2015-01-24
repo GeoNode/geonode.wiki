@@ -68,7 +68,11 @@ Use the binaries found at the following locations.  Follow normal installation p
 
 - Install VirtualBox from https://www.virtualbox.org/wiki/Downloads
 - Install Vagrant from http://www.vagrantup.com/downloads
-- Install Git from http://git-scm.com/downloads
+
+For Git you can install the command line interface (CLI) tools directly or the GitHub for Windows/Mac application.
+- Install Git CLI tools from http://git-scm.com/downloads
+- Install GitHub for Windows (https://windows.github.com/)
+- Install GitHub for Mac (https://mac.github.com/)
 
 ### Download Boxes
 
