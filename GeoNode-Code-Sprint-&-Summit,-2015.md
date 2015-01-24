@@ -154,6 +154,7 @@ If rebuilding takes a long time, consider increasing your virtual machines execu
 # Links
 
 Below are some relevant links:
+
 ### GeoNode
 - GeoNode Repo - https://github.com/geonode/geonode
 - GeoNode Docs - https://geonode.readthedocs.org/en/master/
@@ -164,6 +165,11 @@ Below are some relevant links:
 - CKAN Repo - https://github.com/ckan/ckan
 - CKAN / Install from Source - http://docs.ckan.org/en/943-writing-extensions-tutorial/install-from-source.html
 - CKAN / Getting Started - http://docs.ckan.org/en/943-writing-extensions-tutorial/getting-started.html
+
+### GeoSHAPE / ROGUE-JCTD
+- GeoSHAPE - http://geoshape.org/
+- GeoSHAPE Demo Server - http://geoserver2.rogue.lmnsolutions.com
+- GeoSHAPE GitHub - https://github.com/ROGUE-JCTD/
 
 ### CyberGIS
 - CyberGIS Guides - https://github.com/state-hiu/cybergis-guides
