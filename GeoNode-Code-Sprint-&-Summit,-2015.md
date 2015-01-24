@@ -2,7 +2,7 @@
 
 # Overview
 
-The 2015 GeoNode Code Sprint / Summit will take place from February 2, 2015 to February 5 2015.  The event will take place concurrently in Venice, Italy, Washington, DC, and virtually.  General information can be found at http://geonode.org/code_sprint_2015.html.
+The 2015 GeoNode Code Sprint / Summit will take place from February 2, 2015 to February, 5 2015.  The event will take place concurrently in Venice, Italy, Washington, DC, and virtually.  General information can be found at http://geonode.org/code_sprint_2015.html.
 
 # Attend
 
@@ -14,7 +14,7 @@ If you'd like to attend, please add your name to the Google Doc at: https://docs
 Logistics information for Venice is located at https://docs.google.com/document/d/1sPTv5rk_IelSWYcCP9acBuVyFCwKlYgmg02Hs7e4VaA/edit#heading=h.sy3i7dhcanwj.
 
 ### DC
-From February 2 to February 4, the code sprint in DC will take place in the GSA building at corner of 18 St & F St NW, Washington, DC.  Use the north entrance (on F St NW between 18th St NW and 19th St NW).  On February 5, the summit will take place in 
+From February 2 to February 4, the code sprint in DC will take place in the GSA building at corner of 18 St & F St NW, Washington, DC.  Use the north entrance (on F St NW between 18th St NW and 19th St NW).  On February 5, the summit will take place in __________.
 
 # Agenda
 
