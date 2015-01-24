@@ -1,4 +1,4 @@
-[Attend](#attend) | [Agenda](#agenda) | [Development Environments](#development-environments)
+[Attend](#attend) | [Logistics](#logistics) | [Agenda](#agenda) | [Development Environments](#development-environments)
 
 # Overview
 
@@ -6,6 +6,14 @@ The 2015 GeoNode Code Sprint / Summit will take place from February 2, 2015 to F
 
 # Attend
 If you'd like to attend, please add your name to the Google Doc at: https://docs.google.com/spreadsheets/d/1_xPMpyz7xo9ZsAxxsdfzppTLMLGzUR21gSjCIWZ__BI/edit#gid=0
+
+# Logistics
+
+### Venice
+Logistics information for Venice is located at https://docs.google.com/document/d/1sPTv5rk_IelSWYcCP9acBuVyFCwKlYgmg02Hs7e4VaA/edit#heading=h.sy3i7dhcanwj.
+
+### DC
+From February 2 to February 4, the code sprint in DC will take place in the GSA building at corner of 18 St & F St NW, Washington, DC.  Use the north entrance (on F St NW between 18th St NW and 19th St NW).  On February 5, the summit will take place in 
 
 # Agenda
 
