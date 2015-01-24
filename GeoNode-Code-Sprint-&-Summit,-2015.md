@@ -4,9 +4,20 @@ The 2015 GeoNode Code Sprint / Summit will take place from February 2, 2015 to F
 
 # Agenda
 
+The first 3 days of the event will be a code sprint.
+
+On February 2, we will mostly be sprinting for the next release of GeoNode (2.4).  We'd like to get a release candidate out for 2.4 on Wednesday.  This day will mostly be bug fixes (https://github.com/GeoNode/geonode/issues?q=is%3Aopen+milestone%3A2.4+label%3Abug), documentation (https://github.com/GeoNode/geonode/issues?q=is%3Aopen+milestone%3A2.4+label%3Adocumentation+), and other feature requests for the 2.4 release.  If you are new developer and would like to attend the code sprint in DC, we recommend you start attending on February 3.
+
+On February 3, 
+
+On February 4, we will get a release candidate for 2.4 pushed and as time allows focus on the future 2.5 release.
+
+February 5 will be the summit day and will mostly include discussion.  The GeoNode community will discuss pending GNIPs (https://github.com/GeoNode/geonode/issues?q=is%3Aopen+is%3Aissue+label%3Agnip) and the future of GeoNode.
+
+
 There is a Google calendar for synchronizing activities among the multiple locations.  It is accessible at.
 
-The agenda for Venice is at:
+The agenda for Venice is at: https://docs.google.com/spreadsheets/d/1_xPMpyz7xo9ZsAxxsdfzppTLMLGzUR21gSjCIWZ__BI/edit#gid=1303154614
 The agenda for DC is at: TBD
 
 # Attendance
