@@ -1,4 +1,4 @@
-[Attend](#attend) | [Logistics](#logistics) | [Agenda](#agenda) | [Development Environments](#development-environments)
+[Attend](#attend) | [Logistics](#logistics) | [Agenda](#agenda) | [Setup](#setup)
 
 # Overview
 
@@ -40,25 +40,24 @@ The agenda for Venice is at: https://docs.google.com/spreadsheets/d/1_xPMpyz7xo9
 ### DC Agenda
 The agenda for DC is at: https://docs.google.com/spreadsheets/d/1_8U4_PgQSuNPX6UDJ4SGzZYcEBeSyVlKDbNmEm8MXbk/edit#gid=0
 
+# Setup
 
+Below are instructions for setting up new development environments for GeoNode, CKAN, and _______.  You'll first need to install VirtualBox, Vagrant, and Git.  After Vagrant is installed, you'll need to add "boxes" for precise64 and trusty64.  If they are already installed you can jump forward.  Below are setup instructions for Ubuntu, Mac OSX, and Windows 7.  Since we'll be using virtual machines, any of those operations system for the "host" are fine.
 
-# Development Environments
+You'll first need to setup your main/host environment on your laptop.  Then, you'll set up GeoNode on your virtual machine ("guest").
 
-Below are instructions for setting up new development environments.  We'll first need to install VirtualBox and Vagrant if they are not installed already.  As needed, we'll add "boxes" for precise64 and trusty64.
-
-## GeoNode
-
-The latest master branch of GeoNode can run on Ubuntu 14.04 LTS, Mac OSX, Windows 7 / Server 2008 R2, CentOS, and openSUSE.  https://github.com/geonode/geonode.  We'd recommend using Ubuntu 14.04 LTS (trusty64) as the guest operating system when fixing bugs or developing new features.  Generally speaking, only use other operating systems for compatibility testing.
+## Host Setup
 
 ### Ubuntu
 
-The latest master branch of GeoNode is only compatible with Ubuntu 14.04 LTS.  Ubuntu 12.04 LTS should work, but may require some unique installation steps.  Run the following script to install the latest versions of VirtualBox and Vagrant.
+Run the following script to install the latest versions of VirtualBox, Vagrant, and Git.
 
 ```
 sudo apt-get update
-sudo apt-get install virtualbox
-sudo apt-get install vagrant
-sudo apt-get install virtualbox-dkms
+sudo apt-get install -y virtualbox
+sudo apt-get install -y vagrant
+sudo apt-get install -y virtualbox-dkms
+sudo apt-get install -y git
 ```
 
 ### Mac OSX and Windows 7
@@ -70,8 +69,21 @@ Use the binaries found at the following locations.  Follow normal installation p
 
 ### Download Boxes
 
-Now that VirtualBox and Vagrant are installed, we need to add boxes to use.
+Now that VirtualBox and Vagrant are installed, you need to add boxes to use.
+
 ```
 vagrant box add precise32 http://files.vagrantup.com/precise64.box
 vagrant box add trusty64 http://files.vagrantup.com/trusty64.box
 ```
+
+## Guest Setup
+
+We'll now setup the virtual machine ("guest") for GeoNode development.  You'll share your git repo from your host into your guest machine.
+
+### GeoNode
+
+The latest master branch of GeoNode can run on Ubuntu 14.04 LTS, Mac OSX, Windows 7 / Server 2008 R2, CentOS, and openSUSE.  Ubuntu 12.04 LTS should work, but may require some unique installation steps.  We'd recommend using Ubuntu 14.04 LTS (trusty64) as the guest operating system when fixing bugs or developing new features.  Generally speaking, only use other operating systems for compatibility testing.
+
+More development environment instructions can be found in the README at https://github.com/geonode/geonode.
+
+
