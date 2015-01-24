@@ -119,6 +119,36 @@ The latest master branch of GeoNode can run on Ubuntu 14.04 LTS, Mac OSX, Window
 
 More development environment instructions can be found in the README at https://github.com/geonode/geonode.
 
+SSH into your virtual machine.
+```
+cd ~/vagrant/geonode
+vagrant ssh
+```
+Once inside the virtual machine, run the following commands to install the CyberGIS Scripts ().
+
+```
+apt-get update
+apt-get install -y curl vim git
+cd /opt
+git clone https://github.com/state-hiu/cybergis-scripts.git cybergis-scripts.git
+cp cybergis-scripts.git/profile/cybergis-scripts.sh /etc/profile.d/
+```
+
+Exit and then log back in (`exit` and `vagrant ssh`).  Then run the environment initialization script.  This script will handle all installation of the os and pypi dependencies.  It will also configure the venv.
+
+```
+cybergis-script-env.sh geonode install
+```
+
+You're now ready to go.  You can log into GeoNode at `http://localhost:8000`. Whenever you make model, fixture, or other major changes in your local GeoNode git repo, rebuild with:
+
+```
+cybergis-script-env.sh geonode install
+```
+
+If rebuilding takes a long time, consider increasing your virtual machines execution cap.
+
+
 # Links
 
 Below are some relevant links:
