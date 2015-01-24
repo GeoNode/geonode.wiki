@@ -1,4 +1,4 @@
-Sections: [Agenda](#agenda)
+Sections: [Agenda](#agenda) | [Attendance](#attendance)
 
 # Overview
 
