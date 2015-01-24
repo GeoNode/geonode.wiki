@@ -121,15 +121,23 @@ We'll now setup the virtual machine ("guest") for GeoNode development.  You'll s
 
 ### GeoNode
 
-The latest master branch of GeoNode can run on Ubuntu 14.04 LTS, Mac OSX, Windows 7 / Server 2008 R2, CentOS, and openSUSE.  Ubuntu 12.04 LTS should work, but may require some unique installation steps.  We'd recommend using Ubuntu 14.04 LTS (trusty64) as the guest operating system when fixing bugs or developing new features.  Generally speaking, only use other operating systems for compatibility testing.
+The latest master branch of GeoNode can run on Ubuntu 14.04 LTS, Mac OSX, Windows 7 / Server 2008 R2, CentOS, and openSUSE.  Ubuntu 12.04 LTS should work, but may require some unique installation steps.  We'd **strongly recommend** using Ubuntu 14.04 LTS (`trusty64`) as the guest operating system when fixing bugs or developing new features.  Generally speaking, only use other operating systems for compatibility testing.
 
 More development environment instructions can be found in the README at https://github.com/geonode/geonode.
 
-SSH into your virtual machine.
+Next, launch your virtual machine and ssh into it with:
 ```
 cd ~/vagrant/geonode
+vagrant up
 vagrant ssh
 ```
+
+Stop your virtual machine if needed with:
+```
+cd ~/vagrant/geonode
+vagrant halt
+```
+
 Once inside the virtual machine, run the following commands to install the CyberGIS Scripts (https://github.com/state-hiu/cybergis-scripts).
 
 ```
