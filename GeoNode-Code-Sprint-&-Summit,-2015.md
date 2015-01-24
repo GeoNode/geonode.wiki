@@ -1,4 +1,4 @@
-[Attend](#attend) | [Logistics](#logistics) | [Agenda](#agenda) | [Setup](#setup) ([Host](#host-setup), [Guest](#guest-setup))
+[Attend](#attend) | [Logistics](#logistics) | [Agenda](#agenda) | [Setup](#setup) ([Host](#host-setup), [Guest](#guest-setup)) | [Links](#links)
 
 # Overview
 
@@ -119,4 +119,32 @@ The latest master branch of GeoNode can run on Ubuntu 14.04 LTS, Mac OSX, Window
 
 More development environment instructions can be found in the README at https://github.com/geonode/geonode.
 
+# Links
+
+Below are some relevant links:
+### GeoNode
+- GeoNode Repo - https://github.com/geonode/geonode
+- GeoNode Docs - https://geonode.readthedocs.org/en/master/
+- GeoNode Users Google Group - https://groups.google.com/forum/#!forum/geonode-users
+- GeoNode Dev Google Group  - https://groups.google.com/a/boundlessgeo.com/forum/#!forum/geonode-dev
+
+### CKAN
+- CKAN Repo - https://github.com/ckan/ckan
+- CKAN / Install from Source - http://docs.ckan.org/en/943-writing-extensions-tutorial/install-from-source.html
+- CKAN / Getting Started - http://docs.ckan.org/en/943-writing-extensions-tutorial/getting-started.html
+
+### CyberGIS
+- CyberGIS Guides - https://github.com/state-hiu/cybergis-guides
+- CyberGIS Scripts - https://github.com/state-hiu/cybergis-scripts
+
+### Humanitarian Data Exchange (HDX)
+- HDX Main Page - http://data.hdx.rwlabs.org/
+- HDX GitHub - https://github.com/OCHA-DAP/
+- HDX CKAN Repo - https://github.com/OCHA-DAP/hdx-ckan
+
+### 18F
+
+- 18F - https://18f.gsa.gov/
+- 18F GitHub - https://github.com/18f
+- FISMA Ready Repos - https://github.com/fisma-ready
 
