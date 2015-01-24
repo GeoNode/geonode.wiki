@@ -66,6 +66,7 @@ Use the binaries found at the following locations.  Follow normal installation p
 
 - Install VirtualBox from https://www.virtualbox.org/wiki/Downloads
 - Install Vagrant from http://www.vagrantup.com/downloads
+- Install Git from http://git-scm.com/downloads
 
 ### Download Boxes
 
