@@ -1,4 +1,4 @@
-Sections: [Agenda](#agenda) | [Attendance](#attendance)
+[Agenda](#agenda) | [Attendance](#attendance) | [Development Environments](#development-environments)
 
 # Overview
 
