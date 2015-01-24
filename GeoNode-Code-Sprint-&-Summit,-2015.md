@@ -28,7 +28,14 @@ sudo apt-get install vagrant
 sudo apt-get install virtualbox-dkms
 ```
 
-Download Boxes
+### Mac OSX
+
+- Install VirtualBox from https://www.virtualbox.org/wiki/Downloads
+- Install Vagrant from http://www.vagrantup.com/downloads
+
+### Download Boxes
+
+Now that VirtualBox and Vagrant are installed, we need to add boxes to use.
 ```
 vagrant box add precise32 http://files.vagrantup.com/precise64.box
 vagrant box add trusty64 http://files.vagrantup.com/trusty64.box
