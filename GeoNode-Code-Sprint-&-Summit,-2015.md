@@ -79,7 +79,7 @@ vagrant box add trusty64 http://files.vagrantup.com/trusty64.box
 
 ### Configure Workspace
 
-First, fork GeoNode into your personal GitHub account.  Then, clone a local copy into your workspace (~/workspaces/geonodecodesprint2015/).  Fork/clone other projects as needed.
+First, fork GeoNode into your personal GitHub account.  Then, clone a local copy into your workspace (`~/workspaces/geonodecodesprint2015/`).  Fork/clone other projects as needed.
 
 ```
 cd ~/workspaces/geonodecodesprint2015/
