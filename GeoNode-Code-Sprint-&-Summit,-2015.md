@@ -1,3 +1,5 @@
+Sections: [Agenda](#agenda)
+
 # Overview
 
 The 2015 GeoNode Code Sprint / Summit will take place from February 2, 2015 to February 5 2015.  The event will take place concurrently in Venice, Italy, Washington, DC, and virtually.  General information can be found at http://geonode.org/code_sprint_2015.html.
