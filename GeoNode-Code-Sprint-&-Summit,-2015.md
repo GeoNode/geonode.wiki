@@ -178,6 +178,8 @@ Below are some relevant links:
 - GeoNode Docs - https://geonode.readthedocs.org/en/master/
 - GeoNode Users Google Group - https://groups.google.com/forum/#!forum/geonode-users
 - GeoNode Dev Google Group  - https://groups.google.com/a/boundlessgeo.com/forum/#!forum/geonode-dev
+- GeoNode Open Bugs for 2.4 - https://github.com/geonode/geonode/issues?q=is%3Aopen+is%3Aissue+label%3Abug+milestone%3A2.4
+- GeoNode CKAN-Integration Issues - https://github.com/geonode/geonode/issues?q=is%3Aopen+is%3Aissue+milestone%3A2.4+label%3Ackan-integration
 
 ### CKAN
 - CKAN Repo - https://github.com/ckan/ckan
