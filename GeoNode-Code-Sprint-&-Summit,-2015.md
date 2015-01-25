@@ -20,18 +20,16 @@ From February 2 to February 4, the code sprint in DC will take place in the GSA 
 
 # Agenda
 
-The locations in Venice, Italy and Washington, DC will have different agenda.  We'll try to synchronize activities as well as possible with a standing Google Hangout and a 
-For both locations, the first 3 days of the event will be a code sprint.  The last day will be the summit.
+The locations in Venice, Italy and Washington, DC will have different agenda.  We'll try to synchronize activities as much as possible with a persistent Google Hangout.  For both locations, the first 3 days of the event will be a code sprint.  The last day will be the summit.  Below is information on the general agenda and then specific information for Venice and DC.
 
 ## General
-On February 2, we will mostly be sprinting for the next release of GeoNode (2.4).  We'd like to get a release candidate out for 2.4 on Wednesday.  This day will mostly be bug fixes (https://github.com/GeoNode/geonode/issues?q=is%3Aopen+milestone%3A2.4+label%3Abug), documentation (https://github.com/GeoNode/geonode/issues?q=is%3Aopen+milestone%3A2.4+label%3Adocumentation+), and other feature requests for the 2.4 release.  If you are new developer and would like to attend the code sprint in DC, we recommend you start attending on February 3.
+On February 2, we will mostly be sprinting for the next release of GeoNode (2.4).  We'd like to get a release candidate out for 2.4 on Wednesday.  This day will mostly be triage, bug fixes (https://github.com/GeoNode/geonode/issues?q=is%3Aopen+milestone%3A2.4+label%3Abug), documentation (https://github.com/GeoNode/geonode/issues?q=is%3Aopen+milestone%3A2.4+label%3Adocumentation+), and other feature requests for the 2.4 release.
 
-On February 3, 
+February 3 will be an open day for coding, hacking, and discussion.
 
 On February 4, we will get a release candidate for 2.4 pushed and as time allows focus on the future 2.5 release.
 
-February 5 will be the summit day and will mostly include discussion.  The GeoNode community will discuss pending GNIPs (https://github.com/GeoNode/geonode/issues?q=is%3Aopen+is%3Aissue+label%3Agnip) and the future of GeoNode.
-
+February 5 will be the summit day and will be primarily discussion.  Each participant will have the opportunity to discuss their interests in GeoNode.  The GeoNode community will discuss pending GNIPs (https://github.com/GeoNode/geonode/issues?q=is%3Aopen+is%3Aissue+label%3Agnip) and the future of GeoNode.
 
 There is a Google calendar for synchronizing activities among the multiple locations.  It is accessible at.
 
@@ -41,6 +39,14 @@ The agenda for Venice is at: https://docs.google.com/spreadsheets/d/1_xPMpyz7xo9
 
 ### DC Agenda
 The agenda for DC is at: https://docs.google.com/spreadsheets/d/1_8U4_PgQSuNPX6UDJ4SGzZYcEBeSyVlKDbNmEm8MXbk/edit#gid=0
+
+On February 2, we will mostly be sprinting hard for the next release of GeoNode (2.4).  If you are new, we recommend you start attending on February 3.
+
+On February 3, we will congregate in the morning at ____.  We'll brief _____ and ask them to join us for later in the day.  For the morning, core devs will be avilable to help new users get their development environments set up, pull services into other systems, and break out into teams.  At 2pm, we'll have a **CKAN Workshop**.  During the **CKAN Workshop**, someone will walk us through the CKAN codebase (https://github.com/ckan/ckan), how to submit issues, and how to integrate with GeoNode.
+
+On February 4, we will aim to sync up with Venice and get a release candidate for 2.4 pushed by 2pm.  After the 2.4 RC1 was is released, we'll have time to work on the future 2.5 release.
+
+February 5 will be the summit day and will be held in a different location.  Everyone is welcome to attend.  We'll be discussing specific proposals to enhance GeoNode and the future of the platforms.  We'd also like to here from new community members on their thoughts and plans for GeoNode.
 
 # Setup
 
