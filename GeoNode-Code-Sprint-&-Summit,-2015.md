@@ -123,7 +123,7 @@ You can further customize the cpus and memory in the virtual machine as needed. 
 
 ## Guest Setup
 
-We'll now setup the virtual machine ("guest") for GeoNode development.  You'll share your git repo from your host into your guest machine.
+We'll now setup the virtual machine ("guest") for [GeoNode](#geonode), [CKAN](#ckan), or _______ development.  You'll share your git repo from your host into your guest machine.
 
 ### GeoNode
 
@@ -168,6 +168,9 @@ cybergis-script-env.sh geonode reset
 
 If rebuilding takes a long time, consider increasing your virtual machines execution cap.
 
+### CKAN
+
+Follow the instructions at http://docs.ckan.org/en/latest/maintaining/installing/install-from-source.html to set up a CKAN development Environment
 
 # Links
 
