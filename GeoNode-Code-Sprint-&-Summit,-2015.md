@@ -107,8 +107,8 @@ For Git you can install the command line interface (CLI) tools directly or the G
 Now that VirtualBox and Vagrant are installed, you need to add boxes to use.
 
 ```
-vagrant box add precise32 http://files.vagrantup.com/precise64.box
-vagrant box add trusty64 http://files.vagrantup.com/trusty64.box
+vagrant box add precise64 https://cloud-images.ubuntu.com/vagrant/precise/current/precise-server-cloudimg-amd64-vagrant-disk1.box
+vagrant box add trusty64 https://cloud-images.ubuntu.com/vagrant/trusty/current/trusty-server-cloudimg-amd64-vagrant-disk1.box
 ```
 
 ### Configure Workspace
