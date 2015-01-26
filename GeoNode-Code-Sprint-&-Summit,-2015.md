@@ -1,6 +1,6 @@
 [Attend](#attend) | [Logistics](#logistics) | [Agenda](#agenda) | [Setup](#setup) ([Host](#host-setup), [Guest](#guest-setup)) | [Links](#links)
 
-If you already have your host environment configured for GeoNode development, you can jump ahead to "guest" configuration [here](#geonode).
+If you already have your host environment configured for GeoNode development, you can jump ahead to "guest" configuration for GeoNode [here](#geonode).
 
 # Overview
 
@@ -70,7 +70,7 @@ Placeholder for specific activities, socials, etc.
 
 On **February 2**, we will mostly be sprinting hard for the next release of GeoNode (2.4).  If you are new, we recommend you start attending on February 3.
 
-On **February 3**, we will congregate in the morning at 4250 - there will be coffee and pastries.  We'll brief the Presidential Innovation Fellows and ask them to join us for later in the day.  For the morning, core devs will be available to help new users get their development environments set up, pull services into other systems, and break out into teams.  At 2pm, we'll have a **CKAN Workshop**.  During the **CKAN Workshop**, someone will walk us through the CKAN codebase (https://github.com/ckan/ckan), how to submit issues, and how to integrate with GeoNode.
+On **February 3**, we will kick off at **11am** at room **3042**.  For the morning, core devs will be available to help new users get their development environments set up, pull services into other systems (ArcMap, AGOL, TileMill, Leaflet, etc.), and break out into teams.  At **2pm**, we'll have a **CKAN Workshop**.  During the **CKAN Workshop**, someone will walk us through the CKAN codebase (https://github.com/ckan/ckan), how to submit issues, and how to integrate with GeoNode.
 
 On **February 4**, we will aim to sync up with Venice and get a release candidate for 2.4 pushed by 2pm.  After the 2.4 RC1 was is released, we'll have time to work on the future 2.5 release.
 
@@ -78,7 +78,7 @@ On **February 4**, we will aim to sync up with Venice and get a release candidat
 
 # Setup
 
-Below are instructions for setting up new development environments for GeoNode, CKAN, and _______.  You'll first need to install VirtualBox, Vagrant, and Git.  After Vagrant is installed, you'll need to add "boxes" for precise64 and trusty64.  If they are already installed you can jump forward.  Below are setup instructions for Ubuntu, Mac OSX, and Windows 7.  Since we'll be using virtual machines, any of those operations system for the "host" are fine.
+Below are instructions for setting up new development environments for GeoNode and CKAN.  You'll first need to install VirtualBox, Vagrant, and Git.  After Vagrant is installed, you'll need to add "boxes" for precise64 and trusty64.  If they are already installed you can jump forward.  Below are setup instructions for Ubuntu, Mac OSX, and Windows 7.  Since we'll be using virtual machines, any of those operations system for the "host" are fine.
 
 You'll first need to setup your main/host environment on your laptop.  Then, you'll set up GeoNode on your virtual machine ("guest").
 
