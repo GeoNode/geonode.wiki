@@ -16,9 +16,13 @@ If you'd like to attend, please add your name to the Google Doc at: https://docs
 Logistics information for Venice is located at https://docs.google.com/document/d/1sPTv5rk_IelSWYcCP9acBuVyFCwKlYgmg02Hs7e4VaA/edit#heading=h.sy3i7dhcanwj.
 
 ### DC
-From **February 2** to **February 4**, the code sprint in DC will take place in the GSA building at corner of 18 St & F St NW, Washington, DC.  Use the north entrance (on F St NW between 18th St NW and 19th St NW).  We reserved conference room #3042
 
-#### Note:
+#### Code Sprint
+
+From **February 2** to **February 4**, the code sprint in DC will take place in the GSA building at corner of 18 St & F St NW, Washington, DC.  Use the north entrance (on F St NW between 18th St NW and 19th St NW).  We reserved conference room #3042.
+
+**Note:**
+
 The REAL ID Act requires that Federal agencies accept only State issued drivers licenses and identification cards that are compliant with the Act as authorized forms of credentialing in order to enter Federal facilities. 
 
 Drivers Licenses from the following states and territories that are not compliant with the Act include:
@@ -37,8 +41,9 @@ U.S. Trusted Traveler Card – Global Entry, SENTRI, or NEXUS
 U.S. Transportation Workers Identification Credential (TWIC)
 State issued Real ID Compliant Driver’s Licenses and Identification Cards
 
+#### Summit
 
-On February 5, the summit will take place in __________.
+On February 5, the summit will take place at a metro-accessible location in the DC downtown area.  That exact location is still to be determined.
 
 # Agenda
 
