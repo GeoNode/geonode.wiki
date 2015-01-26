@@ -1,4 +1,4 @@
-[Attend](#attend) | [Logistics](#logistics) | [Agenda](#agenda) | [Setup](#setup) ([Host](#host-setup), [Guest](#guest-setup)) | [Links](#links)
+[Attend](#attend) | [Logistics](#logistics) | [Agenda](#agenda) ([Venice](#venice-agenda),[DC](#dc-agenda)) | [Setup](#setup) ([Host](#host-setup), [Guest](#guest-setup)) | [Links](#links)
 
 If you already have your host environment configured for GeoNode development, you can jump ahead to "guest" configuration for GeoNode [here](#geonode).
 
