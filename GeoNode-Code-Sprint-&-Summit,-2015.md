@@ -151,7 +151,7 @@ You can further customize the cpus and memory in the virtual machine as needed. 
 
 ## Guest Setup
 
-We'll now setup the virtual machine ("guest") for [GeoNode](#geonode), [CKAN](#ckan), or _______ development.  You'll share your git repo from your host into your guest machine.
+We'll now setup the virtual machine ("guest") for [GeoNode](#geonode) or [CKAN](#ckan) development.  You'll share your git repo from your host into your guest machine.
 
 ### GeoNode
 
