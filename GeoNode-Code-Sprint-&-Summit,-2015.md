@@ -16,7 +16,29 @@ If you'd like to attend, please add your name to the Google Doc at: https://docs
 Logistics information for Venice is located at https://docs.google.com/document/d/1sPTv5rk_IelSWYcCP9acBuVyFCwKlYgmg02Hs7e4VaA/edit#heading=h.sy3i7dhcanwj.
 
 ### DC
-From February 2 to February 4, the code sprint in DC will take place in the GSA building at corner of 18 St & F St NW, Washington, DC.  Use the north entrance (on F St NW between 18th St NW and 19th St NW).  On February 5, the summit will take place in __________.
+From February 2 to February 4, the code sprint in DC will take place in the GSA building at corner of 18 St & F St NW, Washington, DC.  Use the north entrance (on F St NW between 18th St NW and 19th St NW).  We reserved conference room #3042
+
+Note:
+The REAL ID Act requires that Federal agencies accept only State issued drivers licenses and identification cards that are compliant with the Act as authorized forms of credentialing in order to enter Federal facilities. 
+
+Drivers Licenses from the following states and territories that are not compliant with the Act include:
+Alaska, American Samoa, Arizona, Louisiana, Maine, Massachusetts, Minnesota, New York, Oklahoma and Washington. 
+The states of Minnesota, New York and Washington have two types of drivers licenses: an enhanced drivers license which is compliant with the Act, but not held by all residents, and non compliant licenses.  Enhanced drivers licences from those states are acceptable.
+
+If you are visiting 18F from the states whose licenses are non-compliant, alternate forms of identification acceptable to enter the buildings include:
+
+U.S. Passport
+U.S. Passport Card
+U.S. Department of Defense CAC
+U.S. Federal agency HSPD-12 compliant ID cards
+U.S. Veterans ID
+U.S. Military Dependent’s ID Card
+U.S. Trusted Traveler Card – Global Entry, SENTRI, or NEXUS
+U.S. Transportation Workers Identification Credential (TWIC)
+State issued Real ID Compliant Driver’s Licenses and Identification Cards
+
+
+On February 5, the summit will take place in __________.
 
 # Agenda
 
@@ -42,7 +64,7 @@ The agenda for DC is at: https://docs.google.com/spreadsheets/d/1_8U4_PgQSuNPX6U
 
 On **February 2**, we will mostly be sprinting hard for the next release of GeoNode (2.4).  If you are new, we recommend you start attending on February 3.
 
-On **February 3**, we will congregate in the morning at ____.  We'll brief _____ and ask them to join us for later in the day.  For the morning, core devs will be avilable to help new users get their development environments set up, pull services into other systems, and break out into teams.  At 2pm, we'll have a **CKAN Workshop**.  During the **CKAN Workshop**, someone will walk us through the CKAN codebase (https://github.com/ckan/ckan), how to submit issues, and how to integrate with GeoNode.
+On **February 3**, we will congregate in the morning at 4250 - there will be coffee and pastries.  We'll brief the Presidential Innovation Fellows and ask them to join us for later in the day.  For the morning, core devs will be available to help new users get their development environments set up, pull services into other systems, and break out into teams.  At 2pm, we'll have a **CKAN Workshop**.  During the **CKAN Workshop**, someone will walk us through the CKAN codebase (https://github.com/ckan/ckan), how to submit issues, and how to integrate with GeoNode.
 
 On **February 4**, we will aim to sync up with Venice and get a release candidate for 2.4 pushed by 2pm.  After the 2.4 RC1 was is released, we'll have time to work on the future 2.5 release.
 
@@ -208,4 +230,3 @@ Below are some relevant links:
 - 18F - https://18f.gsa.gov/
 - 18F GitHub - https://github.com/18f
 - FISMA Ready Repos - https://github.com/fisma-ready
-
