@@ -4,7 +4,7 @@ If you already have your host environment configured for GeoNode development, yo
 
 # Overview
 
-The 2015 GeoNode Code Sprint / Summit will take place from **Monday, February 2, 2015** to **Thursday, February 5, 2015**.  The event will take place concurrently in Venice Italy, Washington DC, and virtually.  General information can be found at http://geonode.org/code_sprint_2015.html.
+The 2015 GeoNode Code Sprint / Summit will take place from **Monday, February 2, 2015** to **Thursday, February 5, 2015**.  The event will take place concurrently in Venice Italy, Washington DC, and virtually.  General information can be found at http://geonode.org/code_sprint_2015.html.  For DC, if you are new, we recommend you start attending on Tuesday.
 
 # Attend
 
@@ -58,14 +58,13 @@ On **February 4**, we will get a release candidate for 2.4 pushed and as time al
 
 **February 5** will be the summit day and will be primarily discussion.  Each participant will have the opportunity to discuss their interests in GeoNode.  The GeoNode community will discuss pending [GNIPs](https://github.com/GeoNode/geonode/issues?q=is%3Aopen+is%3Aissue+label%3Agnip) and the future of GeoNode.
 
-There is a Google calendar for synchronizing activities among the multiple locations.  It is accessible at.
+There is a Google calendar for synchronizing activities among the multiple locations.  It is accessible at https://www.google.com/calendar/embed?src=sc2chbiav2q4u6nv8a9sdrre4k%40group.calendar.google.com&dates=20150202%2F20150205.
 
 ### Venice Agenda
 
-The agenda for Venice is at: https://docs.google.com/spreadsheets/d/1_xPMpyz7xo9ZsAxxsdfzppTLMLGzUR21gSjCIWZ__BI/edit#gid=1303154614
+Placeholder for specific activities, socials, etc.
 
 ### DC Agenda
-The agenda for DC is at: https://docs.google.com/spreadsheets/d/1_8U4_PgQSuNPX6UDJ4SGzZYcEBeSyVlKDbNmEm8MXbk/edit#gid=0
 
 On **February 2**, we will mostly be sprinting hard for the next release of GeoNode (2.4).  If you are new, we recommend you start attending on February 3.
 
