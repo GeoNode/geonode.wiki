@@ -43,7 +43,7 @@ State issued Real ID Compliant Driver’s Licenses and Identification Cards
 
 #### Summit
 
-On February 5, the summit will take place at a metro-accessible location in the DC downtown area.  That exact location is still to be determined.
+On **February 5**, the summit will take place at a metro-accessible location in the DC downtown area.  That exact location is still to be determined.
 
 # Agenda
 
