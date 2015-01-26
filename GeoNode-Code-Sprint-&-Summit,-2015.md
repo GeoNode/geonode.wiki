@@ -4,7 +4,7 @@ If you already have your host environment configured for GeoNode development, yo
 
 # Overview
 
-The 2015 GeoNode Code Sprint / Summit will take place from **Monday, February 2, 2015** to **Thursday, February 5, 2015**.  The event will take place concurrently in Venice, Italy, Washington, DC, and virtually.  General information can be found at http://geonode.org/code_sprint_2015.html.
+The 2015 GeoNode Code Sprint / Summit will take place from **Monday, February 2, 2015** to **Thursday, February 5, 2015**.  The event will take place concurrently in Venice Italy, Washington DC, and virtually.  General information can be found at http://geonode.org/code_sprint_2015.html.
 
 # Attend
 
@@ -31,15 +31,15 @@ The states of Minnesota, New York and Washington have two types of drivers licen
 
 If you are visiting 18F from the states whose licenses are non-compliant, alternate forms of identification acceptable to enter the buildings include:
 
-U.S. Passport
-U.S. Passport Card
-U.S. Department of Defense CAC
-U.S. Federal agency HSPD-12 compliant ID cards
-U.S. Veterans ID
-U.S. Military Dependent’s ID Card
-U.S. Trusted Traveler Card – Global Entry, SENTRI, or NEXUS
-U.S. Transportation Workers Identification Credential (TWIC)
-State issued Real ID Compliant Driver’s Licenses and Identification Cards
+- U.S. Passport
+- U.S. Passport Card
+- U.S. Department of Defense CAC
+- U.S. Federal agency HSPD-12 compliant ID cards
+- U.S. Veterans ID
+- U.S. Military Dependent’s ID Card
+- U.S. Trusted Traveler Card – Global Entry, SENTRI, or NEXUS
+- U.S. Transportation Workers Identification Credential (TWIC)
+- State issued Real ID Compliant Driver’s Licenses and Identification Cards*
 
 #### Summit
 
@@ -47,16 +47,16 @@ On **February 5**, the summit will take place at a metro-accessible location in 
 
 # Agenda
 
-The locations in Venice, Italy and Washington, DC will have different agenda.  We'll try to synchronize activities as much as possible with a persistent Google Hangout.  For both locations, the first 3 days of the event will be a code sprint.  The last day will be the summit.  Below is information on the general agenda and then specific information for Venice and DC.
+The locations in Venice Italy and Washington DC will have different agendas.  Venice is 6 hours ahead (10am in DC = 4pm in Venice).  We'll try to synchronize activities as much as possible with a persistent Google Hangout.  For both locations, the first 3 days of the event will be a code sprint.  The last day will be the summit.  Below is information on the general agenda and then specific information for Venice and DC.
 
 ## General
-On **February 2**, we will mostly be sprinting for the next release of GeoNode (2.4).  We'd like to get a release candidate out for 2.4 on Wednesday.  This day will mostly be triage, bug fixes (https://github.com/GeoNode/geonode/issues?q=is%3Aopen+milestone%3A2.4+label%3Abug), documentation (https://github.com/GeoNode/geonode/issues?q=is%3Aopen+milestone%3A2.4+label%3Adocumentation+), and other feature requests for the 2.4 release.
+On **February 2**, we will mostly be sprinting for the next release of GeoNode (2.4).  We'd like to get a release candidate out for 2.4 on Wednesday.  This day will mostly be triage, [bug fixes](https://github.com/GeoNode/geonode/issues?q=is%3Aopen+milestone%3A2.4+label%3Abug), [documentation](https://github.com/GeoNode/geonode/issues?q=is%3Aopen+milestone%3A2.4+label%3Adocumentation+), and other [feature requests](https://github.com/GeoNode/geonode/labels/feature-request) for the 2.4 release.
 
 **February 3** will be an open day for coding, hacking, and discussion.
 
 On **February 4**, we will get a release candidate for 2.4 pushed and as time allows focus on the future 2.5 release.
 
-**February 5** will be the summit day and will be primarily discussion.  Each participant will have the opportunity to discuss their interests in GeoNode.  The GeoNode community will discuss pending GNIPs (https://github.com/GeoNode/geonode/issues?q=is%3Aopen+is%3Aissue+label%3Agnip) and the future of GeoNode.
+**February 5** will be the summit day and will be primarily discussion.  Each participant will have the opportunity to discuss their interests in GeoNode.  The GeoNode community will discuss pending [GNIPs](https://github.com/GeoNode/geonode/issues?q=is%3Aopen+is%3Aissue+label%3Agnip) and the future of GeoNode.
 
 There is a Google calendar for synchronizing activities among the multiple locations.  It is accessible at.
 
