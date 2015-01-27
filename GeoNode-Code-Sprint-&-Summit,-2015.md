@@ -8,6 +8,8 @@ The 2015 GeoNode Code Sprint / Summit will take place from **Monday, February 2,
 
 For DC, if you are new, we recommend you start attending on Tuesday.
 
+For more information on the open source GeoNode project see http://geonode.org/.
+
 # Attend
 
 If you'd like to attend, please add your name to the Google Doc at: https://docs.google.com/spreadsheets/d/1_xPMpyz7xo9ZsAxxsdfzppTLMLGzUR21gSjCIWZ__BI/edit#gid=0
