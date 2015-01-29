@@ -218,6 +218,9 @@ Below are some relevant links:
 - CKAN Repo - https://github.com/ckan/ckan
 - CKAN / Install from Source - http://docs.ckan.org/en/943-writing-extensions-tutorial/install-from-source.html
 - CKAN / Getting Started - http://docs.ckan.org/en/943-writing-extensions-tutorial/getting-started.html
+- CKAN / Vagrant - https://github.com/alanswx/ckan-vagrant-geodatagov
+- CKAN Spatial Extensions - https://github.com/18F/ckanext-spatial
+- CKAN Data.JSON Extension - https://github.com/18F/ckanext-datajson
 
 ### GeoSHAPE / ROGUE-JCTD
 - GeoSHAPE - http://geoshape.org/
