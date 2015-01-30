@@ -74,7 +74,7 @@ On **February 2**, we will mostly be sprinting hard for the next release of GeoN
 
 On **February 3**, we will kick off at **11am** at room **3042**.  For the morning, core devs will be available to help new users get their development environments set up, pull services into other systems (ArcMap, AGOL, TileMill, Leaflet, etc.), and break out into teams.  At **2pm**, we'll have a **CKAN Workshop**.  During the **CKAN Workshop**, someone will walk us through the CKAN codebase (https://github.com/ckan/ckan), how to submit issues, and how to integrate with GeoNode.
 
-On **February 4**, we will aim to sync up with Venice and get a release candidate for 2.4 pushed by 2pm.  After the 2.4 RC1 was is released, we'll have time to work on the future 2.5 release.
+On **February 4**, we will aim to sync up with Venice and get a release candidate for 2.4 pushed by 2pm.  After the 2.4 RC1 was is released, we'll have time to work on the future 2.5 release.  After Hours will be at GeoDC, the local tech/GIS meetup.  See: http://www.meetup.com/Geo-DC/events/215042332/.
 
 **February 5** will be the summit day and will be held in a different location.  Everyone is welcome to attend.  We'll be discussing specific proposals to enhance GeoNode and the future of the platforms.  We'd also like to here from new community members on their thoughts and plans for GeoNode.
 
