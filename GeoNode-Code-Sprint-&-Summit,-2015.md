@@ -124,6 +124,8 @@ Now that VirtualBox and Vagrant are installed, you need to add boxes to use.
 ```
 vagrant box add precise64 https://cloud-images.ubuntu.com/vagrant/precise/current/precise-server-cloudimg-amd64-vagrant-disk1.box
 vagrant box add trusty64 https://cloud-images.ubuntu.com/vagrant/trusty/current/trusty-server-cloudimg-amd64-vagrant-disk1.box
+#For CKAN Development, you'll need centos-6.5
+vagrant box add chef/centos-6.5 https://developer.nrel.gov/downloads/vagrant-boxes/CentOS-6.5-x86_64-v20140504.box
 ```
 
 ### Configure Workspace
