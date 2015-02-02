@@ -203,7 +203,7 @@ You're now ready to go.  Run the following command to deploy GeoNode.
 cybergis-script-env.sh geonode reset
 ```
 
-You can log into GeoNode at `http://localhost:8000`. Whenever you make model, fixture, or other major changes in your local GeoNode git repo, rebuild with the same command (`cybergis-script-env.sh geonode reset`).
+You can log into GeoNode at `http://localhost:8000`. The default admin username password is `admin:admin`.  Whenever you make model, fixture, or other major changes in your local GeoNode git repo, rebuild with the same command (`cybergis-script-env.sh geonode reset`).
 
 If rebuilding takes a long time, consider increasing your virtual machines execution cap.
 
