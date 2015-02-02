@@ -56,7 +56,7 @@ The locations in Venice Italy and Washington DC will have different agendas.  Ve
 ## General
 On **February 2**, we will mostly be sprinting for the next release of GeoNode (2.4).  We'd like to get a release candidate out for 2.4 on Wednesday.  This day will mostly be triage, [bug fixes](https://github.com/GeoNode/geonode/issues?q=is%3Aopen+milestone%3A2.4+label%3Abug), [documentation](https://github.com/GeoNode/geonode/issues?q=is%3Aopen+milestone%3A2.4+label%3Adocumentation+), and other [feature requests](https://github.com/GeoNode/geonode/labels/feature-request) for the 2.4 release.
 
-**February 3** will be an open day for coding, hacking, and discussion.
+**February 3** will be an open day for coding, hacking, and discussion.  Please arrive from 9-9:20am or after 11am.  We'll collect visitors at the north entrance to the GSA building (see [logistics section](#code-sprint)).
 
 On **February 4**, we will get a release candidate for 2.4 pushed and as time allows focus on the future 2.5 release.
 
