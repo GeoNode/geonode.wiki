@@ -64,6 +64,13 @@ On **February 4**, we will get a release candidate for 2.4 pushed and as time al
 
 There is a Google calendar for synchronizing activities among the multiple locations.  It is accessible at https://www.google.com/calendar/embed?src=sc2chbiav2q4u6nv8a9sdrre4k%40group.calendar.google.com&dates=20150202%2F20150205.
 
+## Google Hangouts
+
+* [Google Hangout - Day 1](https://plus.google.com/hangouts/_/calendar/c2MyY2hiaWF2MnE0dTZudjhhOXNkcnJlNGtAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ.lul5v4tsn2gh4s2o0o3imnls40?authuser=0)
+* [Google Hangout - Day 2](https://plus.google.com/hangouts/_/calendar/c2MyY2hiaWF2MnE0dTZudjhhOXNkcnJlNGtAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ.4co779ae5v5lap3trafgknvgf4?authuser=0)
+* [Google Hangout - Day 3](https://plus.google.com/hangouts/_/calendar/c2MyY2hiaWF2MnE0dTZudjhhOXNkcnJlNGtAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ.0t6qqpars3e4tdluq48ug5arfo?authuser=0)
+* [Google Hangout - Roadmap](https://plus.google.com/hangouts/_/calendar/c2MyY2hiaWF2MnE0dTZudjhhOXNkcnJlNGtAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ.e5d4ct1l9i3399tif0hk3eg0po?authuser=0)
+
 ### Venice Agenda
 
 Placeholder for specific activities, socials, etc.
