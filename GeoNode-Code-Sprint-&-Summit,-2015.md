@@ -25,6 +25,8 @@ Logistics information for Venice is located at https://docs.google.com/document/
 
 From **February 2** to **February 4**, the code sprint in DC will take place in the GSA building at corner of 18 St & F St NW, Washington, DC.  Use the north entrance (on F St NW between 18th St NW and 19th St NW).  We reserved conference room #3042.
 
+On Tuesday, we'll collect users at the north entrance from 9am to 9:20am.  If you are arriving at a different time, contact an organizer.
+
 **Note:**
 
 The REAL ID Act requires that Federal agencies accept only State issued drivers licenses and identification cards that are compliant with the Act as authorized forms of credentialing in order to enter Federal facilities. 
@@ -56,7 +58,7 @@ The locations in Venice Italy and Washington DC will have different agendas.  Ve
 ## General
 On **February 2**, we will mostly be sprinting for the next release of GeoNode (2.4).  We'd like to get a release candidate out for 2.4 on Wednesday.  This day will mostly be triage, [bug fixes](https://github.com/GeoNode/geonode/issues?q=is%3Aopen+milestone%3A2.4+label%3Abug), [documentation](https://github.com/GeoNode/geonode/issues?q=is%3Aopen+milestone%3A2.4+label%3Adocumentation+), and other [feature requests](https://github.com/GeoNode/geonode/labels/feature-request) for the 2.4 release.
 
-**February 3** will be an open day for coding, hacking, and discussion.  Please arrive from 9-9:20am or after 11am.  We'll collect visitors at the north entrance to the GSA building (see [logistics section](#code-sprint)).
+**February 3** will be an open day for coding, hacking, and discussion.
 
 On **February 4**, we will get a release candidate for 2.4 pushed and as time allows focus on the future 2.5 release.
 
@@ -79,7 +81,7 @@ Placeholder for specific activities, socials, etc.
 
 On **February 2**, we will mostly be sprinting hard for the next release of GeoNode (2.4).  If you are new, we recommend you start attending on February 3.
 
-On **February 3**, we will kick off at **11am** at room **3042**.  For the morning, core devs will be available to help new users get their development environments set up, pull services into other systems (ArcMap, AGOL, TileMill, Leaflet, etc.), and break out into teams.  At **2pm**, we'll have a **CKAN Workshop**.  During the **CKAN Workshop**, someone will walk us through the CKAN codebase (https://github.com/ckan/ckan), how to submit issues, and how to integrate with GeoNode.
+On **February 3**, we will kick off at 9:30am at room **4250**.  At 10:30/11am, we'll go to room **3042** for the rest of the day.  For the morning, core devs will be available to help new users get their development environments set up, pull services into other systems (ArcMap, AGOL, TileMill, Leaflet, etc.), and break out into teams.  At **2pm**, we'll have a **CKAN Workshop**.  During the **CKAN Workshop**, someone will walk us through the CKAN codebase (https://github.com/ckan/ckan), how to submit issues, and how to integrate with GeoNode.
 
 On **February 4**, we will aim to sync up with Venice and get a release candidate for 2.4 pushed by 2pm.  After 2.4 RC1 is released, we'll have time to work on the future 2.5 release.  After Hours will be at GeoDC, the local tech/GIS meetup.  See: http://www.meetup.com/Geo-DC/events/215042332/.
 
