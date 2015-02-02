@@ -181,7 +181,7 @@ cd ~/vagrant/geonode
 vagrant halt
 ```
 
-Once inside the virtual machine, run the following commands to install the CyberGIS Scripts (https://github.com/state-hiu/cybergis-scripts).
+Once inside the virtual machine, become root with `sudo su -`.  Then, run the following commands to install the CyberGIS Scripts (https://github.com/state-hiu/cybergis-scripts). 
 
 ```
 apt-get update
