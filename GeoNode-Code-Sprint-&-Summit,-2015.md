@@ -25,7 +25,7 @@ Logistics information for Venice is located at https://docs.google.com/document/
 
 From **February 2** to **February 4**, the code sprint in DC will take place in the GSA building at corner of 18 St & F St NW, Washington, DC.  Use the north entrance (on F St NW between 18th St NW and 19th St NW).  We reserved conference room #3042.
 
-On Tuesday, we'll collect users at the north entrance from 9am to 9:20am.  If you are arriving at a different time, contact an organizer.
+On Tuesday, we'll collect visitors at the north entrance from 9am to 9:20am.  If you are arriving at a different time, contact an organizer.
 
 **Note:**
 
