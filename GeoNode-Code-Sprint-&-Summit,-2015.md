@@ -211,7 +211,13 @@ Exit and then log back in (`exit` and `vagrant ssh`).  Then run the environment 
 cybergis-script-env.sh geonode install
 ```
 
-You're now ready to go.  Run the following command to deploy GeoNode.
+You're now ready to go.  If you have a local build of geoserver.war, you can run:
+
+```
+cybergis-script-env.sh geonode reset 'file:///home/vagrant/build/geoserver/geoserver.war'
+```
+
+Otherwise, run the following command to deploy GeoNode.
 
 ```
 cybergis-script-env.sh geonode reset
