@@ -123,6 +123,16 @@ For Git you can install the command line interface (CLI) tools directly or the G
 
 Now that VirtualBox and Vagrant are installed, you need to add boxes to use.
 
+If you have local copies of the box files, you can use the following.
+```
+vagrant box add precise64 file:///.../.../precise-server-cloudimg-amd64-vagrant-disk1.box
+vagrant box add trusty64 file:///.../.../trusty-server-cloudimg-amd64-vagrant-disk1.box
+#For CKAN Development, you'll need centos-6.5
+vagrant box add chef/centos-6.5 file:///.../.../centos-6.5-virtualbox.box
+```
+
+Otherwise, download the boxes from their remote sources.
+
 ```
 vagrant box add precise64 https://cloud-images.ubuntu.com/vagrant/precise/current/precise-server-cloudimg-amd64-vagrant-disk1.box
 vagrant box add trusty64 https://cloud-images.ubuntu.com/vagrant/trusty/current/trusty-server-cloudimg-amd64-vagrant-disk1.box
