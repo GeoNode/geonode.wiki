@@ -2,7 +2,7 @@
 
 If you already have your host environment configured for GeoNode development, you can jump ahead to "guest" configuration for GeoNode [here](#geonode).
 
-## Google Hangouts
+### Google Hangouts
 
 * [Google Hangout - Day 1](https://plus.google.com/hangouts/_/calendar/c2MyY2hiaWF2MnE0dTZudjhhOXNkcnJlNGtAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ.lul5v4tsn2gh4s2o0o3imnls40?authuser=0)
 * [Google Hangout - Day 2](https://plus.google.com/hangouts/_/calendar/c2MyY2hiaWF2MnE0dTZudjhhOXNkcnJlNGtAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ.4co779ae5v5lap3trafgknvgf4?authuser=0)
