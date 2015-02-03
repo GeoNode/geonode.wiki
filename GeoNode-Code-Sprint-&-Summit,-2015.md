@@ -170,6 +170,12 @@ Then, share your local git repo of GeoNode into the virtual machine with:
 config.vm.synced_folder "~/workspaces/geonodecodesprint2015/geonode.git", "/home/vagrant/geonode"
 ```
 
+You may also want to share local build files, such as GeoServer binaries, so you don't have to download from a remote location on every reset.
+
+```
+config.vm.synced_folder "~/build", "/home/vagrant/build"
+```
+
 You can further customize the cpus and memory in the virtual machine as needed.  See https://docs.vagrantup.com/v2/virtualbox/configuration.html.
 
 ## Guest Setup
