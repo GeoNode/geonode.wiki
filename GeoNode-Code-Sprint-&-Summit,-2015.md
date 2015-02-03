@@ -2,6 +2,13 @@
 
 If you already have your host environment configured for GeoNode development, you can jump ahead to "guest" configuration for GeoNode [here](#geonode).
 
+## Google Hangouts
+
+* [Google Hangout - Day 1](https://plus.google.com/hangouts/_/calendar/c2MyY2hiaWF2MnE0dTZudjhhOXNkcnJlNGtAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ.lul5v4tsn2gh4s2o0o3imnls40?authuser=0)
+* [Google Hangout - Day 2](https://plus.google.com/hangouts/_/calendar/c2MyY2hiaWF2MnE0dTZudjhhOXNkcnJlNGtAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ.4co779ae5v5lap3trafgknvgf4?authuser=0)
+* [Google Hangout - Day 3](https://plus.google.com/hangouts/_/calendar/c2MyY2hiaWF2MnE0dTZudjhhOXNkcnJlNGtAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ.0t6qqpars3e4tdluq48ug5arfo?authuser=0)
+* [Google Hangout - Roadmap](https://plus.google.com/hangouts/_/calendar/c2MyY2hiaWF2MnE0dTZudjhhOXNkcnJlNGtAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ.e5d4ct1l9i3399tif0hk3eg0po?authuser=0)
+
 # Overview
 
 The 2015 GeoNode Code Sprint / Summit will take place from **Monday, February 2, 2015** to **Thursday, February 5, 2015**.  The event will take place concurrently in Venice Italy, Washington DC, and virtually.  General information can be found at http://geonode.org/code_sprint_2015.html.
@@ -65,13 +72,6 @@ On **February 4**, we will get a release candidate for 2.4 pushed and as time al
 **February 5** will be the summit day and will be primarily discussion.  Each participant will have the opportunity to discuss their interests in GeoNode.  The GeoNode community will discuss pending [GNIPs](https://github.com/GeoNode/geonode/issues?q=is%3Aopen+is%3Aissue+label%3Agnip) and the future of GeoNode.
 
 There is a Google calendar for synchronizing activities among the multiple locations.  It is accessible at https://www.google.com/calendar/embed?src=sc2chbiav2q4u6nv8a9sdrre4k%40group.calendar.google.com&dates=20150202%2F20150205.
-
-## Google Hangouts
-
-* [Google Hangout - Day 1](https://plus.google.com/hangouts/_/calendar/c2MyY2hiaWF2MnE0dTZudjhhOXNkcnJlNGtAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ.lul5v4tsn2gh4s2o0o3imnls40?authuser=0)
-* [Google Hangout - Day 2](https://plus.google.com/hangouts/_/calendar/c2MyY2hiaWF2MnE0dTZudjhhOXNkcnJlNGtAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ.4co779ae5v5lap3trafgknvgf4?authuser=0)
-* [Google Hangout - Day 3](https://plus.google.com/hangouts/_/calendar/c2MyY2hiaWF2MnE0dTZudjhhOXNkcnJlNGtAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ.0t6qqpars3e4tdluq48ug5arfo?authuser=0)
-* [Google Hangout - Roadmap](https://plus.google.com/hangouts/_/calendar/c2MyY2hiaWF2MnE0dTZudjhhOXNkcnJlNGtAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ.e5d4ct1l9i3399tif0hk3eg0po?authuser=0)
 
 ### Venice Agenda
 
