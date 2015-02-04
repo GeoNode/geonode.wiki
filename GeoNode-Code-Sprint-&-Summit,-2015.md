@@ -217,7 +217,7 @@ Exit and then log back in (`exit` and `vagrant ssh`).  Then run the environment 
 cybergis-script-env.sh geonode install
 ```
 
-You're now ready to go.  If you have a local build of geoserver.war, you can run:
+You're now ready to go.  If you have a local build of geoserver.war and jetty.jar, you can run:
 
 ```
 cybergis-script-env.sh geonode reset 'file:///home/vagrant/build/geoserver/geoserver.war' 'file:///home/vagrant/build/geoserver/jetty-runner-8.1.8.v20121106.jar'
