@@ -9,3 +9,4 @@ Potential Locations
 * New Orleans (Boundless)
 * San Diego (Jeff)
 * Toronto (Tom)
+* Turin (Ithaca)
