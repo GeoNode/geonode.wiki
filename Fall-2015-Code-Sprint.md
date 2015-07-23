@@ -16,3 +16,4 @@ Potential Locations & (Potential) Participants
   * Emanuele Tajariol, GeoSolutions
   * Simone Giannecchini, GeoSolutions
   * Francesco Bartoli, Geobeyond
+  * Simone Dalmasso, JRC
