@@ -17,3 +17,4 @@ Potential Locations & (Potential) Participants
   * Simone Giannecchini, GeoSolutions
   * Francesco Bartoli, Geobeyond
   * Simone Dalmasso, JRC
+  * Ben Wyss, GEM
