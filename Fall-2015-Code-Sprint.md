@@ -10,6 +10,8 @@ Potential Locations & (Potential) Participants
 * San Diego (Jeff)
 * Toronto (Tom)
 * Turin (Ithaca)
+  * Paolo Pasquali, ITHACA
+  * Simone Balbo, ITHACA
   * Alessio Fabiani, GeoSolutions 
   * Emanuele Tajariol, GeoSolutions
   * Simone Giannecchini, GeoSolutions
