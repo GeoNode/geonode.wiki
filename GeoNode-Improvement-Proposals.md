@@ -11,6 +11,7 @@
 * [GNIP 46 - D3.js Visualisations](https://github.com/GeoNode/geonode/wiki/GNIP-46-D3.js-Visualisations)
 * [[GNIP-47--Predefined-Download-Service]]
 * [[GNIP-48---GeoServer-A&A-Improvements]]
+* [[GNIP-49---GeoNode-Windows-Installer]]
 
 ## Active
 
