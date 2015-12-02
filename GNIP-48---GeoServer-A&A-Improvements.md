@@ -26,7 +26,7 @@ Moreover the GeoNode command-line APIs must be updated in order to synchronize a
 In the next sections you will be able to find some more details on the proposed A&A implementation.
 
 ## Proposed by
-Alessio Fabiani
+Alessio Fabiani ([GeoSolutions](http://www.geo-solutions.it))
 
 ## Assigned to release
 None yet.
