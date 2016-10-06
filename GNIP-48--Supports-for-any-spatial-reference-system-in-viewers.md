@@ -19,11 +19,11 @@ Voting
  
 Initial considerations
 ======================
-Current GeoNode version (2.4) supports visualization only for 900913 and 4326 (default is 900913, and is specified by the DEFAULT_MAP_CRS setting [0]), though it can ingest any shapefile or raster with any supported SRS from GeoServer.
+Current GeoNode version (2.4) supports visualization only for 900913 and 4326 (default is 900913, and is specified by the [DEFAULT_MAP_CRS setting](https://github.com/GeoNode/geonode/blob/master/geonode/settings.py#L625)), though it can ingest any shapefile or raster with any supported SRS from GeoServer.
 
 I made a test to support a polar projection (EPSG:3408 in this case). 
 
-The source code that needs some modifications for having a GeoNode supporting any SRS is here [1] and here [2].
+The source code that needs some modifications for having a GeoNode supporting any SRS is [here](https://github.com/GeoNode/geonode/blob/master/geonode/utils.py#L460) and [here] (https://github.com/GeoNode/geonode/blob/master/geonode/layers/views.py#L232).
 
 1. is pretty trivial, we need to have a _viewer_projection_lookup key for any SRS we want to support (possibly one for each item in the PROJ.4 database). The list of keys can be easily generated from the PROJ.4 database, or we can find a different and cleaner way to handle that (for example with a query to PROJ.4).
 
@@ -32,7 +32,3 @@ The source code that needs some modifications for having a GeoNode supporting an
 Obviously the [MAP_BASELAYERS setting] (https://github.com/GeoNode/geonode/blob/master/geonode/settings.py#L642) must be configured properly with base maps exposed in the desired projection.
 
 My observations are for using with the default viewer (GeoExplorer), but similar considerations may apply to the Leaflet viewer.
-
-[0] https://github.com/GeoNode/geonode/blob/master/geonode/settings.py#L625
-[1] https://github.com/GeoNode/geonode/blob/master/geonode/utils.py#L460
-[2] https://github.com/GeoNode/geonode/blob/master/geonode/layers/views.py#L232
