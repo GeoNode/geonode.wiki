@@ -23,3 +23,5 @@
 [[GeoNode Improvement Proposals]]
 
 [[Community Bylaws]]
+
+[[For Developers]]
