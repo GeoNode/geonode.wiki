@@ -27,4 +27,67 @@ If a user would like to submit a GNIP, they are welcome to write it as a ticket 
 
 ## Project Steering Committee
 
-In the event that a revision to these bylaws becomes necessary, authority for that decision lies with the currently presiding Project Steering Committee (PSC).  The PSC at any time is made up of the top 7 committers over the past 365 days, by number of commits.
+### Old PSC rules (until 2018 May 28th)
+> In the event that a revision to these bylaws becomes necessary, authority for that decision lies with the currently presiding Project Steering Committee (PSC).  The PSC at any time is made up of the top 7 committers over the past 365 days, by number of commits.
+
+### New PSC rules (from 2018 May 28th)
+Welcome to the GeoNode project governance and organizational system - as with any open source project it starts with people. The scope of this document is to define role and responsibilities of the Project Steering Committee (PSC), the process under which it operates and how its members are selected. 
+
+For many aspects, the GeoNode project mostly follows the principle of self-organization. The role of the PSC is to set the overall direction and manage the project in a lean and inclusive way. That is, if someone shows initiative in a particular area of the project, they are encouraged to run with it and the PSC will only function as a facilitator, keeping the path clear for technical teams to develop organically, supplying them with resources (funding, code access, mandate etc.).
+
+#### Member Selection
+The PSC is made up of individuals, based on their merit, and who are intended to represent the various organizations and communities which have a stake in the GeoNode project.
+
+* Current vs. Proposed Selection Process
+  * Current: rotating membership based on last 12 months of code contributions
+  * Proposed: users nominated and voted into PSC
+* Criteria for Selection
+  * The committee is made up of individuals based on merit irrespective of organizational ties. Although, no more than one individual associated with the same organization can be on the same PSC at any time.
+  * PSC nominations are generally expected in recognition to significant contributions to the project and showing active community participation.
+  * Membership is open to both technical and non-technical members. Merit for nomination can range e.g. from code core contributions, to improving the documentation, raising funds for the project, participating in the mailing list, conducting training, or even just promoting GeoNode to new users.
+* Selection Process
+  * A new PSC member can be nominated or self-nominate at any time.
+  * The candidate must send her/his application to the GeoNode Users mailing lists, providing a brief statement, after which voting can begin.
+  * Nominated members must receive a majority of votes from current PSC members to be successfully elected.
+* Bootstrapping
+  * Voting for a brand new PSC is done by the community. An open voting platform (e.g. Loomio) should be selected to cast and record community votes.
+  * A volunteer is chosen to manage the voting platform and announces the results. The volunteer is excluded from the potential list of nominees.
+  * Nominations for the brand new PSC can be submitted for a period of one week at most, after which voting can begin.
+The five nominees receiving the most votes will be selected as the PSC.
+
+#### Structure
+* An odd number of members is chosen to facilitate the voting process and help preventing ties. In order to keep decision making process lean and efficient, the proposed number of initial PSC members is five (5), but can be increased to welcome members who demonstrate particular spirit of initiative and leadership.
+* Even with an odd number of members, the voting system may still allow for a tie in some cases. For this reason the PSC has an appointed Chair, whose responsibility is to break ties among members. PSC Chair is nominated following the same procedure, with an absolute majority of PSC members’ +1 votes (approval).
+* Turnover is allowed and expected to also accommodate people only able to become active on the project in time intervals. A PSC member may also step down at any time.
+* If a member doesn’t attend three or more consecutive meetings without informing the rest of the PSC, a discussion and voting process will start to remove her/him.
+* Other than for lack of participation, a member could be signaled to be removed from the PSC due to irresponsible behavior. Any decision in this case will be taken after a discussion involving the community, unless of sensitive/personal matters.
+* If there are no suitable replacements or new candidates, the PSC can decide to decrease their members count, however if the number of active members drops below 5, a brand new PSC election (bootstrapping) is required.
+
+#### Responsibilities
+The main responsibilities of the PSC are:
+* make high level decisions relating to the GeoNode project management,
+* set the overall direction of the project and releases,
+* support activities that promote GeoNode and participate on the mailing lists,
+* facilitate processes for community participation and inclusion.
+
+PSC members should hold regular meetings on a public online platform. Anyone from the community can also attend meetings and participate in the discussion, but only PSC members can vote on decisions.
+
+PSC meetings can be held through a voice communication medium to facilitate interactive discussion and optimize time. Frequency can be decided by the PSC, but expected to be at least monthly.
+
+It is a requirement that all PSC members maintain good public visibility with respect to activity and management of the project. This cannot happen without a good frequency of email on the mailing lists.
+
+The PSC is required to make decisions on proposed major changes to the code and project organization policies. The following decision making process is used. It is based on the “Proposal-Vote” system:
+
+* Proposals that require a decision by the PSC are submitted through the GeoNode Improvement Proposals (GNIPs) process. GNIPS can be made by anyone in the GeoNode community.
+* Proposals should be addressed by the PSC and the community within one week of being submitted. Voting takes place at the subsequent PSC meeting.
+* The voting process must be tracked in a public online decision making platform (e.g. Loomio). For small and quick decisions, voting can also be done within regular PSC meeting, and voting recorded with a simple +1/-1 system.
+* Rejection votes (-1)  must be accompanied with a detailed reason of being against, offering productive feedback, and allowing for eventual resubmission after revision.
+* A GNIP is approved if there is a majority of positive votes by PSC members.
+* Community members should also provide feedback on GNIPs using +1/-1s and commenting functions in Github.
+
+For all small decisions and minor changes to the code that are not GNIPs (changes to community modules or bug fixes that don’t rework anything substantially), community members are expected to discuss and agree through mailing lists or directly in Github, without PSC intervention.
+
+PSC members, on the other hand, are expected to help guide the major development efforts of the project. This may include deciding which development efforts should receive priority when different efforts are in conflict.
+
+The PSC is also responsible for defining project policies, including Development Practices (e.g. code review workflow, documentation requirements, branch setup, commit access, etc.) and Release Procedures (e.g. frequency, version numbering, stable vs. development, etc). 
+
