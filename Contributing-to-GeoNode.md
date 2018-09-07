@@ -47,4 +47,4 @@ Write Code
 ----------
 
 Of course since GeoNode is an open source project we do encourage contributions of source code as well.
-If you are interested in making small changes, you can find an open ticket on [[http://dev.geonode.org/trac/]], hack away, and get started on the [[Patch Review Process]].
+If you are interested in making small changes, you can find an open ticket on [[https://github.com/GeoNode/geonode/issues]], hack away, and get started on the [[Patch Review Process]].
