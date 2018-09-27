@@ -8,9 +8,9 @@ Google Hangout: https://hangouts.google.com/hangouts/_/calendar/cGNvcnRpQGdtYWls
 
 # Agenda
 
-* Discuss the GNIP about deployment with Kubernetes - see also vote on Docker deployment below
+* Discuss the GNIP about deployment with Kubernetes
+* Discuss the GNIP about production grade deployment with Docker
 * Discuss the GNIP about GeoFence efficiency: https://github.com/GeoNode/geonode/issues/3944
-
 
 # Attendees
 
@@ -22,7 +22,7 @@ Google Hangout: https://hangouts.google.com/hangouts/_/calendar/cGNvcnRpQGdtYWls
 
 # Decisions
 
-* Vote on the GNIP about production grade deployement with Docker (staus quo / 2 steps merge / 1 step merge) - of course related to discussion about Kubernetes
+* [To be voted] Vote on the GNIP about production grade deployement with Docker (staus quo / 2 steps merge / 1 step merge)
 
 # Actions
 
