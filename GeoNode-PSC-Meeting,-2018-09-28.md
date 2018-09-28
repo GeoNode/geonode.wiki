@@ -8,8 +8,8 @@ Google Hangout: https://hangouts.google.com/hangouts/_/calendar/cGNvcnRpQGdtYWls
 
 # Agenda
 
-* Discuss the GNIP about deployment with Kubernetes
-* Discuss the GNIP about production grade deployment with Docker
+* Discuss the GNIP about deployment with Kubernetes: https://github.com/GeoNode/geonode/issues/3924
+* Discuss the GNIP about production grade deployment with Docker: https://github.com/GeoNode/geonode/issues/3707
 * Discuss the GNIP about GeoFence efficiency: https://github.com/GeoNode/geonode/issues/3944
 
 # Attendees
