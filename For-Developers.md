@@ -23,14 +23,9 @@ NOTES: This branch is the GeoNode 2.8.1 release candidate. Currently marked as 2
 
 2.7.x train will remain based on Django 1.8 forever
 
-
-## 2.9.x/master
+## 2.10.x/master
 
 https://github.com/GeoNode/geonode
 
-* Based on Django 1.11.11 and Celery 4.1.0
+* Based on Django 1.11.16 and Celery 4.1.0
 * Still under testing. This is meant to be working with latest Ubuntu/CentOS releases
-
-NOTES: This branch is the GeoNode 2.10.0 candidate.  Currently marked as 2.9.0 version, before the official release process you will be able to find 2.9.0+ deb packages on unstable ppa.
-
-2.9.x train will remain based on Django 1.11 forever
