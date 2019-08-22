@@ -1,28 +1,32 @@
 ## Under discussion
 
 ## Active
-* [GNIP-64](https://github.com/GeoNode/geonode/issues/4276)
+* [GNIP-64: Python 3 & Django 2 Upgrade](https://github.com/GeoNode/geonode/issues/4276)
+* [GNIP-51: GeoNode 4](https://github.com/GeoNode/geonode/issues/3228)
 
 ## Completed and/or Scheduled for Release
-* [GNIP-66](https://github.com/GeoNode/geonode/issues/4726)
-* [GNIP-65](https://github.com/GeoNode/geonode/issues/4441)
-* [GNIP-63](https://github.com/GeoNode/geonode/issues/4311)
-* [GNIP-62](https://github.com/GeoNode/geonode/issues/4249)
-* [GNIP-61](https://github.com/GeoNode/geonode/issues/4129)
-* [GNIP-60](https://github.com/GeoNode/geonode/issues/4091)
-* [GNIP-59](https://github.com/GeoNode/geonode/issues/3944)
-* [GNIP-58](https://github.com/GeoNode/geonode/issues/3924)
-* [GNIP-57](https://github.com/GeoNode/geonode/issues/3743)
-* [GNIP-56](https://github.com/GeoNode/geonode/issues/3718)
-* [GNIP-55](https://github.com/GeoNode/geonode/issues/3707)
-* [GNIP-54](https://github.com/GeoNode/geonode/issues/3699)
-* [GNIP-53](https://github.com/GeoNode/geonode/issues/3600)
-* [GNIP-52](https://github.com/GeoNode/geonode/issues/3269)
-* [GNIP-51](https://github.com/GeoNode/geonode/issues/3228)
-* [GNIP-50](https://github.com/GeoNode/geonode/issues/3137)
-* [GNIP-49](https://github.com/GeoNode/geonode/issues/2889)
+* [GNIP-66: curated_thumbs contrib application](https://github.com/GeoNode/geonode/issues/4726)
+* [GNIP-65: Promote GeoNode MapStore Client as default one](https://github.com/GeoNode/geonode/issues/4441)
+* [GNIP-63: Contrib apps cleanup on GeoNode](https://github.com/GeoNode/geonode/issues/4311)
+* [GNIP-62: Contribute back upstream menu management from IGAD](https://github.com/GeoNode/geonode/issues/4249)
+* [GNIP-59: Make GeoFence efficient for GeoNode instances with a large number of layers](https://github.com/GeoNode/geonode/issues/3944)
+* [GNIP-57: GeoNode UI customization from admin](https://github.com/GeoNode/geonode/issues/3743)
+* [GNIP-56: Include the WorldMap client and its applications set in GeoNode](https://github.com/GeoNode/geonode/issues/3718)
+* [GNIP-55: Support production-grade deployement using Docker](https://github.com/GeoNode/geonode/issues/3707)
+* [GNIP-54: GeoNode Project Steering Committee (PSC)](https://github.com/GeoNode/geonode/issues/3699)
+* [GNIP-53: APIs to decouple import and load of GeoNode Client Libraries](https://github.com/GeoNode/geonode/issues/3600)
+* [GNIP-52: Create empty layer](https://github.com/GeoNode/geonode/issues/3269)
+* [GNIP-50: GeoNode monitoring](https://github.com/GeoNode/geonode/issues/3137)
+* [GNIP-49: GeoNode signals/notification refactor](https://github.com/GeoNode/geonode/issues/2889)
+
+## On Hold & Rejected
+* [GNIP-61: Migrate Geonode Frontend from AngularJS to React](https://github.com/GeoNode/geonode/issues/4129)
+* [GNIP-60: Edit/Add data functionality](https://github.com/GeoNode/geonode/issues/4091)
+* [GNIP-58: Add Kubernetes Deployment](https://github.com/GeoNode/geonode/issues/3924)
 
 ---
+## Before 2.8 Release
+
 * [[GNIP-1----Securing-GeoNode-Proxies]]
 * [[GNIP-18---GeoNode-API]]
 * [[GNIP-26---Load-Layers-to-a-Map-without-GetCapabilities-Requests]]
