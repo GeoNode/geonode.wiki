@@ -1,5 +1,28 @@
 ## Under discussion
 
+## Active
+* [GNIP-64](https://github.com/GeoNode/geonode/issues/4276)
+
+## Completed and/or Scheduled for Release
+* [GNIP-66](https://github.com/GeoNode/geonode/issues/4726)
+* [GNIP-65](https://github.com/GeoNode/geonode/issues/4441)
+* [GNIP-63](https://github.com/GeoNode/geonode/issues/4311)
+* [GNIP-62](https://github.com/GeoNode/geonode/issues/4249)
+* [GNIP-61](https://github.com/GeoNode/geonode/issues/4129)
+* [GNIP-60](https://github.com/GeoNode/geonode/issues/4091)
+* [GNIP-59](https://github.com/GeoNode/geonode/issues/3944)
+* [GNIP-58](https://github.com/GeoNode/geonode/issues/3924)
+* [GNIP-57](https://github.com/GeoNode/geonode/issues/3743)
+* [GNIP-56](https://github.com/GeoNode/geonode/issues/3718)
+* [GNIP-55](https://github.com/GeoNode/geonode/issues/3707)
+* [GNIP-54](https://github.com/GeoNode/geonode/issues/3699)
+* [GNIP-53](https://github.com/GeoNode/geonode/issues/3600)
+* [GNIP-52](https://github.com/GeoNode/geonode/issues/3269)
+* [GNIP-51](https://github.com/GeoNode/geonode/issues/3228)
+* [GNIP-50](https://github.com/GeoNode/geonode/issues/3137)
+* [GNIP-49](https://github.com/GeoNode/geonode/issues/2889)
+
+---
 * [[GNIP-1----Securing-GeoNode-Proxies]]
 * [[GNIP-18---GeoNode-API]]
 * [[GNIP-26---Load-Layers-to-a-Map-without-GetCapabilities-Requests]]
@@ -11,9 +34,6 @@
 * [GNIP 46 - D3.js Visualisations](https://github.com/GeoNode/geonode/wiki/GNIP-46-D3.js-Visualisations)
 * [[GNIP-47--Predefined-Download-Service]]
 * [[GNIP-48--Supports for any spatial reference system in viewers]]
-
-## Active
-
 * [[GNIP-8---Groups-and-Group-Permissions]]
 * [[GNIP-13---Collections]]
 * [[GNIP-16---Remote-Services]]
@@ -21,9 +41,6 @@
 * [[GNIP-24---Map-Revision-History]]
 * [[GNIP-41---Printing-System-Replacement]]
 * [[GNIP-42---GeoNode-Portals]]
-
-## Completed and/or Scheduled for Release
-
 * [[GNIP-2---Template-refactor:-Conventions-and-extensions]]
 * [[GNIP-3---Merge-geonode-integration-and-geonode]]
 * [[GNIP-4-----Accept-XML-Metadata-with-Uploaded-Layer-Data]]
@@ -56,6 +73,14 @@
 * [[GNIP 44 - Uploader Javascript Refactor]]
 
 ## Released
- 
+
+* [2.10](https://github.com/GeoNode/geonode/releases/tag/2.10)
+* [2.8.1](https://github.com/GeoNode/geonode/releases/tag/2.8.1)
+* [2.8](https://github.com/GeoNode/geonode/releases/tag/2.8)
+* [2.6.3](https://github.com/GeoNode/geonode/releases/tag/2.6.3)
+* [2.6.2](https://github.com/GeoNode/geonode/releases/tag/2.6.2)
+* [2.6.1](https://github.com/GeoNode/geonode/releases/tag/2.6.1)
+* [2.6](https://github.com/GeoNode/geonode/releases/tag/2.6)
+* [2.4.1](https://github.com/GeoNode/geonode/releases/tag/2.4.1)
+* [2.4](https://github.com/GeoNode/geonode/releases/tag/2.4)
 * 2.0b11
-* RC1
