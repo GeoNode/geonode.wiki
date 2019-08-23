@@ -19,7 +19,7 @@
 * [GNIP-50: GeoNode monitoring](https://github.com/GeoNode/geonode/issues/3137)
 * [GNIP-49: GeoNode signals/notification refactor](https://github.com/GeoNode/geonode/issues/2889)
 
-## On Hold & Rejected
+## On Hold and/or Rejected
 * [GNIP-61: Migrate Geonode Frontend from AngularJS to React](https://github.com/GeoNode/geonode/issues/4129)
 * [GNIP-60: Edit/Add data functionality](https://github.com/GeoNode/geonode/issues/4091)
 * [GNIP-58: Add Kubernetes Deployment](https://github.com/GeoNode/geonode/issues/3924)
