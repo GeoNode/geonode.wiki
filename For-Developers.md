@@ -1,5 +1,12 @@
 # Which branches should you use?
 
+## 2.10.x
+
+https://github.com/GeoNode/geonode/tree/2.10.x
+
+* Based on Django 1.11.23 and Celery 4.2.1
+* Compatible with Ubuntu 16.0.4, Ubuntu 18.0.4 and CentOS 7 (the only ones officially tested currently)
+
 ## 2.8.0
 
 https://github.com/GeoNode/geonode/tree/2.8.0
