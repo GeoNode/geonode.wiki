@@ -2,6 +2,7 @@
 
 ## 2.10.x
 
+**Current stable**
 https://github.com/GeoNode/geonode/tree/2.10.x
 
 * Based on Django 1.11.23 and Celery 4.2.1
