@@ -2,6 +2,7 @@
 * [GNIP-51: GeoNode 4](https://github.com/GeoNode/geonode/issues/3228)
 
 ## Active
+* [GNIP-67: GeoNode CSW-T](https://github.com/GeoNode/geonode/issues/2467)
 * [GNIP-64: Python 3 & Django 2 Upgrade](https://github.com/GeoNode/geonode/issues/4276)
 
 ## Completed and/or Scheduled for Release
