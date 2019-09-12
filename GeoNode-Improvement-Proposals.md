@@ -2,6 +2,7 @@
 * [GNIP-51: GeoNode 4](https://github.com/GeoNode/geonode/issues/3228)
 
 ## Active
+* [GNIP-68: Monitoring Frontend Analytics](https://github.com/GeoNode/geonode/issues/4883)
 * [GNIP-67: GeoNode CSW-T](https://github.com/GeoNode/geonode/issues/2467)
 * [GNIP-64: Python 3 & Django 2 Upgrade](https://github.com/GeoNode/geonode/issues/4276)
 
