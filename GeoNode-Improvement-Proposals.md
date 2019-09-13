@@ -2,11 +2,11 @@
 * [GNIP-51: GeoNode 4](https://github.com/GeoNode/geonode/issues/3228)
 
 ## Active
-* [GNIP-68: Monitoring Frontend Analytics](https://github.com/GeoNode/geonode/issues/4883)
 * [GNIP-67: GeoNode CSW-T](https://github.com/GeoNode/geonode/issues/2467)
 * [GNIP-64: Python 3 & Django 2 Upgrade](https://github.com/GeoNode/geonode/issues/4276)
 
 ## Completed and/or Scheduled for Release
+* [GNIP-68: Monitoring Frontend Analytics](https://github.com/GeoNode/geonode/issues/4883)
 * [GNIP-66: curated_thumbs contrib application](https://github.com/GeoNode/geonode/issues/4726)
 * [GNIP-65: Promote GeoNode MapStore Client as default one](https://github.com/GeoNode/geonode/issues/4441)
 * [GNIP-63: Contrib apps cleanup on GeoNode](https://github.com/GeoNode/geonode/issues/4311)
