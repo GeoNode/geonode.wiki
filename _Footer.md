@@ -1,2 +1,1 @@
-<br>
-### aqui se encerra a explicação de como ser bla bla vla lorem ipsun ###
+## **Attention, some information on these pages may be outdated!**
