@@ -2,8 +2,6 @@
 
 [[Community Resources]]
 
-[[GeoNode Links]]
-
 [[Patch-Review-Process]]
 
 [[GeoNode Improvement Proposals]]
