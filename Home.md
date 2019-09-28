@@ -4,8 +4,6 @@
 
 [[GeoNode Links]]
 
-[[GeoNode Projects]]
-
 [[Localization]]
 
 [[GeoNode Development Process|GeoNode Process]]
