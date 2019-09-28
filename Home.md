@@ -6,8 +6,6 @@
 
 [[Patch-Review-Process]]
 
-[[Review-criteria]]
-
 [[GeoNode Improvement Proposals]]
 
 [[Community Bylaws]]
