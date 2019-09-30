@@ -7,3 +7,5 @@
 [[GeoNode Improvement Proposals]]
 
 [[Community Bylaws]]
+
+[[ Project steering commitee ]]
