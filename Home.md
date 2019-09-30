@@ -8,4 +8,6 @@
 
 [[Community Bylaws]]
 
-[[ Project steering commitee ]]
+[[ Project steering committee ]]
+
+[[ Project history ]]
