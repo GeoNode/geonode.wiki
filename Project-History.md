@@ -1,1 +1,1 @@
-To be filled
+Read more about the history of GeoNode at [OSGEO](https://wiki.osgeo.org/wiki/GeoNode_Provenance_Review#Project_History). Further, this [PDF](http://summit.geonode.org/presentation/2019/afabiani_StateOfGeoNode.pdf) shows version overview.
