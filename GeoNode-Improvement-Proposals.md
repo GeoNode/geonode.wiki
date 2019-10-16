@@ -7,6 +7,7 @@
 * [GNIP-64: Python 3 & Django 2 Upgrade](https://github.com/GeoNode/geonode/issues/4276)
 
 ## Completed and/or Scheduled for Release
+* [GNIP-70: Centralized monitoring/analytics service](https://github.com/GeoNode/geonode/issues/5051)
 * [GNIP-68: Monitoring Frontend Analytics](https://github.com/GeoNode/geonode/issues/4883)
 * [GNIP-66: curated_thumbs contrib application](https://github.com/GeoNode/geonode/issues/4726)
 * [GNIP-65: Promote GeoNode MapStore Client as default one](https://github.com/GeoNode/geonode/issues/4441)
