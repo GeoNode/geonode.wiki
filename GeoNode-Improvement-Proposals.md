@@ -1,4 +1,5 @@
 ## Under discussion
+* [GNIP 71: Layer Set Permissions Admin Dashboard](https://github.com/GeoNode/geonode/issues/5274)
 * [GNIP-51: GeoNode 4](https://github.com/GeoNode/geonode/issues/3228)
 * [GNIP-69: Bootstrap 4](https://github.com/GeoNode/geonode/issues/4901)
 
