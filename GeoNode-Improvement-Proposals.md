@@ -83,6 +83,7 @@
 
 ## Released
 
+* [2.10.1](https://github.com/GeoNode/geonode/releases/tag/2.10.1)
 * [2.10](https://github.com/GeoNode/geonode/releases/tag/2.10)
 * [2.8.1](https://github.com/GeoNode/geonode/releases/tag/2.8.1)
 * [2.8](https://github.com/GeoNode/geonode/releases/tag/2.8)
