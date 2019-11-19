@@ -1,5 +1,4 @@
 ## Under discussion
-* [GNIP 71: Layer Set Permissions Admin Dashboard](https://github.com/GeoNode/geonode/issues/5274)
 * [GNIP-51: GeoNode 4](https://github.com/GeoNode/geonode/issues/3228)
 * [GNIP-69: Bootstrap 4](https://github.com/GeoNode/geonode/issues/4901)
 
@@ -8,6 +7,7 @@
 * [GNIP-64: Python 3 & Django 2 Upgrade](https://github.com/GeoNode/geonode/issues/4276)
 
 ## Completed and/or Scheduled for Release
+* [GNIP 71: Layer Set Permissions Admin Dashboard](https://github.com/GeoNode/geonode/issues/5274)
 * [GNIP-70: Centralized monitoring/analytics service](https://github.com/GeoNode/geonode/issues/5051)
 * [GNIP-68: Monitoring Frontend Analytics](https://github.com/GeoNode/geonode/issues/4883)
 * [GNIP-66: curated_thumbs contrib application](https://github.com/GeoNode/geonode/issues/4726)
