@@ -1,6 +1,7 @@
 ## Under discussion
 * [GNIP-51: GeoNode 4](https://github.com/GeoNode/geonode/issues/3228)
 * [GNIP-69: Bootstrap 4](https://github.com/GeoNode/geonode/issues/4901)
+* [GNIP-72: Documentation](https://github.com/GeoNode/geonode/issues/5629)
 
 ## Active
 * [GNIP-67: GeoNode CSW-T](https://github.com/GeoNode/geonode/issues/2467)
