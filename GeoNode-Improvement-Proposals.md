@@ -1,13 +1,13 @@
 ## Under discussion
 * [GNIP-51: GeoNode 4](https://github.com/GeoNode/geonode/issues/3228)
 * [GNIP-69: Bootstrap 4](https://github.com/GeoNode/geonode/issues/4901)
-* [GNIP-72: Documentation](https://github.com/GeoNode/geonode/issues/5629)
 * [GNIP-73: Use Poetry](https://github.com/GeoNode/geonode/issues/5756)
 
 ## Active
 * [GNIP-67: GeoNode CSW-T](https://github.com/GeoNode/geonode/issues/2467)
 
 ## Completed and/or Scheduled for Release
+* [GNIP-72: Documentation](https://github.com/GeoNode/geonode/issues/5629)
 * [GNIP-64: Python 3 & Django 2 Upgrade](https://github.com/GeoNode/geonode/issues/4276)
 * [GNIP 71: Layer Set Permissions Admin Dashboard](https://github.com/GeoNode/geonode/issues/5274)
 * [GNIP-70: Centralized monitoring/analytics service](https://github.com/GeoNode/geonode/issues/5051)
