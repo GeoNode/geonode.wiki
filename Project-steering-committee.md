@@ -2,10 +2,11 @@ The GeoNode Project Steering Committee governs the GeoNode project by (e.g.) vot
 
 ## Current members
 
-* Alessio Fabiani
-* Paolo Corti
-* Simone Dalmasso
+* Giovanni Allegi
 * Francesco Bartoli
+* Simone Dalmasso
+* Alessio Fabiani
+* Florian Hoedt
 * Toni Schönbuchner
 
 
