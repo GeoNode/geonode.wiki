@@ -1,12 +1,12 @@
 ## Under discussion
 * [GNIP-51: GeoNode 4](https://github.com/GeoNode/geonode/issues/3228)
 * [GNIP-73: Use Poetry](https://github.com/GeoNode/geonode/issues/5756)
-* [GNIP-74: Geospatial security restrictions to layers](https://github.com/GeoNode/geonode/issues/5835)
 
 ## Active
 * [GNIP-67: GeoNode CSW-T](https://github.com/GeoNode/geonode/issues/2467)
 
 ## Completed and/or Scheduled for Release
+* [GNIP-74: Geospatial security restrictions to layers](https://github.com/GeoNode/geonode/issues/5835)
 * [GNIP-72: Documentation](https://github.com/GeoNode/geonode/issues/5629)
 * [GNIP-64: Python 3 & Django 2 Upgrade](https://github.com/GeoNode/geonode/issues/4276)
 * [GNIP 71: Layer Set Permissions Admin Dashboard](https://github.com/GeoNode/geonode/issues/5274)
