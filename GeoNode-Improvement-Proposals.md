@@ -1,6 +1,7 @@
 ## Under discussion
 * [GNIP-51: GeoNode 4](https://github.com/GeoNode/geonode/issues/3228)
 * [GNIP-73: Use Poetry](https://github.com/GeoNode/geonode/issues/5756)
+* [GNIP 6079: Enable spatial data store for Django DB](https://github.com/GeoNode/geonode/issues/6079)
 
 ## Active
 * [GNIP-67: GeoNode CSW-T](https://github.com/GeoNode/geonode/issues/2467)
