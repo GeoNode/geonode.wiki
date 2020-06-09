@@ -3,6 +3,7 @@
 * [GNIP-73: Use Poetry](https://github.com/GeoNode/geonode/issues/5756)
 * [GNIP-75: Enable spatial data store for Django DB](https://github.com/GeoNode/geonode/issues/6079)
 * [GNIP-76: Add RTL Support](https://github.com/GeoNode/geonode/issues/6156)
+* [GNIP-77:GetFeatureInfo Templating For GeoNode](https://github.com/GeoNode/geonode/issues/6182)
 
 ## Active
 * [GNIP-67: GeoNode CSW-T](https://github.com/GeoNode/geonode/issues/2467)
