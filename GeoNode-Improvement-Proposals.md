@@ -1,6 +1,5 @@
 ## Under discussion
 * [GNIP-51: GeoNode 4](https://github.com/GeoNode/geonode/issues/3228)
-* [GNIP-67: GeoNode CSW-T](https://github.com/GeoNode/geonode/issues/2467)
 * [GNIP-73: Use Poetry](https://github.com/GeoNode/geonode/issues/5756)
 
 ## Active
@@ -30,11 +29,11 @@
 * [GNIP-49: GeoNode signals/notification refactor](https://github.com/GeoNode/geonode/issues/2889)
 
 ## On Hold and/or Rejected
-* [GNIP-61: Migrate Geonode Frontend from AngularJS to React](https://github.com/GeoNode/geonode/issues/4129)
-* [GNIP-60: Edit/Add data functionality](https://github.com/GeoNode/geonode/issues/4091)
 * [GNIP-58: Add Kubernetes Deployment](https://github.com/GeoNode/geonode/issues/3924)
+* [GNIP-60: Edit/Add data functionality](https://github.com/GeoNode/geonode/issues/4091)
+* [GNIP-61: Migrate Geonode Frontend from AngularJS to React](https://github.com/GeoNode/geonode/issues/4129)
+* [GNIP-67: GeoNode CSW-T](https://github.com/GeoNode/geonode/issues/2467)
 * [GNIP-69: Bootstrap 4](https://github.com/GeoNode/geonode/issues/4901)
-
 
 ---
 ## Before 2.8 Release
