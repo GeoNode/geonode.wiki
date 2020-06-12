@@ -4,9 +4,9 @@
 
 ## Active
 * [GNIP-75: Enable spatial data store for Django DB](https://github.com/GeoNode/geonode/issues/6079)
-* [GNIP-77: GetFeatureInfo Templating For GeoNode](https://github.com/GeoNode/geonode/issues/6182)
 
 ## Completed and/or Scheduled for Release
+* [GNIP-77: GetFeatureInfo Templating For GeoNode](https://github.com/GeoNode/geonode/issues/6182)
 * [GNIP-76: Add RTL Support](https://github.com/GeoNode/geonode/issues/6156)
 * [GNIP-74: Geospatial security restrictions to layers](https://github.com/GeoNode/geonode/issues/5835)
 * [GNIP-72: Documentation](https://github.com/GeoNode/geonode/issues/5629)
