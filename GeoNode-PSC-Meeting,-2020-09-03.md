@@ -31,7 +31,7 @@ This is an ongoing process to decouple the GeoNode Django backend from the Front
 
 GeoNode will provide a GeoNode specific API for all the features it is known and used for, like identity management and organising non directly geographical data content like dashboards, maps and documents, etc. Additionally interfaces defined in the OGC-API will be delivered by for example pygeoapi. This will enable two seperate entrypoints for CRUD operations which will coexist - just like currently the OGC OWS coexist with the REST API v1.
 
-@gannebamm has updated the GeoNode v4 vision md file: https://github.com/GeoNode/geonode-vision/blob/master/geonode-vision.md
+@gannebamm has updated the GeoNode v4 vision md file: https://github.com/GeoNode/geonode-vision/commit/575e864c2fa78f073fc79ee0e76c59c7e51c42e5
 
 # News from the NFDI4Agri proposal
 
