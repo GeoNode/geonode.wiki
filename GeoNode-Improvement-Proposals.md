@@ -4,6 +4,7 @@
 * [GNIP-51: GeoNode 4](https://github.com/GeoNode/geonode/issues/3228)
 
 ## Active
+* [GNIP 81: GeoNode Core Cleanup](https://github.com/GeoNode/geonode/issues/6917)
 
 ## Completed and/or Scheduled for Release
 * [GNIP-78: GeoNode generic "Apps" model to include pluggable entities into the framework](https://github.com/GeoNode/geonode/issues/6684)
