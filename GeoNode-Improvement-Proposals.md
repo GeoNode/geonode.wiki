@@ -1,10 +1,11 @@
 ## Under discussion
-* [GNIP-82: Thesauri improvements](https://github.com/GeoNode/geonode/issues/6925)
+* [GNIP-83: ResourceBase for metadata-only resources](https://github.com/GeoNode/geonode/issues/7057)
 * [GNIP-80: Integration of new OGC APIs](https://github.com/GeoNode/geonode/issues/6706)
 * [GNIP-73: Use Poetry](https://github.com/GeoNode/geonode/issues/5756)
 * [GNIP-51: GeoNode 4](https://github.com/GeoNode/geonode/issues/3228)
 
 ## Active
+* [GNIP-82: Thesauri improvements](https://github.com/GeoNode/geonode/issues/6925)
 * [GNIP 81: GeoNode Core Cleanup](https://github.com/GeoNode/geonode/issues/6917)
 
 ## Completed and/or Scheduled for Release
