@@ -5,7 +5,7 @@
 
 ## Active
 * [GNIP-82: Thesauri improvements](https://github.com/GeoNode/geonode/issues/6925)
-* [GNIP 81: GeoNode Core Cleanup](https://github.com/GeoNode/geonode/issues/6917)
+* [GNIP-81: GeoNode Core Cleanup](https://github.com/GeoNode/geonode/issues/6917)
 
 ## Completed and/or Scheduled for Release
 * [GNIP-83: ResourceBase for metadata-only resources](https://github.com/GeoNode/geonode/issues/7057)
