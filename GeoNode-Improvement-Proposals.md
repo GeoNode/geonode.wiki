@@ -4,10 +4,10 @@
 * [GNIP-51: GeoNode 4](https://github.com/GeoNode/geonode/issues/3228)
 
 ## Active
-* [GNIP-84: Upload Page Enhancements](https://github.com/GeoNode/geonode/issues/7154)
 * [GNIP-81: GeoNode Core Cleanup](https://github.com/GeoNode/geonode/issues/6917)
 
 ## Completed and/or Scheduled for Release
+* [GNIP-84: Upload Page Enhancements](https://github.com/GeoNode/geonode/issues/7154)
 * [GNIP-83: ResourceBase for metadata-only resources](https://github.com/GeoNode/geonode/issues/7057)
 * [GNIP-82: Thesauri improvements](https://github.com/GeoNode/geonode/issues/6925)
 * [GNIP-78: GeoNode generic "Apps" model to include pluggable entities into the framework](https://github.com/GeoNode/geonode/issues/6684)
