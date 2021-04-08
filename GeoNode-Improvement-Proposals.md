@@ -2,6 +2,7 @@
 * [GNIP-80: Integration of new OGC APIs](https://github.com/GeoNode/geonode/issues/6706)
 * [GNIP-73: Use Poetry](https://github.com/GeoNode/geonode/issues/5756)
 * [GNIP-51: GeoNode 4](https://github.com/GeoNode/geonode/issues/3228)
+* [GNIP-85: Map legend](https://github.com/GeoNode/geonode/issues/7254)
 
 ## Active
 * [GNIP-81: GeoNode Core Cleanup](https://github.com/GeoNode/geonode/issues/6917)
