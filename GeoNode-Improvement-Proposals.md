@@ -5,6 +5,7 @@
 
 ## Active
 * [GNIP-81: GeoNode Core Cleanup](https://github.com/GeoNode/geonode/issues/6917)
+* [GNIP 86: metadata parsing and storing](https://github.com/GeoNode/geonode/issues/7263)
 
 ## Completed and/or Scheduled for Release
 * [GNIP-85: Map legend](https://github.com/GeoNode/geonode/issues/7254)
