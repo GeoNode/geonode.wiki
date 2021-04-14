@@ -6,9 +6,9 @@
 ## Active
 * [GNIP-81: GeoNode Core Cleanup](https://github.com/GeoNode/geonode/issues/6917)
 * [GNIP 86: metadata parsing and storing](https://github.com/GeoNode/geonode/issues/7263)
-* [GNIP 87: Reduce information returned to users to only what is strictly required and accessible](https://github.com/GeoNode/geonode/issues/7282)
 
 ## Completed and/or Scheduled for Release
+* [GNIP 87: Reduce information returned to users to only what is strictly required and accessible](https://github.com/GeoNode/geonode/issues/7282)
 * [GNIP-85: Map legend](https://github.com/GeoNode/geonode/issues/7254)
 * [GNIP-84: Upload Page Enhancements](https://github.com/GeoNode/geonode/issues/7154)
 * [GNIP-83: ResourceBase for metadata-only resources](https://github.com/GeoNode/geonode/issues/7057)
