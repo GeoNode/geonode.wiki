@@ -1,10 +1,10 @@
 ## Under discussion
-* [GNIP 89: Architecture Design - Resource and Storage Manager Modules](https://github.com/GeoNode/geonode/issues/7664)
 * [GNIP-80: Integration of new OGC APIs](https://github.com/GeoNode/geonode/issues/6706)
 * [GNIP-73: Use Poetry](https://github.com/GeoNode/geonode/issues/5756)
 * [GNIP-51: GeoNode 4](https://github.com/GeoNode/geonode/issues/3228)
 
 ## Active
+* [GNIP 89: Architecture Design - Resource and Storage Manager Modules](https://github.com/GeoNode/geonode/issues/7664)
 * [GNIP-81: GeoNode Core Cleanup](https://github.com/GeoNode/geonode/issues/6917)
 
 ## Completed and/or Scheduled for Release
