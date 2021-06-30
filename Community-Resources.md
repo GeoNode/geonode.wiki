@@ -25,3 +25,7 @@
     * https://launchpad.net/~geonode/+archive/testing
     * https://launchpad.net/~geonode/+archive/snapshots
 * Community Bylaws https://github.com/GeoNode/geonode/wiki/Community-Bylaws
+* GeoNode Gitter
+    * https://gitter.im/GeoNode/general
+    * https://gitter.im/GeoNode/geonode-project
+* Other resources : https://github.com/GeoNode/geonode/wiki/Good-to-know
