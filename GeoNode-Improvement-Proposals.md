@@ -4,10 +4,10 @@
 * [GNIP-51: GeoNode 4](https://github.com/GeoNode/geonode/issues/3228)
 
 ## Active
-* [GNIP 89: Architecture Design - Resource and Storage Manager Modules](https://github.com/GeoNode/geonode/issues/7664)
 * [GNIP-81: GeoNode Core Cleanup](https://github.com/GeoNode/geonode/issues/6917)
 
 ## Completed and/or Scheduled for Release
+* [GNIP 89: Architecture Design - Resource and Storage Manager Modules](https://github.com/GeoNode/geonode/issues/7664)
 * [GNIP 88: Upgrade from Django 2.2 to 3.2](https://github.com/GeoNode/geonode/issues/7366)
 * [GNIP 86: metadata parsing and storing](https://github.com/GeoNode/geonode/issues/7263)
 * [GNIP-87: Reduce information returned to users to only what is strictly required and accessible](https://github.com/GeoNode/geonode/issues/7282)
