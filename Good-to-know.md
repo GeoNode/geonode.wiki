@@ -10,4 +10,4 @@ https://docs.google.com/document/d/1JnS6bYteVrznWcN-_czswqDlhqubVNb6yg0TuNR5Bd0/
 
 ### Enable Annotations in GeoNode 3.2
 https://docs.google.com/document/d/1wzdndnfYMTtbinEMbD-KEUHPD4RliYXYWaZxIqmcx2M/edit?usp=sharing
-(Author Alex Gacon [For Doc changes ask: Toni Schönbuchner])
+(Author Alex Gacon)
