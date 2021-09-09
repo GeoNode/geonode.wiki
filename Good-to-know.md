@@ -60,3 +60,16 @@ To display new vector formats in the download window:
 - You have to check the `DOWNLOAD_FORMATS_VECTOR` setting (https://github.com/GeoNode/geonode/blob/3.2.x/geonode/settings.py#L1278) : it must contain the name of the object you add in the Python code
 
 ⚠️ The download URL for this format will be available for all the layers in GEONODE, *even the ones hosted on other WFS services*.
+
+### Add a new attribute to some layer (docker context)
+
+```
+docker compose exec db bash
+su - postgres
+psql -d daard_geonode_data
+ALTER TABLE test ADD COLUMN svgid character varying(120) NULL;
+```
+then:
+refresh geoserver attributes via geoserver gui
+reload attributes on side of geonode (layer detail refresh statistics ...)
+(author: toni schönbuchner)
