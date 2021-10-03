@@ -73,3 +73,6 @@ then:
 refresh geoserver attributes via geoserver gui
 reload attributes on side of geonode (layer detail refresh statistics ...)
 (author: toni schönbuchner)
+
+### Monitor/Modify rabbitmq inside docker container (docker context)
+https://docs.google.com/document/d/1nd45ZZQhuuuCot2gm5tkMifYmWwdYDJqubth3DuUI7k/edit?usp=sharing
