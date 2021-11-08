@@ -53,6 +53,13 @@ When I tried to debug the system, I found that the error was due to two hosts in
 - Now reload the UWSGI server: `sudo service uwsgi restart`
 - Now your domain will be mapped to your geonode.
 
+### uWSGI Service Troubleshooting
+
+A few various symptoms have been tracked to the inclusion of the `daemonize` line in the uwsgi.ini file. If you encounter any of the following, try removing that line and reloading the uwsgi service.
+
+1) Running `sudo systemctl status uwsgi` returns a status of `deactivating` instead of `active`
+2) uWSGI completely restarting every 1.5-2 minutes: try `grep "Starting uWSGI" /path/to/your/uwsgi.log` to check for evidence of this
+3) Frequent 502 Gateway errors while navigating the GeoNode installation
 
 ### Add new download formats in download window
 To display new vector formats in the download window:
