@@ -1,12 +1,12 @@
 ## Under discussion
 * [GNIP-80: Integration of new OGC APIs](https://github.com/GeoNode/geonode/issues/6706)
 * [GNIP-73: Use Poetry](https://github.com/GeoNode/geonode/issues/5756)
-* [GNIP-51: GeoNode 4](https://github.com/GeoNode/geonode/issues/3228)
 
 ## Active
-* [GNIP-81: GeoNode Core Cleanup](https://github.com/GeoNode/geonode/issues/6917)
+* [GNIP-51: GeoNode 4](https://github.com/GeoNode/geonode/issues/3228)
 
 ## Completed and/or Scheduled for Release
+* [GNIP-81: GeoNode Core Cleanup](https://github.com/GeoNode/geonode/issues/6917)
 * [GNIP 89: Architecture Design - Resource and Storage Manager Modules](https://github.com/GeoNode/geonode/issues/7664)
 * [GNIP 88: Upgrade from Django 2.2 to 3.2](https://github.com/GeoNode/geonode/issues/7366)
 * [GNIP 86: metadata parsing and storing](https://github.com/GeoNode/geonode/issues/7263)
