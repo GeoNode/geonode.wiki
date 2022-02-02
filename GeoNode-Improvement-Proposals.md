@@ -2,6 +2,7 @@
 * [GNIP-80: Integration of new OGC APIs](https://github.com/GeoNode/geonode/issues/6706)
 * [GNIP-73: Use Poetry](https://github.com/GeoNode/geonode/issues/5756)
 * [GNIP 91 - Removal of legacy API (v1)](https://github.com/GeoNode/geonode/issues/8511)
+* [GNIP 92: non-spatial structured data as (pre)viewable FAI(R) datasets](https://github.com/GeoNode/geonode/issues/8714)
 
 ## Active
 * [GNIP-51: GeoNode 4](https://github.com/GeoNode/geonode/issues/3228)
