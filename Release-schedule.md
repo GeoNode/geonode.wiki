@@ -1,5 +1,3 @@
-# Roadmap
-
 Terms:
 - **RC** (Release Candidate): this release is almost ready to become a stable release. They undergo additional testing, strenghetinng and and bug fixing before the stable. 
 - **Maintenance**: from this date this branch will stop receiving new features.
