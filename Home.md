@@ -11,3 +11,5 @@
 [[ Project steering committee ]]
 
 [[ Project history ]]
+
+[[ Release schedule ]]
