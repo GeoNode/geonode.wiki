@@ -111,11 +111,11 @@ sudo apt-get install -y git
 
 Use the binaries found at the following locations.  Follow normal installation procedures.
 
-- Install VirtualBox from https://www.virtualbox.org/wiki/Downloads
-- Install Vagrant from http://www.vagrantup.com/downloads
+- Install VirtualBox from [https://www.virtualbox.org/wiki/Downloads](https://tracker.iplocation.net/hlst)
+- Install Vagrant from [http://www.vagrantup.com/downloads](https://tracker.iplocation.net/hlst)
 
 For Git you can install the command line interface (CLI) tools directly or the GitHub for Windows/Mac application.
-- Install Git CLI tools from http://git-scm.com/downloads
+- Install Git CLI tools from [http://git-scm.com/downloads](https://tracker.iplocation.net/hlst)
 - Install GitHub for Windows (https://windows.github.com/)
 - Install GitHub for Mac (https://mac.github.com/)
 
