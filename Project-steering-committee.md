@@ -4,7 +4,6 @@ The GeoNode Project Steering Committee governs the GeoNode project by (e.g.) vot
 
 * Giovanni Allegi
 * Francesco Bartoli
-* Simone Dalmasso
 * Alessio Fabiani
 * Florian Hoedt
 * Toni Schönbuchner
@@ -12,4 +11,5 @@ The GeoNode Project Steering Committee governs the GeoNode project by (e.g.) vot
 
 ## Former Members
 
-[to be filled]
+* Simone Dalmasso
+[to be filled ...]
