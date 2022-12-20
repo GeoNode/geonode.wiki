@@ -1,5 +1,5 @@
-- **RC** (Release Candidate): this release is almost ready to become a stable release. They undergo additional testing, strenghetinng and and bug fixing before the stable. 
-- **Maintenance**: from this date this branch will stop receiving new features.
+- **RC** (Release Candidate): this release is almost ready to become a stable release. They undergo additional testing, strengthening and bug fixing before the stable. 
+- **Maintenance**: This branch will stop receiving new features from this date.
 - **EOL** (End of Life): from this date, this branch will stop receiving maintenance, including bug fixing.
 
 |BRANCH|CURRENT RELEASE   |NEXT RELEASE|NEXT RELEASE DATE|STABLE RELEASE START|MAINTENANCE START   |EOL   |
