@@ -1,4 +1,5 @@
 ## Under discussion
+* [GNIP-73: Use Poetry](https://github.com/GeoNode/geonode/issues/5756)
 * [GNIP-80: Integration of new OGC APIs](https://github.com/GeoNode/geonode/issues/6706)
 * [GNIP-91: Removal of legacy API (v1)](https://github.com/GeoNode/geonode/issues/8511)
 * [GNIP-92: non-spatial structured data as (pre)viewable FAI(R) datasets](https://github.com/GeoNode/geonode/issues/8714)
@@ -8,7 +9,6 @@
 
 ## Completed and/or Scheduled for Release
 * [GNIP-51: GeoNode 4](https://github.com/GeoNode/geonode/issues/3228)
-* [GNIP-73: Use Poetry](https://github.com/GeoNode/geonode/issues/5756)
 * [GNIP-81: GeoNode Core Cleanup](https://github.com/GeoNode/geonode/issues/6917)
 * [GNIP-89: Architecture Design - Resource and Storage Manager Modules](https://github.com/GeoNode/geonode/issues/7664)
 * [GNIP-88: Upgrade from Django 2.2 to 3.2](https://github.com/GeoNode/geonode/issues/7366)
