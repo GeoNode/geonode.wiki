@@ -1,18 +1,18 @@
 ## Under discussion
-* [GNIP 80: Integration of new OGC APIs](https://github.com/GeoNode/geonode/issues/6706)
-* [GNIP 90: New importer module](https://github.com/GeoNode/geonode/issues/10474)
-* [GNIP 91: Removal of legacy API (v1)](https://github.com/GeoNode/geonode/issues/8511)
-* [GNIP 92: non-spatial structured data as (pre)viewable FAI(R) datasets](https://github.com/GeoNode/geonode/issues/8714)
+* [GNIP-80: Integration of new OGC APIs](https://github.com/GeoNode/geonode/issues/6706)
+* [GNIP-91: Removal of legacy API (v1)](https://github.com/GeoNode/geonode/issues/8511)
+* [GNIP-92: non-spatial structured data as (pre)viewable FAI(R) datasets](https://github.com/GeoNode/geonode/issues/8714)
 
 ## Active
-* [GNIP 51: GeoNode 4](https://github.com/GeoNode/geonode/issues/3228)
+* [GNIP-90: New importer module](https://github.com/GeoNode/geonode/issues/10474)
 
 ## Completed and/or Scheduled for Release
-* [GNIP 73: Use Poetry](https://github.com/GeoNode/geonode/issues/5756)
-* [GNIP 81: GeoNode Core Cleanup](https://github.com/GeoNode/geonode/issues/6917)
-* [GNIP 89: Architecture Design - Resource and Storage Manager Modules](https://github.com/GeoNode/geonode/issues/7664)
-* [GNIP 88: Upgrade from Django 2.2 to 3.2](https://github.com/GeoNode/geonode/issues/7366)
-* [GNIP 86: metadata parsing and storing](https://github.com/GeoNode/geonode/issues/7263)
+* [GNIP-51: GeoNode 4](https://github.com/GeoNode/geonode/issues/3228)
+* [GNIP-73: Use Poetry](https://github.com/GeoNode/geonode/issues/5756)
+* [GNIP-81: GeoNode Core Cleanup](https://github.com/GeoNode/geonode/issues/6917)
+* [GNIP-89: Architecture Design - Resource and Storage Manager Modules](https://github.com/GeoNode/geonode/issues/7664)
+* [GNIP-88: Upgrade from Django 2.2 to 3.2](https://github.com/GeoNode/geonode/issues/7366)
+* [GNIP-86: metadata parsing and storing](https://github.com/GeoNode/geonode/issues/7263)
 * [GNIP-87: Reduce information returned to users to only what is strictly required and accessible](https://github.com/GeoNode/geonode/issues/7282)
 * [GNIP-85: Map legend](https://github.com/GeoNode/geonode/issues/7254)
 * [GNIP-84: Upload Page Enhancements](https://github.com/GeoNode/geonode/issues/7154)
