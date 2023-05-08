@@ -1,5 +1,7 @@
 # Welcome to the GeoNode Wiki.
 
+[[ Release schedule ]]
+
 [[Community Resources]]
 
 [[Patch-Review-Process]]
@@ -11,5 +13,3 @@
 [[ Project steering committee ]]
 
 [[ Project history ]]
-
-[[ Release schedule ]]
