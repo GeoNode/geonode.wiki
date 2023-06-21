@@ -4,9 +4,9 @@
 * [GNIP-92: non-spatial structured data as (pre)viewable FAI(R) datasets](https://github.com/GeoNode/geonode/issues/8714)
 
 ## Active
-* [GNIP-90: New importer module](https://github.com/GeoNode/geonode/issues/10474)
 
 ## Completed and/or Scheduled for Release
+* [GNIP-90: New importer module](https://github.com/GeoNode/geonode/issues/10474)
 * [GNIP-51: GeoNode 4](https://github.com/GeoNode/geonode/issues/3228)
 * [GNIP-81: GeoNode Core Cleanup](https://github.com/GeoNode/geonode/issues/6917)
 * [GNIP-89: Architecture Design - Resource and Storage Manager Modules](https://github.com/GeoNode/geonode/issues/7664)
