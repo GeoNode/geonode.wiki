@@ -1,7 +1,8 @@
 ## Under discussion
-* [GNIP-80: Integration of new OGC APIs](https://github.com/GeoNode/geonode/issues/6706)
-* [GNIP-91: Removal of legacy API (v1)](https://github.com/GeoNode/geonode/issues/8511)
+* [GNIP-93: Generic and pluggable OIDC SocialAccount Provider for GeoNode](https://github.com/GeoNode/geonode/issues/11185)
 * [GNIP-92: non-spatial structured data as (pre)viewable FAI(R) datasets](https://github.com/GeoNode/geonode/issues/8714)
+* [GNIP-91: Removal of legacy API (v1)](https://github.com/GeoNode/geonode/issues/8511)
+* [GNIP-80: Integration of new OGC APIs](https://github.com/GeoNode/geonode/issues/6706)
 
 ## Active
 
