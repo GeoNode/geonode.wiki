@@ -2,6 +2,8 @@
 
 [[ Release schedule ]]
 
+[[ Upgrade Notes ]]
+
 [[Community Resources]]
 
 [[Patch-Review-Process]]
