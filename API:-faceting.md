@@ -25,6 +25,28 @@ So far API have been designed and refined in the main description of that issue,
     - `lang`: str (2 letters), 0..1: return localized labels if possible
     - `add_links`: bool, 0..1: add links to prev/next pages
 
+- `_GEONODE_VERSIONED_API_/facets/<facet_name>/topics`
+  Returns info for the requested topics.
+  - GET params:
+    - `key`: mandatory, can be repeated: the topic key of which we want the label
+    - `lang`: opt, str (2 letters): return localized labels if possible
+  - Response: 
+    A JSON dict:
+    - ~~`name`: as per `/facets/<facet_name>`~~
+    - ~~`key`: as per `/facets/<facet_name>`~~
+    - ~~`label`: as per `/facets/<facet_name>`~~
+    - ~~`is_localized`: as per `/facets/<facet_name>`~~
+    - `topics`: as per `/facets/<facet_name>`, but without pagination, since we're getting only the requested info.
+      - ~~`total`: number of items found and returned~~
+      - `items`: as per `/facets/<facet_name>`, without `count` since we're only getting localizion info
+        - `key`: as per `/facets/<facet_name>`
+        - `label`: as per `/facets/<facet_name>`
+        - `is_localized`: as per `/facets/<facet_name>`
+
+
+
+
+
 #### Pre-filtering
 
 The `filter` parameters are parsed by the DREST library and are in the form `filter{FIELD_EXPRESSION}=VALUE`, for instance:
