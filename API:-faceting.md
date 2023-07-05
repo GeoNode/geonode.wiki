@@ -1,4 +1,4 @@
-*This page is used as a temporary work area for sketching the new (2023) facets API as described in #10995.
+*This page is used as a temporary work area for sketching the new (2023) facets API as described in [#10995](https://github.com/GeoNode/geonode/issues/10995).
 So far API have been designed and refined in the main description of that issue, but this is making he following coments no longer related to it, so this is the reference page, that will be moved in the geonode doc files once this API is stable enough.*
 
 ### API endpoints
