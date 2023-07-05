@@ -3,9 +3,10 @@ So far API have been designed and refined in the main description of that issue,
 
 ### API endpoints
 
-- `_GEONODE_VERSIONED_API_/facets`
-  Returns a list of available facets
-  The returned payload is a dict 
+- `_GEONODE_VERSIONED_API_/facets`  
+  Returns a list of available facets.  
+
+  The returned payload is a dict:
   ```json
    {"facets": [facet,...]}
   ```
@@ -15,8 +16,9 @@ So far API have been designed and refined in the main description of that issue,
     - `lang`: bool, 0..1: return localized labels if possible
     - `add_links`: bool, 0..1: add links to facets endpoint
 
-- `_GEONODE_VERSIONED_API_/facets/<facet_name>`
-  Returns info for the requested facet.
+- `_GEONODE_VERSIONED_API_/facets/<facet_name>`  
+  Returns info for the requested facet.  
+
   First page of topics is included.
   - GET params:
     - `page`/`page_size`: (int,int), 0..1: topics pagination params
@@ -25,19 +27,14 @@ So far API have been designed and refined in the main description of that issue,
     - `lang`: str (2 letters), 0..1: return localized labels if possible
     - `add_links`: bool, 0..1: add links to prev/next pages
 
-- `_GEONODE_VERSIONED_API_/facets/<facet_name>/topics`
-  Returns info for the requested topics.
+- `_GEONODE_VERSIONED_API_/facets/<facet_name>/topics`  
+  Returns labels for the requested topics.
   - GET params:
-    - `key`: mandatory, can be repeated: the topic key of which we want the label
-    - `lang`: opt, str (2 letters): return localized labels if possible
+    - `key`: string, 1..N: the topic key of which we want the label
+    - `lang`: str (2 letters), 0..1: return localized labels if possible
   - Response: 
     A JSON dict:
-    - ~~`name`: as per `/facets/<facet_name>`~~
-    - ~~`key`: as per `/facets/<facet_name>`~~
-    - ~~`label`: as per `/facets/<facet_name>`~~
-    - ~~`is_localized`: as per `/facets/<facet_name>`~~
     - `topics`: as per `/facets/<facet_name>`, but without pagination, since we're getting only the requested info.
-      - ~~`total`: number of items found and returned~~
       - `items`: as per `/facets/<facet_name>`, without `count` since we're only getting localizion info
         - `key`: as per `/facets/<facet_name>`
         - `label`: as per `/facets/<facet_name>`
