@@ -3,53 +3,70 @@ So far API have been designed and refined in the main description of that issue,
 
 ### API endpoints
 
-- `_GEONODE_VERSIONED_API_/facets`  
-  Returns a list of available facets.  
+#### `_GEONODE_VERSIONED_API_/facets`  
 
-  The returned payload is a dict:
-  ```json
-   {"facets": [facet,...]}
-  ```
-  - GET params:
-    - `include_topics`: bool, 0..1: include first n topics to every facet
-    - *filter*: string, 0..N: if `include_topics`, this field is used to pre-filter resources (see pre-filtering)
-    - `lang`: bool, 0..1: return localized labels if possible
-    - `add_links`: bool, 0..1: add links to facets endpoint
+##### Purpose
 
-- `_GEONODE_VERSIONED_API_/facets/<facet_name>`  
-  Returns info for the requested facet.  
-
-  First page of topics is included.
-  - GET params:
-    - `page`/`page_size`: (int,int), 0..1: topics pagination params
-    - *filter*: string, 0..N: used to pre-filter resources (see pre-filtering)
-    - `topic_contains`: string, 0..1: used to pre-filter topics with a string
-    - `lang`: str (2 letters), 0..1: return localized labels if possible
-    - `add_links`: bool, 0..1: add links to prev/next pages
-
-- `_GEONODE_VERSIONED_API_/facets/<facet_name>/topics`  
-  Returns labels for the requested topics.
-  - GET params:
-    - `key`: string, 1..N: the topic key of which we want the label
-    - `lang`: str (2 letters), 0..1: return localized labels if possible
-  - Response: 
-    A JSON dict:
-    - `topics`: as per `/facets/<facet_name>`, but without pagination, since we're getting only the requested info.
-      - `items`: as per `/facets/<facet_name>`, without `count` since we're only getting localizion info
-        - `key`: as per `/facets/<facet_name>`
-        - `label`: as per `/facets/<facet_name>`
-        - `is_localized`: as per `/facets/<facet_name>`
+Returns a list of available facets.  
 
 
+##### GET params
 
+- `include_topics`: bool, 0..1: include first n topics to every facet
+- *filter*: string, 0..N: if `include_topics`, this field is used to pre-filter resources (see pre-filtering)
+- `lang`: bool, 0..1: return localized labels if possible
+- `add_links`: bool, 0..1: add links to facets endpoint
 
+##### Payload
+
+The returned payload is a dict:
+
+```json
+ {"facets": [facet,...]}
+```
+
+#### `_GEONODE_VERSIONED_API_/facets/<facet_name>`  
+
+##### Purpose
+
+Returns info for the requested facet.  
+By default the first page of topics is included.
+
+##### GET params
+
+- `page`/`page_size`: (int,int), 0..1: topics pagination params
+- *filter*: string, 0..N: used to pre-filter resources (see pre-filtering)
+- `topic_contains`: string, 0..1: used to pre-filter topics with a string
+- `lang`: str (2 letters), 0..1: return localized labels if possible
+- `add_links`: bool, 0..1: add links to prev/next pages
+
+#### `_GEONODE_VERSIONED_API_/facets/<facet_name>/topics`  
+
+##### Purpose
+
+Returns labels for the requested topics.
+
+##### GET params
+
+- `key`: string, 1..N: the topic key of which we want the label
+- `lang`: str (2 letters), 0..1: return localized labels if possible
+
+##### Payload
+
+A JSON dict:
+
+- `topics`: as per `/facets/<facet_name>`, but without pagination, since we're getting only the requested info.
+  - `items`: as per `/facets/<facet_name>`, without `count` since we're only getting localizion info
+    - `key`: as per `/facets/<facet_name>`
+    - `label`: as per `/facets/<facet_name>`
+    - `is_localized`: as per `/facets/<facet_name>`
 
 #### Pre-filtering
 
-The `filter` parameters are parsed by the DREST library and are in the form `filter{FIELD_EXPRESSION}=VALUE`, for instance:
- - `filter{metadata_only}=false`
- - `filter{date.gte}=2023-06-01T00:00:00`
-
+The `filter` parameters are parsed by the DREST library and are in the form `filter{FIELD_EXPRESSION}=VALUE`, 
+for instance:
+- `filter{metadata_only}=false`
+- `filter{date.gte}=2023-06-01T00:00:00`
 
 ### Payloads
 
