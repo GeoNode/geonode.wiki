@@ -3,7 +3,7 @@ So far API have been designed and refined in the main description of that issue,
 
 ### API endpoints
 
-#### `_GEONODE_VERSIONED_API_/facets`  
+#### `[API_PATH]/facets`  
 
 ##### Purpose
 
@@ -25,7 +25,7 @@ The returned payload is a dict:
  {"facets": [facet,...]}
 ```
 
-#### `_GEONODE_VERSIONED_API_/facets/<facet_name>`  
+#### `[API_PATH]/facets/<facet_name>`  
 
 ##### Purpose
 
@@ -41,7 +41,7 @@ By default the first page of topics is included.
 - `add_links`: bool, 0..1: add links to prev/next pages
 - `keys`: string, 0..N: only returns topics with given keys, even if their count is 0
 
-#### `_GEONODE_VERSIONED_API_/facets/<facet_name>/topics`  
+#### `[API_PATH]/facets/<facet_name>/topics`  
 
 ##### Purpose
 
