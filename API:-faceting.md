@@ -39,6 +39,7 @@ By default the first page of topics is included.
 - `topic_contains`: string, 0..1: used to pre-filter topics with a string
 - `lang`: str (2 letters), 0..1: return localized labels if possible
 - `add_links`: bool, 0..1: add links to prev/next pages
+- `keys`: string, 0..N: only returns topics with given keys, even if their count is 0
 
 #### `_GEONODE_VERSIONED_API_/facets/<facet_name>/topics`  
 
@@ -100,7 +101,7 @@ for instance:
   |`key`|str|  | String to be used as KVP value in the query
   |`label`|str| | Label (may be localized)
    |`is_localized`    |str | yes | If exists and it's true, tells that the label is already translated and requires no further localization actions by the client
-  |`count`|int| | Count of facet's item in current filter
+  |`count`|int| yes | Count of facet's item in current filter. <BR/>May not exists in payloads for `facets/<facet_name>` with `key` queryparam specified for topics with 0 count.
 The topics may also have other elements, according to the Facet handler; 
 i.e.:
   - categories may have a link to an icon,
