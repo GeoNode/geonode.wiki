@@ -5,7 +5,7 @@
 |4.2.0        | September 22*|        2.23.0         |          |               
 |4.1.1        | August 7     |        2.23.0         |          |
 |4.1.0        | June 5       |        2.23.0         |          |
-|4.0.3        | Febraury 22| |        2.20.7         |          |
+|4.0.3        | Febraury 22  |        2.20.7         |          |
 
 *Tentative date
 
