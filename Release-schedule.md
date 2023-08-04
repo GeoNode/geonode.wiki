@@ -1,8 +1,27 @@
-- _italic dates_ mean tentative dates. There could be slight changes.
-- **EOL** (End of Life): from this date, this branch will stop receiving maintenance, including bug fixing.
+# Release Calendar 2023
 
-|GEONODE|CURRENT VERSION   |NEXT VERSION|EOL   |
-|---    |---   |---  |---           |
-|4   	|4.1.0 | 4.2.0 |           |
-|3		|3.3.3 |-                   |2022-12-31  |2022-12-31
-|2  	|2.10.4|-                   |2021-05-05  | 2021-05-05
+| Version     | Release Date |    GeoServer Version  | Delay    |
+| ----------- | ------------ | --------------------- |----------|   
+|4.2.0        | September 22*|        2.23.0         |          |               
+|4.1.1        | August 7     |        2.23.0         |          |
+|4.1.0        | June 5       |        2.23.0         |          |
+|4.0.3        | Febraury 22| |        2.20.7         |          |
+
+*Tentative date
+
+# Release Calendar 2022
+
+| Version     | Release Date |    GeoServer Version  | Delay    |
+| ----------- | ------------ | --------------------- |----------|                   
+|4.0.2        | August 8     |        2.20.5         |          |
+|4.0.1        | Semptemer 14 |        2.20.5         |          |
+|4.0.0        | August 8     |        2.20.5         |          |
+
+# Older Releases
+| Version     | Release Date |
+| ----------- | ------------ |
+|4.0.0        | August 8 2022 |       
+|3.3.3        | September 19 2022 |
+|2.10.4       | November 8 2021   |
+
+*EOL: no security updates and features will be backported
