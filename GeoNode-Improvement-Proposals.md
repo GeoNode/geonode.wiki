@@ -9,6 +9,7 @@
 * [GNIP 99: Implement a CRUD REST API for users](https://github.com/GeoNode/geonode/issues/11995)
 * [GNIP 98: Django upgrade to 4.2 LTS](https://github.com/GeoNode/geonode/issues/11821)
 * [GNIP 96: Implement relations between resources](https://github.com/GeoNode/geonode/issues/11494)
+* [GNIP 95: GNIP 95 Hookable logic for the automatic assignment of regions](https://github.com/GeoNode/geonode/issues/11995)
 * [GNIP 94: Generic and pluggable OIDC SocialAccount Provider for GeoNode](https://github.com/GeoNode/geonode/issues/11185)
 * [GNIP-93: Generic and pluggable OIDC SocialAccount Provider for GeoNode](https://github.com/GeoNode/geonode/issues/11185)
 * [GNIP-92: non-spatial structured data as (pre)viewable FAI(R) datasets](https://github.com/GeoNode/geonode/issues/8714)
