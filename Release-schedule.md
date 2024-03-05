@@ -1,8 +1,20 @@
+# Current stable versions:
+ - [4.2.2](https://github.com/GeoNode/geonode/releases/tag/4.2.2)
+ - [4.1.4](https://github.com/GeoNode/geonode/releases/tag/4.1.4) (maintenance)
+
+# Release Calendar 2024
+
+| Version     | Release Date |    GeoServer Version  | Delay    |
+| ----------- | ------------ | --------------------- |----------|    
+|[4.1.4](https://github.com/GeoNode/geonode/releases/tag/4.1.4)      | February 7 |        2.23.0         |          |
+|[4.2.2](https://github.com/GeoNode/geonode/releases/tag/4.2.2)      | February 5    |        2.23.3         |          |            
+|[4.2.1](https://github.com/GeoNode/geonode/releases/tag/4.2.1)        | January 22     |        2.23.3         |          |
+|[4.2.0](https://github.com/GeoNode/geonode/releases/tag/4.2.0)       | January 10       |        2.23.0         |          |
+
 # Release Calendar 2023
 
 | Version     | Release Date |    GeoServer Version  | Delay    |
-| ----------- | ------------ | --------------------- |----------|   
-|4.2.0        | September 30*|        2.23.0         |          |   
+| ----------- | ------------ | --------------------- |----------|    
 |[4.1.3](https://github.com/GeoNode/geonode/releases/tag/4.1.3)      | September 18 |        2.23.0         |          |
 |[4.1.2](https://github.com/GeoNode/geonode/releases/tag/4.1.2)      | August 10    |        2.23.0         |          |            
 |[4.1.1](https://github.com/GeoNode/geonode/releases/tag/4.1.1)        | August 7     |        2.23.0         |          |
