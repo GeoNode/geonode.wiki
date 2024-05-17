@@ -1,5 +1,6 @@
 ## Under discussion
 
+* [GNIP-100: GNIP 100: Assets](https://github.com/GeoNode/geonode/issues/12124)
 * [GNIP-91: Removal of legacy API (v1)](https://github.com/GeoNode/geonode/issues/8511)
 * [GNIP-80: Integration of new OGC APIs](https://github.com/GeoNode/geonode/issues/6706)
 * [GNIP-97: New metadata Editor](https://github.com/GeoNode/geonode/issues/11511)
