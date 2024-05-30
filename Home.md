@@ -1,6 +1,6 @@
 # Welcome to the GeoNode Wiki.
 
-[[ Release schedule ]]
+[[ Releases ]]
 
 [[ Upgrade Notes ]]
 
