@@ -5,7 +5,7 @@
 
 | Version     | Release Date |    GeoServer Version  | Delay    |
 | ----------- | ------------ | --------------------- |----------|    
-|[4.4.0(https://github.com/GeoNode/geonode/releases/tag/4.4.0)      | October 09    |        2.24.4         |          | 
+|[4.4.0](https://github.com/GeoNode/geonode/releases/tag/4.4.0)      | October 09    |        2.24.4         |          | 
 |[4.3.1](https://github.com/GeoNode/geonode/releases/tag/4.3.1)      | July 19    |        2.24.4         |          | 
 |[4.3.0](https://github.com/GeoNode/geonode/releases/tag/4.3.0)      | May 30    |        2.24.3         |          |       
 |[4.2.5](https://github.com/GeoNode/geonode/releases/tag/4.2.5)      | May 30    |        2.24.2         |          |       
