@@ -42,7 +42,7 @@
 | Version     | Release Date |
 | ----------- | ------------ |
 |4.0.0        | August 8 2022 |       
-|3.3.3        | September 19 2022 |
-|2.10.4       | November 8 2021   |
+|3.3.3        | September 19 2022 (EOL August 8 2022) |
+|2.10.4       | November 8 2021  (September 19 2022) |
 
 *EOL: no security updates and features will be backported
