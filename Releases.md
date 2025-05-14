@@ -1,10 +1,11 @@
 # Current stable versions:
- - [4.4.2](https://github.com/GeoNode/geonode/releases/tag/4.4.2)
+ - [4.4.3](https://github.com/GeoNode/geonode/releases/tag/4.4.3)
 
 # Release Calendar 2025
 
 | Version     | Release Date |    GeoServer Version  | Delay    |
-| ----------- | ------------ | --------------------- |----------|    
+| ----------- | ------------ | --------------------- |----------|   
+|[4.4.3](https://github.com/GeoNode/geonode/releases/tag/4.4.3)      | May 14    |        2.24.4         |          |  
 |[4.4.2](https://github.com/GeoNode/geonode/releases/tag/4.4.2)      | March 17    |        2.24.4         |          | 
 
 # Release Calendar 2024
