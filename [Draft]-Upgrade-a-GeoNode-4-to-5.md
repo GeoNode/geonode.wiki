@@ -2,7 +2,7 @@
 
 - The importer has been merged inside GeoNode core, For geonode-projects the depencency with the geonode-importer must be removed
 
-### Update Handlers configuration to work with GeoNode 5
+### Update custom Handlers configuration to work with GeoNode 5
 With the issue [#12657](https://github.com/GeoNode/geonode/issues/12657) a new configuration for serving the configuration for the client is changed, this required some refactor on the handlers in detail:
 - The internal `ACTIONS` attribute of the handler (the one which lists the tasks to be followed) is renamed into `TASKS`
 - The upload endpoint now requires an `action` parameter (previously source) which is used to get the tasks list
