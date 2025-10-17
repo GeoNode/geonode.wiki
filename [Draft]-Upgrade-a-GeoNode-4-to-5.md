@@ -1,10 +1,3 @@
-## Projects
-
-### invoke command
-
-The upgrade to Ubuntu 24.04 required Python packages to be installed in a virtualenv. For this reason, the path of global scripts changed.
-The path to the `invoke` command inside the [entrypoint.sh](https://github.com/GeoNode/geonode-project/blob/master/src/entrypoint.sh#L10) file must be changed to `$(which invoke)`
-
 ## Importer
 
 - The importer has been merged inside GeoNode core, For geonode-projects the depencency with the geonode-importer must be removed
