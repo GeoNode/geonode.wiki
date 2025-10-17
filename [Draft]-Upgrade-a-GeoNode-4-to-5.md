@@ -1,4 +1,6 @@
-## invoke tasks inside project's entrypoint.sh
+## Projects
+
+### invoke command
 
 The upgrade to Ubuntu 24.04 required Python packages to be installed in a virtualenv. For this reason, the path of global scripts changed.
 The path to the `invoke` command inside the entrypoint.sh must be changed to `$(which invoke)`
