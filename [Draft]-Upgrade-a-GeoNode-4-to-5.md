@@ -80,4 +80,97 @@ def supported_file_extension_config(self):
         "type": "vector",
     }
 ```
+## ﻿Redis Migration
+
+In GeoNode 5, Redis has been migrated replacing the RabbitMQ broker and the [django-celery-results](https://pypi.org/project/django-celery-results/).
+The corresponding pull request is available here: https://github.com/GeoNode/geonode/pull/13438 
+
+#### Replacement of the django-celery-results
+
+On GeoNode 4, the django-celery-results library was used by Celery as the backend system, and by GeoNode itself to track the asynchronous tasks of the importer. Now, Redis is used as the Celery backend, but we still needed a way to track the status of the importer’s asynchronous tasks internally. Therefore, in GeoNode 5, a new system was developed for managing the importer’s asynchronous tasks, which uses the [ExecutionRequest](https://github.com/GeoNode/geonode/blob/master/geonode/resource/models.py#L28-L63) model, a build-in model of GeoNode.
+
+More specifically, each step of the importer’s processes including the Upload, Copy, Replace and Upsert, is tracked by this model and the user is able to inspect the payload of the ExecutionRequest object during an importer’s workflow. For example in a successful upload process, the payload includes the following :
+
+```py
+"tasks": {
+    "airports": {
+        "geonode.upload.import_resource": "SUCCESS",
+        "geonode.upload.publish_resource": "SUCCESS",
+        "geonode.upload.create_geonode_resource": "SUCCESS"
+        }
+    },
+```
+where the `tasks` is the current field in the Execution request object, `airports` is the name of the dataset while the `import_resource`,  `publish_resource` and `create_geonode_resource` are the main steps of an Upload workflow. The status can be `SUCCESS` or `FAILED` accordingly.
+
+### RabbitMQ to Redis broker and optional RabbitMQ support
+
+Moreover, on GeoNode 5, RabbitMQ broker was replaced by Redis. However, with a few adjustments in the settings, RabbitMQ can still be supported on GeoNode 5. In this configuration, GeoNode uses Redis as a Celery backend and RabbitMQ as a broker. The steps for the support of RabbitMQ are presented below:
+
+* In the .env_dev, .env_test and .env_local, replace this line:
+```
+BROKER_URL=redis://localhost:6379/0
+```
+with:
+```
+BROKER_URL=amqp://guest:guest@localhost:5672//
+```
+
+* In the settings.py replace this line:
+```
+REDIS_SIGNALS_BROKER_URL = os.environ.get("BROKER_URL", "redis://localhost:6379/0")
+```
+with:
+```
+RABBITMQ_SIGNALS_BROKER_URL = os.environ.get("BROKER_URL", "amqp://localhost:5672")
+```
+
+and in the same file this line:
+```
+_BROKER_URL = REDIS_SIGNALS_BROKER_URL if ASYNC_SIGNALS else LOCAL_SIGNALS_BROKER_URL
+```
+with:
+```
+_BROKER_URL = RABBITMQ_SIGNALS_BROKER_URL if ASYNC_SIGNALS else LOCAL_SIGNALS_BROKER_URL
+```
+
+* In the docker-compose.yml, docker-compose-dev.yml and docker-compose-test.yml replace this:
+```py
+redis:
+    image: redis:7-alpine
+    container_name: redis4${COMPOSE_PROJECT_NAME}
+    volumes:
+      - redisdata:/data
+    restart: unless-stopped
+```
+with:
+```py
+rabbitmq:
+    image: rabbitmq:3-alpine
+    container_name: rabbitmq4${COMPOSE_PROJECT_NAME}
+    volumes:
+      - rabbitmq:/var/lib/rabbitmq
+    restart: unless-stopped
+```
+
+and this:
+```py
+redisdata:
+    name: ${COMPOSE_PROJECT_NAME}-redisdata
+```
+with:
+```py
+rabbitmq:
+    name: ${COMPOSE_PROJECT_NAME}-rabbitmq
+```
+    
+* In the .env.sample file, replace this line:
+```
+BROKER_URL=redis://redis:6379/0
+```
+with:
+```
+BROKER_URL=amqp://guest:guest@rabbitmq:5672/
+```
+
+**Note**: For local GeoNode installation (without Docker), RabbitMQ should be installed in the system before running GeoNode. For more information please see: https://www.rabbitmq.com/docs/download#open-source-rabbitmq-server 
 - (Formats configurations...)
