@@ -102,7 +102,7 @@ More specifically, each step of the importer’s processes including the Upload,
 ```
 where the `tasks` is the current field in the Execution request object, `airports` is the name of the dataset while the `import_resource`,  `publish_resource` and `create_geonode_resource` are the main steps of an Upload workflow. The status can be `SUCCESS` or `FAILED` accordingly.
 
-### RabbitMQ to Redis broker and optional RabbitMQ support
+#### RabbitMQ to Redis broker and optional RabbitMQ support
 
 Moreover, on GeoNode 5, RabbitMQ broker was replaced by Redis. However, with a few adjustments in the settings, RabbitMQ can still be supported on GeoNode 5. In this configuration, GeoNode uses Redis as a Celery backend and RabbitMQ as a broker. The steps for the support of RabbitMQ are presented below:
 
