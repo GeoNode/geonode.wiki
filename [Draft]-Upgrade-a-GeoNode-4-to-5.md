@@ -55,16 +55,7 @@ If another broker (e.g Redis) was used before RabbitMQ, delete the `default` que
 sudo rabbitmqctl delete_queue default
 ```
 
-* In the docker-compose.yml, docker-compose-dev.yml and docker-compose-test.yml replace this:
-```py
-redis:
-    image: redis:7-alpine
-    container_name: redis4${COMPOSE_PROJECT_NAME}
-    volumes:
-      - redisdata:/data
-    restart: unless-stopped
-```
-with:
+* In the docker-compose.yml, docker-compose-dev.yml and docker-compose-test.yml add the RabbitMQ service:
 ```py
 rabbitmq:
     image: rabbitmq:3-alpine
@@ -74,12 +65,7 @@ rabbitmq:
     restart: unless-stopped
 ```
 
-and this:
-```py
-redisdata:
-    name: ${COMPOSE_PROJECT_NAME}-redisdata
-```
-with:
+and in the same file, in `volumes` add:
 ```py
 rabbitmq:
     name: ${COMPOSE_PROJECT_NAME}-rabbitmq
