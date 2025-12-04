@@ -70,6 +70,8 @@ and in the same file, in `volumes` add:
 rabbitmq:
     name: ${COMPOSE_PROJECT_NAME}-rabbitmq
 ```
+
+**Note**: We should not remove the `Redis` service and its `volume` since it is used as Celery backend.
     
 * In the .env.sample file, replace this line:
 ```
