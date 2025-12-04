@@ -1,4 +1,4 @@
-## ﻿Breaking change: Redis Migration
+## BREAKING CHANGE: Redis Migration
 
 In GeoNode 5, Redis has been migrated replacing the RabbitMQ broker and the [django-celery-results](https://pypi.org/project/django-celery-results/).
 The corresponding pull request is available here: https://github.com/GeoNode/geonode/pull/13438 
