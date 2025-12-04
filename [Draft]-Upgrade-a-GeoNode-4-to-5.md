@@ -50,6 +50,10 @@ with:
 ```
 _BROKER_URL = RABBITMQ_SIGNALS_BROKER_URL if ASYNC_SIGNALS else LOCAL_SIGNALS_BROKER_URL
 ```
+If another broker (e.g Redis) was used before RabbitMQ, delete the `default` queue before starting Celery:
+```
+sudo rabbitmqctl delete_queue default
+```
 
 * In the docker-compose.yml, docker-compose-dev.yml and docker-compose-test.yml replace this:
 ```py
