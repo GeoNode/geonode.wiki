@@ -23,7 +23,7 @@ where the `tasks` is the current field in the Execution request object, `airport
 #### Replacement of RabbitMQ to Redis
 On GeoNode 5, Redis is the default message broker for the asyncronous workflows. This means that for fresh GeoNode 5 installations, Redis will be used by default instead of RabbitMQ, used by GeoNode 4.
 
-However, for the migration from GeoNode 4 to GeoNode 5 without using RabbitMQ (only Redis usage), a few steps should be followed::
+However, for a GeoNode 5 installation in an already installed GeoNode 4, without using RabbitMQ (only Redis usage), a few steps should be followed:
 * In the .env file replace this line:
 ```
 BROKER_URL=amqp://guest:guest@rabbitmq:5672/
