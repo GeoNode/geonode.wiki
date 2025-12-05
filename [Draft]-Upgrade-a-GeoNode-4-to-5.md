@@ -20,9 +20,28 @@ More specifically, each step of the importer’s processes including the Upload,
 ```
 where the `tasks` is the current field in the Execution request object, `airports` is the name of the dataset while the `import_resource`,  `publish_resource` and `create_geonode_resource` are the main steps of an Upload workflow. The status can be `SUCCESS` or `FAILED` accordingly.
 
-#### RabbitMQ to Redis broker and optional RabbitMQ support
+#### Replacement of RabbitMQ to Redis
+On GeoNode 5, Redis is the default message broker for the asyncronous workflows. This means that for fresh GeoNode 5 installations, Redis will be used by default instead of RabbitMQ, used by GeoNode 4.
+However, for the migration from GeoNode 4 to GeoNode 5 without using RabbitMQ (only Redis usage), a few steps should be followed::
+* In the .env file replace this line:
+```
+BROKER_URL=amqp://guest:guest@rabbitmq:5672/
+```
+with:
+```
+BROKER_URL=redis://redis:6379/0
+CELERY_RESULT_BACKEND=redis://redis:6379/1
+```
+Then, after the build of GeoNode 5 (by using `docker compose build`), delete the orphaned containers:
+```
+cd /path/to/geonode
+docker compose down --remove-orphans
+```
+After the above, when the users create the containers (by running `docker compose up -d`) RabbitMQ will not present in the created containers.
 
-Moreover, on GeoNode 5, RabbitMQ broker was replaced by Redis. However, with a few adjustments in the settings, RabbitMQ can still be supported on GeoNode 5. In this configuration, GeoNode uses Redis as a Celery backend and RabbitMQ as a broker. The steps for the support of RabbitMQ are presented below:
+#### Optional RabbitMQ support
+
+On GeoNode 5, RabbitMQ broker was replaced by Redis. However, with a few adjustments in the settings, RabbitMQ can still be supported on GeoNode 5. In this configuration, GeoNode uses Redis as a Celery backend and RabbitMQ as a broker. The steps for the support of RabbitMQ are presented below:
 
 * In the .env_dev, .env_test and .env_local, replace this line:
 ```
@@ -83,6 +102,8 @@ BROKER_URL=amqp://guest:guest@rabbitmq:5672/
 ```
 
 **Note**: For local GeoNode installation (without Docker), RabbitMQ should be installed in the system before running GeoNode. For more information please see: https://www.rabbitmq.com/docs/download#open-source-rabbitmq-server 
+
+
 - (Formats configurations...)
 
 ## Importer
