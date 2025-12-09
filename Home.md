@@ -2,7 +2,7 @@
 
 [[ Releases ]]
 
-[[ Upgrade Notes ]]
+[[ Migration Guidelines ]]
 
 [[Community Resources]]
 
