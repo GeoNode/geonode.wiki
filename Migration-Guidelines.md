@@ -1,5 +1,5 @@
 # GeoNode 5
-* [[Draft] Upgrade from GeoNode 4 to 5](https://github.com/GeoNode/geonode/wiki/%5BDraft%5D-Upgrade-a-GeoNode-4-to-5)
+* [[Draft] Upgrade from GeoNode 4 to 5](https://github.com/GeoNode/geonode/wiki/Upgrade-from-GeoNode-4-to-5)
 
 # GeoNode 4
 
