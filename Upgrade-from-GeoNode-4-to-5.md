@@ -111,10 +111,9 @@ BROKER_URL=amqp://guest:guest@rabbitmq:5672/
 The following rules must be added to the `rest.properties` file in Geoserver to support the Style Editor functionality. These exception are now required since security rules are stricter now.
 
 ```
-/rest/about/version**;GET=IS_AUTHENTICATED_FULLY`
-/rest/about/manifest**;GET=IS_AUTHENTICATED_FULLY`
-`/rest/fonts**;GET=IS_AUTHENTICATED_FULLY`
-
+/rest/about/version**;GET=IS_AUTHENTICATED_FULLY
+/rest/about/manifest**;GET=IS_AUTHENTICATED_FULLY
+/rest/fonts**;GET=IS_AUTHENTICATED_FULLY
 ```
 
 [This change](https://github.com/GeoNode/geoserver-geonode-ext/commit/e3338bc376af239a6bf09d0ee75c76112be80992) is already inside the default Geoserver data directory, which is created the first time GeoNode is deployed, but must be adapted manually for existing deployments. 
