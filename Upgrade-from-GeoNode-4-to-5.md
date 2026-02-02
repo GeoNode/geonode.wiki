@@ -1,3 +1,13 @@
+## Upgrading from older version than 4.4.x
+
+To successfully upgrade your instance from any GN4 to GN5, is always reccomanded to first upgrade GeoNode to 4.3.1 and then to 4.4.4 before doing the upgrade to GN5.
+This allow the migrations to smoothly manage the changes without creating issues.
+So for example, to upgrade from GN 4.2.x to 5 the steps are the following:
+
+1) upgrade your instance to 4.3.x
+2) upgrade your instance to 4.4.4
+3) upgrade your instance to 5.0.1
+
 ## BREAKING CHANGE: Redis Migration
 
 In GeoNode 5, Redis has been migrated replacing the RabbitMQ broker and the [django-celery-results](https://pypi.org/project/django-celery-results/).
