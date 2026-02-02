@@ -1,12 +1,21 @@
 ## Upgrading from older version than 4.4.x
 
-To successfully upgrade your instance from any GN4 to GN5, is always reccomanded to first upgrade GeoNode to 4.3.1 and then to 4.4.4 before doing the upgrade to GN5.
+To successfully upgrade your instance from any GN4 to GN5, is always recommended to first upgrade GeoNode to 4.3.1 and then to 4.4.4 before doing the upgrade to GN5.
 This allow the migrations to smoothly manage the changes without creating issues.
 So for example, to upgrade from GN 4.2.x to 5 the steps are the following:
 
 1) upgrade your instance to 4.3.x
 2) upgrade your instance to 4.4.4
 3) upgrade your instance to 5.0.1
+
+## General Upgrade suggestions
+
+GeoNode is an evolving project, so during a Major upgrade is always recommended to align the file in your project with the one of the upstream repository (this is valid for both GeoNode vanilla and the GeoNode project).
+Keep attention on the following files:
+
+- Dockerfile
+- docker-compose.yml
+- .env_sample (use this to align you .env file)
 
 ## BREAKING CHANGE: Redis Migration
 
@@ -127,6 +136,25 @@ The following rules must be added to the `rest.properties` file in Geoserver to 
 ```
 
 [This change](https://github.com/GeoNode/geoserver-geonode-ext/commit/e3338bc376af239a6bf09d0ee75c76112be80992) is already inside the default Geoserver data directory, which is created the first time GeoNode is deployed, but must be adapted manually for existing deployments. 
+
+
+## Upgraded .env variables
+
+Few environment variable were updated during the Upgrade, please always verify that your .env file is updated with the latest version in the project.
+For example the following environment variable are changed:
+```
+MEMCACHED_BACKEND=django.core.cache.backends.memcached.PyLibMCCache
+MEMCACHED_ENABLED=True
+```
+
+## Dockerfile upgrade
+
+With GN5, the Ubuntu distribution was updated from ubuntu22.4 to ubuntu24.04. This means that the Dockerfile must be upgraded as follow:
+
+`FROM geonode/geonode-base:latest-ubuntu-22.04`
+into:
+`FROM geonode/geonode-base:latest-ubuntu-24.04`
+
 
 ## Importer
 
