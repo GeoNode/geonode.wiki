@@ -8,14 +8,17 @@ So for example, to upgrade from GN 4.2.x to 5 the steps are the following:
 2) upgrade your instance to 4.4.4
 3) upgrade your instance to 5.0.1
 
-## General Upgrade suggestions
+## General Upgrade of source files
 
-GeoNode is an evolving project, so during a Major upgrade is always recommended to align the file in your project with the one of the upstream repository (this is valid for both GeoNode vanilla and the GeoNode project).
+GeoNode is an evolving project, so during a Major upgrade, it's recommended to align the file in your project with the one in the upstream repository (this applies to both GeoNode vanilla and the GeoNode project).
 Keep attention on the following files:
 
 - Dockerfile
+- entrypoint.sh
 - docker-compose.yml
-- .env_sample (use this to align you .env file)
+- tasks.py
+- celery-cmd
+- .env_sample (use this to align your .env file)
 
 ## BREAKING CHANGE: Redis Migration
 
