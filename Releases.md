@@ -2,6 +2,10 @@
  - **Stable** version: [5.1.0](https://github.com/GeoNode/geonode/releases/tag/5.1.0)
  - **Maintenance** version: [5.0.3](https://github.com/GeoNode/geonode/releases/tag/5.0.3)
 
+# Release Types
+- stable: New major version. Bug and security fixes. Backports of new functionality that do not affect the GeoNode API or significantly affect stability.
+- maintenance: Bug and security fixes
+- EOL: Last release for the major version
 
 # Release Calendar 2027
 
