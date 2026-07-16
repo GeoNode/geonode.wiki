@@ -1,15 +1,28 @@
 # Current stable versions:
  - [5.1.0](https://github.com/GeoNode/geonode/releases/tag/5.1.0)
 
+# Release Calendar 2027
+
+| Version| Type| Release Date |    GeoServer Version  |
+| -----------| ----------- | ------------ | --------------------- |
+|5.2.0    |Stable| Nov        |        3.0.0         |
+|5.1.3    |Maintenance| Nov    |        2.28.x         |
+
 # Release Calendar 2026
 
-| Version     | Release Date |    GeoServer Version  |
-| ----------- | ------------ | --------------------- |
-|[5.1.0](https://github.com/GeoNode/geonode/releases/tag/5.1.0)      | Jun 29    |        2.28.4         |
-|[5.0.3](https://github.com/GeoNode/geonode/releases/tag/5.0.3)      | Jun 29    |        2.28.4         |
-|[5.0.2](https://github.com/GeoNode/geonode/releases/tag/5.0.2)      | Mar 31    |        2.27.4         |
-|[4.4.5](https://github.com/GeoNode/geonode/releases/tag/4.4.5)      | Mar 27    |        2.27.4         |
-|[5.0.1](https://github.com/GeoNode/geonode/releases/tag/5.0.1)      | Jan 9     |        2.27.3         |
+| Version| Type| Release Date |    GeoServer Version  |
+| -----------| ----------- | ------------ | --------------------- |
+|5.1.2    |Stable| Nov        |        2.28.x         |
+|5.0.5    |Maintenance| Nov    |        2.28.x         |
+|5.1.1     |Stable| Sep        |        2.28.x         |
+|5.0.4      |Maintenance| Sep    |        2.28.x         |
+|[5.1.0](https://github.com/GeoNode/geonode/releases/tag/5.1.0)      |Stable| Jun 29    |        2.28.4         |
+|[5.0.3](https://github.com/GeoNode/geonode/releases/tag/5.0.3)      |Maintenance| Jun 29    |        2.28.4         |
+|[5.1.0](https://github.com/GeoNode/geonode/releases/tag/5.1.0)      |Stable| Jun 29    |        2.28.4         |
+|[5.0.3](https://github.com/GeoNode/geonode/releases/tag/5.0.3)      |Maintenance| Jun 29    |        2.28.4         |
+|[5.0.2](https://github.com/GeoNode/geonode/releases/tag/5.0.2)      || Mar 31    |        2.27.4         |
+|[4.4.5](https://github.com/GeoNode/geonode/releases/tag/4.4.5)      || Mar 27    |        2.27.4         |
+|[5.0.1](https://github.com/GeoNode/geonode/releases/tag/5.0.1)      || Jan 9     |        2.27.3         |
 
 # Release Calendar 2025
 
