@@ -1,5 +1,7 @@
-# Current stable versions:
- - [5.1.0](https://github.com/GeoNode/geonode/releases/tag/5.1.0)
+# Current versions:
+ - Stable version: [5.1.0](https://github.com/GeoNode/geonode/releases/tag/5.1.0)
+ - Maintenance version: [5.0.3](https://github.com/GeoNode/geonode/releases/tag/5.0.3)
+
 
 # Release Calendar 2027
 
