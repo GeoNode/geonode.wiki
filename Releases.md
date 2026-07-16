@@ -5,13 +5,13 @@
 # Release Types
 - **Stable**: New major version. Bug and security fixes. Backports of new functionality that do not affect the GeoNode API or significantly affect stability
 - **Maintenance**: Bug and security fixes
-- **EOL**: Last release for the major versiom
+- **EOL**: Last release for the major version
 
 # Release Calendar 2027
 
 | Version| Type| Release Date |    GeoServer Version  |
 | -----------| ----------- | ------------ | --------------------- |
-|5.2.0    |Stable| Jan|        3.0.0         |
+|5.2.0    |Stable| Jan|        3.x.x         |
 |5.1.3    |Maintenance| Jan|        2.28.x         |
 |5.0.6    |EOL| Jan|        2.28.x         |
 
