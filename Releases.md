@@ -25,11 +25,9 @@
 |5.0.4      |Maintenance| Sep    |        2.28.x         |
 |[5.1.0](https://github.com/GeoNode/geonode/releases/tag/5.1.0)      |Stable| Jun 29    |        2.28.4         |
 |[5.0.3](https://github.com/GeoNode/geonode/releases/tag/5.0.3)      |Maintenance| Jun 29    |        2.28.4         |
-|[5.1.0](https://github.com/GeoNode/geonode/releases/tag/5.1.0)      |Stable| Jun 29    |        2.28.4         |
-|[5.0.3](https://github.com/GeoNode/geonode/releases/tag/5.0.3)      |Maintenance| Jun 29    |        2.28.4         |
-|[5.0.2](https://github.com/GeoNode/geonode/releases/tag/5.0.2)      || Mar 31    |        2.27.4         |
-|[4.4.5](https://github.com/GeoNode/geonode/releases/tag/4.4.5)      || Mar 27    |        2.27.4         |
-|[5.0.1](https://github.com/GeoNode/geonode/releases/tag/5.0.1)      || Jan 9     |        2.27.3         |
+|[5.0.2](https://github.com/GeoNode/geonode/releases/tag/5.0.2)      |Stable| Mar 31    |        2.27.4         |
+|[4.4.5](https://github.com/GeoNode/geonode/releases/tag/4.4.5)      |EOL| Mar 27    |        2.27.4         |
+|[5.0.1](https://github.com/GeoNode/geonode/releases/tag/5.0.1)      |Stable| Jan 9     |        2.27.3         |
 
 # Release Calendar 2025
 
