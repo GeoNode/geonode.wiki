@@ -12,14 +12,14 @@
 | Version| Type| Release Date |    GeoServer Version  |
 | -----------| ----------- | ------------ | --------------------- |
 |5.2.0    |Stable| Feb|        3.x.x         |
-|5.1.3    |EOL| Feb|        2.28.x         |
+|5.1.3    |Maintenance| Feb|        2.28.x         |
 
 # Release Calendar 2026
 
 | Version| Type| Release Date |    GeoServer Version  |
 | -----------| ----------- | ------------ | --------------------- |
-|5.1.2    |Stable| Dec        |        2.28.x         |
-|5.1.1     |Stable| Oct        |        2.28.x         |
+|5.1.2    |Maintenance| Dec        |        2.28.x         |
+|5.1.1     |Maintenance| Oct        |        2.28.x         |
 |[5.1.0](https://github.com/GeoNode/geonode/releases/tag/5.1.0)      |Stable| Jun 29    |        2.28.5         |
 |[5.0.3](https://github.com/GeoNode/geonode/releases/tag/5.0.3)      |EOL| Jun 29    |        2.28.5         |
 |[5.0.2](https://github.com/GeoNode/geonode/releases/tag/5.0.2)      |Stable| Mar 31    |        2.27.4         |
