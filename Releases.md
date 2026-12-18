@@ -18,7 +18,6 @@
 
 | Version| Type| Release Date |    GeoServer Version  |
 | -----------| ----------- | ------------ | --------------------- |
-|5.1.2    |Maintenance| Dec        |        2.28.x         |
 |[5.1.1](https://github.com/GeoNode/geonode/releases/tag/5.1.1)     |Maintenance| Oct        |        2.28.6         |
 |[5.1.0](https://github.com/GeoNode/geonode/releases/tag/5.1.0)      |Stable| Jun 29    |        2.28.5         |
 |[5.0.3](https://github.com/GeoNode/geonode/releases/tag/5.0.3)      |EOL| Jun 29    |        2.28.5         |
