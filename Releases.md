@@ -12,7 +12,6 @@
 | Version| Type| Release Date |    GeoServer Version  |
 | -----------| ----------- | ------------ | --------------------- |
 |5.2.0    |Stable| Feb|        3.x.x         |
-|5.1.2    |Maintenance| Feb|        2.28.x         |
 
 # Release Calendar 2026
 
